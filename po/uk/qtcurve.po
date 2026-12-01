@@ -965,7 +965,7 @@ msgstr "Типова кнопка"
 #: qt4/config/qtcurveconfig.cpp:1743 qt5/config/qtcurveconfig.cpp:1687
 #, kde-format
 msgid "Mouse-over"
-msgstr "При наведення вказівника"
+msgstr "При наведенні вказівника"
 
 #: qt4/config/qtcurveconfig.cpp:1744 qt5/config/qtcurveconfig.cpp:1688
 #, kde-format
@@ -2782,7 +2782,7 @@ msgstr "<p>Визначає градієнт, який буде використ
 #: qt4/config/qtcurveconfigbase.ui:1541 qt5/config/qtcurveconfigbase.ui:1550
 #, kde-format
 msgid "Mouse-over:"
-msgstr "При наведення вказівника:"
+msgstr "При наведенні вказівника:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tabMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:1548 qt5/config/qtcurveconfigbase.ui:1557
@@ -3420,7 +3420,7 @@ msgstr ""
 #: qt4/config/qtcurveconfigbase.ui:2335 qt5/config/qtcurveconfigbase.ui:2416
 #, kde-format
 msgid "Highlight symbol on mouse-over"
-msgstr "Підсвічувати символ при наведення вказівника"
+msgstr "Підсвічувати символ при наведенні вказівника"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_button)
 #: qt4/config/qtcurveconfigbase.ui:2342 qt5/config/qtcurveconfigbase.ui:2423
