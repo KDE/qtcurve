@@ -1055,7 +1055,7 @@ msgstr "Типова кнопка"
 #: qt6/config/qtcurveconfig.cpp:1679
 #, kde-format
 msgid "Mouse-over"
-msgstr "При наведення вказівника"
+msgstr "При наведенні вказівника"
 
 #: qt4/config/qtcurveconfig.cpp:1744 qt5/config/qtcurveconfig.cpp:1680
 #: qt6/config/qtcurveconfig.cpp:1680
@@ -2508,7 +2508,7 @@ msgstr "Зберегти як"
 #~ msgstr "<p>Визначає градієнт, який буде використано для неактивної вкладки."
 
 #~ msgid "Mouse-over:"
-#~ msgstr "При наведення вказівника:"
+#~ msgstr "При наведенні вказівника:"
 
 #~ msgid ""
 #~ "<p>Controls the mouse-over effect applied to the tab currently under the "
@@ -2899,7 +2899,7 @@ msgstr "Зберегти як"
 #~ "пункт не буде позначено, колір піктограми буде змішано з кольором тла."
 
 #~ msgid "Highlight symbol on mouse-over"
-#~ msgstr "Підсвічувати символ при наведення вказівника"
+#~ msgstr "Підсвічувати символ при наведенні вказівника"
 
 #~ msgid ""
 #~ "<p>If enabled, the titlebar buttons will be drawn using the standard "
