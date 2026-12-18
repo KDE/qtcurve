@@ -4959,7 +4959,13 @@ msgstr "أعد ترتيب أزرار Gtk يدويًا"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stdBtnSizes)
 #: qt4/config/qtcurveconfigbase.ui:3701
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p>Auto-default buttons are buttons that can become 'default' buttons - i."
+#| "e. will react to the user pressing 'return'.</p>\n"
+#| "<p>In Gtk2 applications, most 'auto-default' buttons have a taller "
+#| "appearance than standard buttons. QtCurve attempts to mimic this for KDE4 "
+#| "applications - this may be disabled by enabling this option.</p>"
 msgid ""
 "<p>Auto-default buttons are buttons that can become 'default' buttons - i.e. "
 "will react to the user pressing 'return'.</p>\n"
@@ -5522,7 +5528,13 @@ msgstr "خفيف:"
 #. i18n: ectx: property (text), widget (QLabel, label_4b)
 #: qt4/config/qtcurveconfigbase.ui:4427 qt5/config/qtcurveconfigbase.ui:4491
 #: qt6/config/qtcurveconfigbase.ui:4491
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "<p><i>QtCurve uses dark/light borders to create etch and shadow effects. "
+#| "By default QtCurve tries to lighten (or darken) the parent's background "
+#| "to achieve this - if no parent can be found, then white/black is used "
+#| "with an alpha value set. This behaviour may be overridden, and alpha "
+#| "values always used, by checking the option above.</i></p>"
 msgid ""
 "<p><i>QtCurve uses dark/light borders to create etch and shadow effects. By "
 "default QtCurve tries to lighten (or darken) the parent's background to "
@@ -6557,7 +6569,9 @@ msgstr "عنصر قائمة فرعية عادي"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuCloseDelay)
 #: qt6/config/qtcurveconfigbase.ui:3419
-#, kde-format
+#, fuzzy, kde-format
+#| msgid ""
+#| "Defines the delay before a sub-menu closes. Applicable on Qt6.5 or later"
 msgid ""
 "Defines the delay before a sub-menu closes. Applicable on Qt6.5 or later"
 msgstr "يعرِّف التأخير قبل إغلاق قائمة فرعية. قابل للتطبيق على Qt6.5 أو أحدث"
