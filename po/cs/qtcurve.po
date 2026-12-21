@@ -2,31 +2,32 @@
 # This file is distributed under the same license as the PACKAGE package.
 # SPDX-FileCopyrightText: 2014, 2015, 2016, 2017, 2020, 2024 Vít Pelčák <vit@pelcak.org>
 # Vit Pelcak <vit@pelcak.org>, 2021, 2022.
+# SPDX-FileCopyrightText: 2026 Libor Filípek <libor.filipek@gmail.com>
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 06:31+0000\n"
-"PO-Revision-Date: 2024-09-03 08:48+0200\n"
-"Last-Translator: Vit Pelcak <vit@pelcak.org>\n"
+"PO-Revision-Date: 2026-12-21 00:57+0100\n"
+"Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Lokalize 24.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Vít Pelčák"
+msgstr "Vít Pelčák,Libor Filípek"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "vit@pelcak.org"
+msgstr "vit@pelcak.org,libor.filipek@gmail.com"
 
 #: qt4/config/exportthemedialog.cpp:42 qt5/config/exportthemedialog.cpp:47
 #, kde-format
@@ -263,7 +264,7 @@ msgstr "Zvolené pozadí"
 #: qt4/config/qtcurveconfig.cpp:543 qt5/config/qtcurveconfig.cpp:552
 #, kde-format
 msgid "Blended selected background"
-msgstr ""
+msgstr "Kombinované vybrané pozadí"
 
 #: qt4/config/qtcurveconfig.cpp:545 qt5/config/qtcurveconfig.cpp:554
 #, kde-format
@@ -314,7 +315,7 @@ msgstr "Lesklé sklo"
 #: qt4/config/qtcurveconfig.cpp:577 qt5/config/qtcurveconfig.cpp:586
 #, kde-format
 msgid "Agua"
-msgstr ""
+msgstr "Voda"
 
 #: qt4/config/qtcurveconfig.cpp:578 qt5/config/qtcurveconfig.cpp:587
 #, kde-format
@@ -344,30 +345,30 @@ msgstr "Tmavý obrácený přechod"
 #: qt4/config/qtcurveconfig.cpp:583 qt5/config/qtcurveconfig.cpp:592
 #, kde-format
 msgid "Split gradient"
-msgstr ""
+msgstr "Rozdělený přechod"
 
 #: qt4/config/qtcurveconfig.cpp:584 qt5/config/qtcurveconfig.cpp:593
 #, kde-format
 msgid "Bevelled"
-msgstr ""
+msgstr "Zkoseno"
 
 #: qt4/config/qtcurveconfig.cpp:589 qt5/config/qtcurveconfig.cpp:598
 #, kde-format
 msgid "Fade out (popup menuitems)"
-msgstr ""
+msgstr "Postupné mizení (položky vyskakovacího menu)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, stripedSbar)
 #: qt4/config/qtcurveconfig.cpp:591 qt4/config/qtcurveconfigbase.ui:1098
 #: qt5/config/qtcurveconfig.cpp:600 qt5/config/qtcurveconfigbase.ui:1107
 #, kde-format
 msgid "Striped"
-msgstr ""
+msgstr "Pruhované"
 
 #: qt4/config/qtcurveconfig.cpp:594 qt4/config/qtcurveconfig.cpp:679
 #: qt5/config/qtcurveconfig.cpp:603 qt5/config/qtcurveconfig.cpp:688
 #, kde-format
 msgid "Same as general setting"
-msgstr ""
+msgstr "Stejně jako obecné nastavení"
 
 #: qt4/config/qtcurveconfig.cpp:597 qt5/config/qtcurveconfig.cpp:606
 #, kde-format
@@ -377,12 +378,12 @@ msgstr "Dlaždicovaný obrázek"
 #: qt4/config/qtcurveconfig.cpp:618 qt5/config/qtcurveconfig.cpp:627
 #, kde-format
 msgid "Sunken lines"
-msgstr ""
+msgstr "Ponořené čáry"
 
 #: qt4/config/qtcurveconfig.cpp:619 qt5/config/qtcurveconfig.cpp:628
 #, kde-format
 msgid "Flat lines"
-msgstr ""
+msgstr "Ploché čáry"
 
 #: qt4/config/qtcurveconfig.cpp:620 qt5/config/qtcurveconfig.cpp:629
 #, kde-format
@@ -392,12 +393,12 @@ msgstr "Tečky"
 #: qt4/config/qtcurveconfig.cpp:623 qt5/config/qtcurveconfig.cpp:632
 #, kde-format
 msgid "Single dot"
-msgstr ""
+msgstr "Jedna tečka"
 
 #: qt4/config/qtcurveconfig.cpp:625 qt5/config/qtcurveconfig.cpp:634
 #, kde-format
 msgid "Dashes"
-msgstr ""
+msgstr "Pomlčky"
 
 #: qt4/config/qtcurveconfig.cpp:631 qt5/config/qtcurveconfig.cpp:640
 #, kde-format
@@ -407,32 +408,32 @@ msgstr "Ukazatel rohu"
 #: qt4/config/qtcurveconfig.cpp:632 qt5/config/qtcurveconfig.cpp:641
 #, kde-format
 msgid "Font color thin border"
-msgstr ""
+msgstr "Barva písma, tenký okraj"
 
 #: qt4/config/qtcurveconfig.cpp:633 qt5/config/qtcurveconfig.cpp:642
 #, kde-format
 msgid "Selected background thick border"
-msgstr ""
+msgstr "Vybrané pozadí s tlustým okrajem"
 
 #: qt4/config/qtcurveconfig.cpp:634 qt5/config/qtcurveconfig.cpp:643
 #, kde-format
 msgid "Selected background tinting"
-msgstr ""
+msgstr "Vybrané zabarvení pozadí"
 
 #: qt4/config/qtcurveconfig.cpp:635 qt5/config/qtcurveconfig.cpp:644
 #, kde-format
 msgid "A slight glow"
-msgstr ""
+msgstr "Lehký lesk"
 
 #: qt4/config/qtcurveconfig.cpp:637 qt5/config/qtcurveconfig.cpp:646
 #, kde-format
 msgid "Use selected background color"
-msgstr ""
+msgstr "Použít vybranou barvu pozadí"
 
 #: qt4/config/qtcurveconfig.cpp:638 qt5/config/qtcurveconfig.cpp:647
 #, kde-format
 msgid "No indicator"
-msgstr ""
+msgstr "Žádný indikátor"
 
 #: qt4/config/qtcurveconfig.cpp:643 qt5/config/qtcurveconfig.cpp:652
 #, kde-format
@@ -487,7 +488,7 @@ msgstr "Maximálně zaoblený"
 #: qt4/config/qtcurveconfig.cpp:661 qt5/config/qtcurveconfig.cpp:670
 #, kde-format
 msgid "No coloration"
-msgstr ""
+msgstr "Žádné zbarvení"
 
 #: qt4/config/qtcurveconfig.cpp:662 qt5/config/qtcurveconfig.cpp:671
 #, kde-format
@@ -497,7 +498,7 @@ msgstr "Barvy ohraničení"
 #: qt4/config/qtcurveconfig.cpp:663 qt5/config/qtcurveconfig.cpp:672
 #, kde-format
 msgid "Thick color border"
-msgstr ""
+msgstr "Tlustý barevný okraj"
 
 #: qt4/config/qtcurveconfig.cpp:664 qt5/config/qtcurveconfig.cpp:673
 #, kde-format
@@ -527,49 +528,49 @@ msgstr "Tmavé"
 #: qt4/config/qtcurveconfig.cpp:673 qt5/config/qtcurveconfig.cpp:682
 #, kde-format
 msgid "Light (all sides)"
-msgstr ""
+msgstr "Světlé (všechny strany)"
 
 #: qt4/config/qtcurveconfig.cpp:674 qt5/config/qtcurveconfig.cpp:683
 #, kde-format
 msgid "Dark (all sides)"
-msgstr ""
+msgstr "Tmavé (všechny strany)"
 
 #: qt4/config/qtcurveconfig.cpp:679 qt4/config/qtcurveconfig.cpp:694
 #: qt4/config/qtcurveconfig.cpp:702 qt5/config/qtcurveconfig.cpp:688
 #: qt5/config/qtcurveconfig.cpp:703 qt5/config/qtcurveconfig.cpp:711
 #, kde-format
 msgid "Plain"
-msgstr "Prostý"
+msgstr "Prosté"
 
 #: qt4/config/qtcurveconfig.cpp:680 qt5/config/qtcurveconfig.cpp:689
 #, kde-format
 msgid "Etched"
-msgstr ""
+msgstr "Leptané"
 
 #: qt4/config/qtcurveconfig.cpp:681 qt5/config/qtcurveconfig.cpp:690
 #, kde-format
 msgid "Shadowed"
-msgstr ""
+msgstr "Stínované"
 
 #: qt4/config/qtcurveconfig.cpp:686 qt5/config/qtcurveconfig.cpp:695
 #, kde-format
 msgid "Simple"
-msgstr "Jednoduchý"
+msgstr "Jednoduché"
 
 #: qt4/config/qtcurveconfig.cpp:687 qt5/config/qtcurveconfig.cpp:696
 #, kde-format
 msgid "Use HSL color space"
-msgstr ""
+msgstr "Použít barevný prostor HSL"
 
 #: qt4/config/qtcurveconfig.cpp:688 qt5/config/qtcurveconfig.cpp:697
 #, kde-format
 msgid "Use HSV color space"
-msgstr ""
+msgstr "Použít barevný prostor HSV"
 
 #: qt4/config/qtcurveconfig.cpp:689 qt5/config/qtcurveconfig.cpp:698
 #, kde-format
 msgid "Use HCY color space"
-msgstr ""
+msgstr "Použít barevný prostor HCY"
 
 #: qt4/config/qtcurveconfig.cpp:695 qt5/config/qtcurveconfig.cpp:704
 #, kde-format
@@ -955,7 +956,7 @@ msgstr ""
 #: qt4/config/qtcurveconfig.cpp:1742 qt5/config/qtcurveconfig.cpp:1686
 #, kde-format
 msgid "Default Button"
-msgstr ""
+msgstr "Výchozí tlačítko"
 
 #: qt4/config/qtcurveconfig.cpp:1743 qt5/config/qtcurveconfig.cpp:1687
 #, kde-format
@@ -1867,7 +1868,7 @@ msgstr ""
 #: qt4/config/qtcurveconfigbase.ui:715
 #, kde-format
 msgid "Centred (KDE4 only)"
-msgstr ""
+msgstr "Na střed (pouze KDE4)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_46)
 #: qt4/config/qtcurveconfigbase.ui:726 qt5/config/qtcurveconfigbase.ui:735
@@ -2820,7 +2821,7 @@ msgstr ""
 #: qt4/config/qtcurveconfigbase.ui:1973 qt5/config/qtcurveconfigbase.ui:2045
 #, kde-format
 msgid "Tick"
-msgstr ""
+msgstr "Zaškrtnutí"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, xCheck)
 #: qt4/config/qtcurveconfigbase.ui:1983 qt5/config/qtcurveconfigbase.ui:2055
@@ -2885,7 +2886,7 @@ msgstr ""
 #: qt4/config/qtcurveconfigbase.ui:2067 qt5/config/qtcurveconfigbase.ui:2148
 #, kde-format
 msgid "Emblem:"
-msgstr ""
+msgstr "Emblém:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, crButton)
 #: qt4/config/qtcurveconfigbase.ui:2074 qt5/config/qtcurveconfigbase.ui:2155
@@ -4652,7 +4653,7 @@ msgstr "Položka 8"
 #: qt5/config/stylepreview.ui:474 qt5/config/stylepreview.ui:499
 #, kde-format
 msgid "Sub 4"
-msgstr ""
+msgstr "Sub 4"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:329 qt4/config/stylepreview.ui:354
@@ -4665,7 +4666,7 @@ msgstr ""
 #: qt5/config/stylepreview.ui:479 qt5/config/stylepreview.ui:504
 #, kde-format
 msgid "Sub 3"
-msgstr ""
+msgstr "Sub 3"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:334 qt4/config/stylepreview.ui:359
@@ -4678,7 +4679,7 @@ msgstr ""
 #: qt5/config/stylepreview.ui:484 qt5/config/stylepreview.ui:509
 #, kde-format
 msgid "Sub 2"
-msgstr ""
+msgstr "Sub 2"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:339 qt4/config/stylepreview.ui:364
@@ -4691,7 +4692,7 @@ msgstr ""
 #: qt5/config/stylepreview.ui:489 qt5/config/stylepreview.ui:514
 #, kde-format
 msgid "Sub 1"
-msgstr ""
+msgstr "Sub 1"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:345 qt5/config/stylepreview.ui:345
