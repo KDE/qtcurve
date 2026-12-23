@@ -963,13 +963,13 @@ msgstr "Solo barra del titolo"
 #: qt6/config/qtcurveconfig.cpp:818
 #, kde-format
 msgid "Titlebar and menubar"
-msgstr "Barra del titolo e del menu"
+msgstr "Barra del titolo e dei menu"
 
 #: qt4/config/qtcurveconfig.cpp:818 qt5/config/qtcurveconfig.cpp:819
 #: qt6/config/qtcurveconfig.cpp:819
 #, kde-format
 msgid "Titlebar, menubar, and toolbars"
-msgstr "Barre del titolo, del menu e degli strumenti"
+msgstr "Barre del titolo, dei menu e degli strumenti"
 
 #: qt4/config/qtcurveconfig.cpp:819 qt5/config/qtcurveconfig.cpp:820
 #: qt6/config/qtcurveconfig.cpp:820
@@ -1207,7 +1207,7 @@ msgstr "Colori dei pulsanti della finestra"
 #: qt6/config/qtcurveconfig.cpp:1700
 #, kde-format
 msgid "Menubars"
-msgstr "Barre del menu"
+msgstr "Barre dei menu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squarePopupMenus)
 #: qt4/config/qtcurveconfig.cpp:1766 qt4/config/qtcurveconfigbase.ui:559
@@ -1332,12 +1332,12 @@ msgid ""
 "menubar</li>"
 msgstr ""
 "<p>Imposta i seguenti elementi di configurazione, in mode che le barre del "
-"titolo e del menu delle finestre appaiano unite?</p><ul><li>Sfumatura della "
-"barra del menu e del titolo, inclusa la barra del titolo della finestra "
+"titolo e dei menu delle finestre appaiano unite?</p><ul><li>Sfumatura della "
+"barra dei menu e del titolo, inclusa la barra del titolo della finestra "
 "inattiva, a «%1»</li><li>Disabilita «Miscela il colore della barra del "
 "titolo con quello dello sfondo»</li><li>Imposta la colorazione della barra "
-"del menu a «%2»</li><li>Estende il trascinamento della finestra nella barra "
-"del menu</li>"
+"dei menu a «%2»</li><li>Estende il trascinamento della finestra nella barra "
+"dei menu</li>"
 
 #: qt4/config/qtcurveconfig.cpp:2260 qt5/config/qtcurveconfig.cpp:2241
 #: qt6/config/qtcurveconfig.cpp:2240
@@ -3811,7 +3811,7 @@ msgid ""
 "<p>If enabled, the configured menubar color will be used for windows that "
 "have menubars."
 msgstr ""
-"<p>Se abilitato, il colore configurato della barra del menu verrà usato per "
+"<p>Se abilitato, il colore configurato della barra dei menu verrà usato per "
 "le finestre che hanno le barre dei menu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, windowBorder_menuColor)
@@ -3819,7 +3819,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:2314
 #, kde-format
 msgid "Use menubar color"
-msgstr "Usa colore della barra del menu"
+msgstr "Usa colore della barra dei menu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_55)
 #: qt4/config/qtcurveconfigbase.ui:2240 qt5/config/qtcurveconfigbase.ui:2321
@@ -4315,7 +4315,7 @@ msgid ""
 "menubars, or just those in active windows."
 msgstr ""
 "<p>Definisce se la colorazione dello sfondo debba essere applicata a tutte "
-"le barre del menu, oppure solo a quelle delle finestre attive."
+"le barre dei menu, oppure solo a quelle delle finestre attive."
 
 #. i18n: ectx: property (text), widget (QCheckBox, shadeMenubarOnlyWhenActive)
 #: qt4/config/qtcurveconfigbase.ui:2965 qt5/config/qtcurveconfigbase.ui:3046
@@ -4329,7 +4329,7 @@ msgstr "Solo per la finestra attiva"
 #: qt6/config/qtcurveconfigbase.ui:3053
 #, kde-format
 msgid "Menubar text:"
-msgstr "Testo della barra del menu:"
+msgstr "Testo della barra dei menu:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, customMenuTextColor)
 #: qt4/config/qtcurveconfigbase.ui:2985 qt5/config/qtcurveconfigbase.ui:3066
@@ -4356,7 +4356,7 @@ msgstr "Colori personalizzati (normale/selezionato)"
 #, kde-format
 msgid "<p>Sets the text color of normal menubar items."
 msgstr ""
-"<p>Imposta il colore del testo degli elementi normali nella barra del menu."
+"<p>Imposta il colore del testo degli elementi normali nella barra dei menu."
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customMenuSelTextColor)
 #: qt4/config/qtcurveconfigbase.ui:3017 qt5/config/qtcurveconfigbase.ui:3098
@@ -4372,7 +4372,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3108
 #, kde-format
 msgid "Menubar items:"
-msgstr "Elementi della barra del menu:"
+msgstr "Elementi della barra dei menu:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuitemAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3034 qt5/config/qtcurveconfigbase.ui:3115
@@ -4381,7 +4381,7 @@ msgstr "Elementi della barra del menu:"
 msgid "<p>Defines the gradient to be applied to selected menubar items."
 msgstr ""
 "<p>Definisce la sfumatura da applicare agli elementi selezionati della barra "
-"del menu."
+"dei menu."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, menubarMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:3041 qt5/config/qtcurveconfigbase.ui:3122
@@ -4391,7 +4391,7 @@ msgid ""
 "<p>If enabled, menubar items will have their background gradient applied "
 "when the mouse hovers over them."
 msgstr ""
-"<p>Se abilitato, gli elementi della barra del menu avranno la loro sfumatura "
+"<p>Se abilitato, gli elementi della barra dei menu avranno la loro sfumatura "
 "allo sfondo quando il mouse gli passa sopra."
 
 #. i18n: ectx: property (text), widget (QCheckBox, menubarMouseOver)
@@ -4410,8 +4410,8 @@ msgid ""
 "over' is enabled) then it will also be colored, otherwise it will use a "
 "shade of the background color."
 msgstr ""
-"<p>Se abilitato, quando il mouse passa sopra un elemento del menu (e "
-"«Abilita al passaggio del mouse» è abilitato) questo verrà colorato, "
+"<p>Se abilitato, quando il mouse passa sopra un elemento della barra dei "
+"menu (e «Abilita al passaggio del mouse» è abilitato) questo verrà colorato, "
 "altrimenti verrà usata un'ombra del colore di sfondo."
 
 #. i18n: ectx: property (text), widget (QCheckBox, colorMenubarMouseOver)
@@ -4430,7 +4430,7 @@ msgid ""
 "be rounded."
 msgstr ""
 "<p>Se abilitato, verrà arrotondata solo la parte alta (e non quella bassa) "
-"degli elementi selezionati della barra del menu."
+"degli elementi selezionati della barra dei menu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, roundMbTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3064 qt5/config/qtcurveconfigbase.ui:3145
@@ -4474,7 +4474,7 @@ msgid ""
 "<p>If enabled, menubars may be hidden (and re-shown), by using a special "
 "button in the QtCurve kwin decoration."
 msgstr ""
-"<p>Se abilitato, le barre del menu possono essere nascoste (e mostrate "
+"<p>Se abilitato, le barre dei menu possono essere nascoste (e mostrate "
 "nuovamente) usando un pulsante speciale nella decorazione QtCurve per "
 "QtCurve."
 
@@ -4494,7 +4494,7 @@ msgid ""
 "<p>If enabled, the theme will support embedding the menubar of KDE4 "
 "applications in Bespin's XBar."
 msgstr ""
-"<p>Se abilitato, il tema supporterà l'incorporamento della barra del menu "
+"<p>Se abilitato, il tema supporterà l'incorporamento della barra dei menu "
 "delle applicazioni KDE4 nella XBar di Bespin."
 
 #. i18n: ectx: property (text), widget (QLabel, label_72)
@@ -4746,7 +4746,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3392
 #, kde-format
 msgid "Use menubar colour settings:"
-msgstr "Usa le impostazioni di colore per la barra del menu:"
+msgstr "Usa le impostazioni di colore per la barra dei menu:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, buttonStyleMenuSections)
 #: qt4/config/qtcurveconfigbase.ui:3359 qt5/config/qtcurveconfigbase.ui:3406
@@ -4817,7 +4817,7 @@ msgid ""
 "affects menubars)."
 msgstr ""
 "<p>Definisce il tipo di bordo disegnato intorno alla barra degli strumenti. "
-"(Questa impostazione influenza anche le barre del menu)."
+"(Questa impostazione influenza anche le barre dei menu)."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4b)
 #: qt4/config/qtcurveconfigbase.ui:3444 qt5/config/qtcurveconfigbase.ui:3508
@@ -5355,7 +5355,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3936
 #, kde-format
 msgid "Save menubar visibility:"
-msgstr "Salva la visibilità della barra del menu:"
+msgstr "Salva la visibilità della barra dei menu:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, menubarApps)
 #: qt4/config/qtcurveconfigbase.ui:3879
@@ -5367,9 +5367,9 @@ msgid ""
 "always manually saved.</p>"
 msgstr ""
 "<p>Elenco di valori separati da virgola di nomi di applicazioni KDE4 per cui "
-"QtCurve ha bisogno di salvare manualmente se la barra del menu debba essere "
+"QtCurve ha bisogno di salvare manualmente se la barra dei menu debba essere "
 "nascosta o no.</p><p>Usa <i>kde</i> per impostarlo per tutte le applicazioni "
-"di KDE. Lo stato della barra del menu delle applicazioni Gtk2 viene sempre "
+"di KDE. Lo stato della barra dei menu delle applicazioni Gtk2 viene sempre "
 "salvato manualmente.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_89)
@@ -5399,7 +5399,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3964
 #, kde-format
 msgid "Force non-native menubar:"
-msgstr "Forza barre del menu non native:"
+msgstr "Forza barre dei menu non native:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, nonnativeMenubarApps)
 #: qt4/config/qtcurveconfigbase.ui:3907
@@ -5412,7 +5412,7 @@ msgid ""
 "effect.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Elenco separato da virgole di nomi di applicazioni KDE/"
-"Qt per le quali QtCurve deve istruire Qt a non utilizzare la barra del menu "
+"Qt per le quali QtCurve deve istruire Qt a non utilizzare la barra dei menu "
 "nativa.</p><p>Questa funzionalità ha effetto solo in Mac OS X/macOS, ed è "
 "pensata per l'uso con le applicazioni KF5 e Qt5. Le applicazioni devono "
 "essere riavviate affinché le modifiche abbiano effetto.</p></body></html>"
@@ -6075,7 +6075,7 @@ msgstr "Finestra inattiva"
 #: qt6/kwin/qtcurvetogglebutton.cpp:58
 #, kde-format
 msgid "Toggle Menubar"
-msgstr "Commuta la barra del menu"
+msgstr "Commuta la barra dei menu"
 
 #: qt4/kwin/qtcurvetogglebutton.cpp:58 qt5/kwin/qtcurvetogglebutton.cpp:58
 #: qt6/kwin/qtcurvetogglebutton.cpp:58
@@ -6725,9 +6725,9 @@ msgid ""
 "always manually saved.</p>"
 msgstr ""
 "<p>Elenco di valori separati da virgola di nomi di applicazioni KDE per cui "
-"QtCurve ha bisogno di salvare manualmente se la barra del menu debba essere "
+"QtCurve ha bisogno di salvare manualmente se la barra dei menu debba essere "
 "nascosta o no.</p><p>Usa <i>kde</i> per impostarlo per tutte le applicazioni "
-"KDE. Lo stato della barra del menu delle applicazioni Gtk2 viene sempre "
+"KDE. Lo stato della barra dei menu delle applicazioni Gtk2 viene sempre "
 "salvato manualmente.</p>"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, statusbarApps)
@@ -6758,9 +6758,9 @@ msgid ""
 "body></html>"
 msgstr ""
 "<html><head/><body><p>Elenco separato da virgole di nomi di applicazioni KDE/"
-"Qt per le quali QtCurve deve istruire Qt a non utilizzare la barra del menu "
+"Qt per le quali QtCurve deve istruire Qt a non utilizzare la barra dei menu "
 "nativa.</p><p>Provalo su Mac per applicazioni dove alcuni elementi del menu "
-"non si comportano nel modo atteso quando sono parte della barra di menu di "
+"non si comportano nel modo atteso quando sono parte della barra dei menu di "
 "livello superiore stile Mac, ma si comportano correttamente ad esempio in "
 "cui sono parte di un menu a comparsa o contestuale. Le applicazioni devono "
 "essere riavviate affinché i cambiamenti abbiano effetto.</p></body></html>"
