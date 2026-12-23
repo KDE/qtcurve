@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 06:31+0000\n"
-"PO-Revision-Date: 2026-12-22 00:13+0100\n"
+"PO-Revision-Date: 2026-12-22 13:23+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -3923,24 +3923,27 @@ msgid ""
 "<p>If enabled, selected menuitems will be drawn using the 'highlight' color, "
 "otherwise a darkened shade of the background color will be used instead."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, vybrané položky nabídky se zobrazí barvou "
+"'zvýraznění', v opačném případě se místo toho použije tmavší odstín barvy "
+"pozadí."
 
 #. i18n: ectx: property (text), widget (QCheckBox, useHighlightForMenu)
 #: qt4/config/qtcurveconfigbase.ui:3139 qt5/config/qtcurveconfigbase.ui:3203
 #, kde-format
 msgid "Use 'highlight' color for active items"
-msgstr ""
+msgstr "Pro aktivní položky použít barvu 'zvýraznění'"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, thin_menuitems)
 #: qt4/config/qtcurveconfigbase.ui:3146 qt5/config/qtcurveconfigbase.ui:3210
 #, kde-format
 msgid "<p>Enable this to reduce the height of menuitems."
-msgstr ""
+msgstr "<p>Tuto možnost zapněte, chcete-li zmenšit výšku položek nabídky."
 
 #. i18n: ectx: property (text), widget (QCheckBox, thin_menuitems)
 #: qt4/config/qtcurveconfigbase.ui:3149 qt5/config/qtcurveconfigbase.ui:3213
 #, kde-format
 msgid "Thinner"
-msgstr ""
+msgstr "Tenčí"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, menuIcons)
 #: qt4/config/qtcurveconfigbase.ui:3156 qt5/config/qtcurveconfigbase.ui:3220
@@ -3950,6 +3953,9 @@ msgid ""
 "they will be hidden (but the space they would have occupied will still be "
 "there)."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, budou se zobrazovat ikony přiřazené k "
+"položkám nabídky; v opačném případě budou skryty (prostor, který by "
+"zabíraly, však zůstane zachován)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, menuIcons)
 #: qt4/config/qtcurveconfigbase.ui:3159 qt5/config/qtcurveconfigbase.ui:3223
@@ -3964,18 +3970,20 @@ msgid ""
 "<p>If enabled, checked menu items get only a check mark instead of a "
 "checkbox or radiobutton."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, zaškrtnuté položky nabídky se zobrazí pouze "
+"jako zaškrtávací políčka namísto zaškrtávacího políčka nebo přepínače."
 
 #. i18n: ectx: property (text), widget (QCheckBox, onlyTicksInMenu)
 #: qt4/config/qtcurveconfigbase.ui:3169 qt5/config/qtcurveconfigbase.ui:3233
 #, kde-format
 msgid "Check marks only"
-msgstr ""
+msgstr "Pouze zaškrtávací políčka"
 
 #. i18n: ectx: property (text), widget (QLabel, label_26)
 #: qt4/config/qtcurveconfigbase.ui:3176 qt5/config/qtcurveconfigbase.ui:3240
 #, kde-format
 msgid "Shade background by:"
-msgstr ""
+msgstr "Stínování pozadí:"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, lighterPopupMenuBgnd)
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, expanderHighlight)
@@ -3988,18 +3996,19 @@ msgid ""
 "<p>Defines the amount by which the popup menu background will be lightened "
 "(or darkened)."
 msgstr ""
+"<p>Určuje, o kolik se pozadí kontextové nabídky zesvětlí (nebo ztmaví)."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuBgndAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3202 qt5/config/qtcurveconfigbase.ui:3266
 #, kde-format
 msgid "<p>Defines the gradient applied to the background of the popup menus."
-msgstr ""
+msgstr "<p>Určuje přechod, který se použije na pozadí kontextových nabídek."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuBgndGrad)
 #: qt4/config/qtcurveconfigbase.ui:3218 qt5/config/qtcurveconfigbase.ui:3282
 #, kde-format
 msgid "<p>Defines background gradient orientation."
-msgstr ""
+msgstr "<p>Určuje orientaci přechodu pozadí."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuBgndImage)
 #: qt4/config/qtcurveconfigbase.ui:3235 qt5/config/qtcurveconfigbase.ui:3299
@@ -4010,19 +4019,24 @@ msgid ""
 "rings with borders.</li><li>Plain rings - 'Air' like rings, but without any "
 "border.</li><li>Square rings - 3 simple rounded squares.</li></ul></p>"
 msgstr ""
+"<p>Tím se do vyskakovacích nabídek přidá obrázek na pozadí.\n"
+"            <ul><li>Žádný – žádný obrázek.</li><li>Kruhy s okrajem – kruhy "
+"ve stylu 'Air' s okrajem.</li><li>Jednoduché kruhy – kruhy ve stylu 'Air', "
+"ale bez okraje.</li><li>Čtvercové kruhy – 3 jednoduché zaoblené čtverce.</"
+"li></ul></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_45)
 #: qt4/config/qtcurveconfigbase.ui:3251
 #, kde-format
 msgid "Sub-menu delay:"
-msgstr ""
+msgstr "Zpoždění podnabídky:"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, menuDelay)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuDelay)
 #: qt4/config/qtcurveconfigbase.ui:3258 qt5/config/qtcurveconfigbase.ui:3322
 #, kde-format
 msgid "<p>Defines the delay before a sub-menu appears."
-msgstr ""
+msgstr "<p>Určuje dobu zpoždění, po které se zobrazí podnabídka."
 
 #. i18n: ectx: property (suffix), widget (KIntNumInput, menuDelay)
 #. i18n: ectx: property (suffix), widget (KIntNumInput, menuCloseDelay)
@@ -4040,6 +4054,8 @@ msgstr "ms"
 msgid ""
 "<p>Defines the delay before a sub-menu closes. Applicable on Qt 5.5 or later"
 msgstr ""
+"<p>Určuje dobu, po které se podnabídka zavře. Platí pro Qt 5.5 a novější "
+"verze"
 
 #. i18n: ectx: property (text), widget (QLabel, label_103)
 #. i18n: ectx: property (text), widget (QLabel, label_72)
@@ -4061,18 +4077,21 @@ msgid ""
 "<p>Defines the coloration of the menu-stripe that will be drawn on the left "
 "of popup menus - but only if this option is not set to 'none'."
 msgstr ""
+"<p>Určuje barevné provedení pruhu nabídky, který se vykreslí vlevo od "
+"kontextových nabídek – avšak pouze v případě, že tato volba není nastavena "
+"na hodnotu 'none'."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuStripeAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3321 qt5/config/qtcurveconfigbase.ui:3368
 #, kde-format
 msgid "<p>Defines the gradient to be used for the menu stripe."
-msgstr ""
+msgstr "<p>Určuje přechod, který se má použít pro pruh v nabídce."
 
 #. i18n: ectx: property (text), widget (QLabel, label_61)
 #: qt4/config/qtcurveconfigbase.ui:3328 qt5/config/qtcurveconfigbase.ui:3375
 #, kde-format
 msgid "Border popupmenus:"
-msgstr ""
+msgstr "Ohraničení vyskakovací nabídky:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, popupBorder)
 #: qt4/config/qtcurveconfigbase.ui:3335 qt5/config/qtcurveconfigbase.ui:3382
@@ -4082,12 +4101,15 @@ msgid ""
 "will be drawn. This option should be enabled unless you have also enabled "
 "shadows in your window manager."
 msgstr ""
+"<p>Je-li tato volba zapnutá, bude mít celá vyskakovací nabídka ohraničení; v "
+"opačném případě se ohraničení nezobrazí. Tuto volbu byste měli mít zapnutou, "
+"pokud jste ve svém správci oken nezapnuli také stíny."
 
 #. i18n: ectx: property (text), widget (QLabel, label_97)
 #: qt4/config/qtcurveconfigbase.ui:3345 qt5/config/qtcurveconfigbase.ui:3392
 #, kde-format
 msgid "Use menubar colour settings:"
-msgstr ""
+msgstr "Použít nastavení barev v panelu nabídek:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, buttonStyleMenuSections)
 #: qt4/config/qtcurveconfigbase.ui:3359 qt5/config/qtcurveconfigbase.ui:3406
@@ -4097,30 +4119,34 @@ msgid ""
 "buttons.</p><p>When disabled, they are left-aligned under a separator line "
 "and use a bold, underlined typeface.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Je-li tato možnost zapnutá, názvy sekcí v nabídce "
+"vypadají trochu jako tlačítka.</p><p>Je-li tato možnost vypnutá, jsou "
+"zarovnány vlevo pod oddělovací čarou a jsou zobrazeny tučným, podtrženým "
+"písmem.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, buttonStyleMenuSections)
 #: qt4/config/qtcurveconfigbase.ui:3362 qt5/config/qtcurveconfigbase.ui:3409
 #, kde-format
 msgid "Use button-like menu section headers"
-msgstr ""
+msgstr "Použít záhlaví sekcí nabídky ve formě tlačítek"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, toolbarAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3386 qt5/config/qtcurveconfigbase.ui:3450
 #, kde-format
 msgid "<p>Defines the gradient used to draw the background of toolbars."
-msgstr ""
+msgstr "<p>Určuje přechod použitý pro vykreslení pozadí panelů nástrojů."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: qt4/config/qtcurveconfigbase.ui:3393 qt5/config/qtcurveconfigbase.ui:3457
 #, kde-format
 msgid "Handles:"
-msgstr ""
+msgstr "Úchyty:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, handles)
 #: qt4/config/qtcurveconfigbase.ui:3403 qt5/config/qtcurveconfigbase.ui:3467
 #, kde-format
 msgid "<p>Defines the look of the toolbar handles."
-msgstr ""
+msgstr "<p>Určuje vzhled úchytů na panelu nástrojů."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
 #: qt4/config/qtcurveconfigbase.ui:3410 qt5/config/qtcurveconfigbase.ui:3474
@@ -4133,6 +4159,8 @@ msgstr "Oddělovače:"
 #, kde-format
 msgid "<p>Defines the style used to draw toolbar separators."
 msgstr ""
+"<p>Určuje styl, který se používá při vykreslování oddělovačů na panelu "
+"nástrojů."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, toolbarBorders)
 #: qt4/config/qtcurveconfigbase.ui:3437 qt5/config/qtcurveconfigbase.ui:3501
@@ -4141,60 +4169,65 @@ msgid ""
 "<p>Defines the border type drawn around the toolbar. (This setting also "
 "affects menubars)."
 msgstr ""
+"<p>Určuje typ ohraničení, které se vykreslí kolem panelu nástrojů. (Toto "
+"nastavení se týká také panelů nabídek.)"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4b)
 #: qt4/config/qtcurveconfigbase.ui:3444 qt5/config/qtcurveconfigbase.ui:3508
 #, kde-format
 msgid "Button style:"
-msgstr ""
+msgstr "Styl tlačítka:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tbarBtns)
 #: qt4/config/qtcurveconfigbase.ui:3454 qt5/config/qtcurveconfigbase.ui:3518
 #, kde-format
 msgid "<p>Defines the style used for toolbar buttons."
-msgstr ""
+msgstr "<p>Určuje styl použitý pro tlačítka na panelu nástrojů."
 
 #. i18n: ectx: property (text), widget (QLabel, label_84)
 #: qt4/config/qtcurveconfigbase.ui:3461 qt5/config/qtcurveconfigbase.ui:3525
 #, kde-format
 msgid "Colored mouse-over:"
-msgstr ""
+msgstr "Zabarvení při najetí myší:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, coloredTbarMo_false)
 #: qt4/config/qtcurveconfigbase.ui:3479 qt5/config/qtcurveconfigbase.ui:3543
 #, kde-format
 msgid "Only for glow mouse-over style"
-msgstr ""
+msgstr "Pouze pro styl lesk při najetí myší"
 
 #. i18n: ectx: property (text), widget (QRadioButton, coloredTbarMo)
 #: qt4/config/qtcurveconfigbase.ui:3486 qt5/config/qtcurveconfigbase.ui:3550
 #, kde-format
 msgid "For all mouse-over styles"
-msgstr ""
+msgstr "Pro všechny styly při najetí myší"
 
 #. i18n: ectx: property (text), widget (QLabel, label_78)
 #: qt4/config/qtcurveconfigbase.ui:3495 qt5/config/qtcurveconfigbase.ui:3559
 #, kde-format
 msgid "Button appearance:"
-msgstr ""
+msgstr "Vzhled tlačítka:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tbarBtnAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3502 qt5/config/qtcurveconfigbase.ui:3566
 #, kde-format
 msgid "<p>Defines the gradient used to draw buttons within toolbars.</p>"
 msgstr ""
+"<p>Určuje přechod používaný při vykreslování tlačítek v nástrojových lištách."
+"</p>"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tbarBtnEffect)
 #: qt4/config/qtcurveconfigbase.ui:3516 qt5/config/qtcurveconfigbase.ui:3580
 #, kde-format
 msgid "<p>Control what effect should be applied to buttons in toolbars.</p>"
 msgstr ""
+"<p>Nastavit, jaký efekt se má použít na tlačítka v nástrojových lištách.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_90)
 #: qt4/config/qtcurveconfigbase.ui:3527 qt5/config/qtcurveconfigbase.ui:3591
 #, kde-format
 msgid "Frames around items:"
-msgstr ""
+msgstr "Rámečky kolem položek:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, drawStatusBarFrames)
 #: qt4/config/qtcurveconfigbase.ui:3534 qt5/config/qtcurveconfigbase.ui:3598
@@ -4202,6 +4235,8 @@ msgstr ""
 msgid ""
 "<p>Controls whether QtCurve should draw frames around items in statusbars."
 msgstr ""
+"<p>Určuje, zda má QtCurve vykreslovat rámečky kolem prvků ve stavových "
+"lištách."
 
 #. i18n: ectx: property (text), widget (QCheckBox, drawStatusBarFrames)
 #: qt4/config/qtcurveconfigbase.ui:3537 qt5/config/qtcurveconfigbase.ui:3601
@@ -4216,12 +4251,14 @@ msgid ""
 "<p>If enabled, statusbars may be hidden (and re-shown), by using the 'Ctrl-"
 "Alt-S' key combination."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, lze stavové panely skrýt (a znovu zobrazit) "
+"pomocí klávesové zkratky 'Ctrl-Alt-S'."
 
 #. i18n: ectx: property (text), widget (QCheckBox, statusbarHiding_keyboard)
 #: qt4/config/qtcurveconfigbase.ui:3554 qt5/config/qtcurveconfigbase.ui:3618
 #, kde-format
 msgid "Use Ctrl-Alt-S (experimental)"
-msgstr ""
+msgstr "Použít Ctrl-Alt-S (experimentální)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, statusbarHiding_kwin)
 #: qt4/config/qtcurveconfigbase.ui:3561 qt5/config/qtcurveconfigbase.ui:3625
@@ -4230,12 +4267,14 @@ msgid ""
 "<p>If enabled, statusbars may be hidden (and re-shown), by using a special "
 "button in the QtCurve kwin decoration."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, lze stavové panely skrýt (a znovu zobrazit) "
+"pomocí speciálního tlačítka v dekoraci kwin aplikace QtCurve."
 
 #. i18n: ectx: property (text), widget (QLabel, label_73)
 #: qt4/config/qtcurveconfigbase.ui:3575 qt5/config/qtcurveconfigbase.ui:3639
 #, kde-format
 msgid "Titlebar appearance:"
-msgstr ""
+msgstr "Vzhled záhlaví:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, dwtAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3582 qt5/config/qtcurveconfigbase.ui:3646
@@ -4244,6 +4283,8 @@ msgid ""
 "<p>Defines the gradient used to draw the background of the 'title' part of a "
 "dock windows."
 msgstr ""
+"<p>Určuje přechod použitý pro vykreslení pozadí části 'title' dokovacího "
+"okna."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtRoundTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3589 qt5/config/qtcurveconfigbase.ui:3653
@@ -4252,18 +4293,20 @@ msgid ""
 "<p>If enabled, only the top (for horizontal dock windows), or left (for "
 "vertical dock windows) will be rounded."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, budou zaobleny pouze horní okraje (u "
+"vodorovně ukotvených oken) nebo levé okraje (u svisle ukotvených oken)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtRoundTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3592 qt5/config/qtcurveconfigbase.ui:3656
 #, kde-format
 msgid "Round top/left only"
-msgstr ""
+msgstr "Zaoblit pouze nahoře a vlevo"
 
 #. i18n: ectx: property (text), widget (QLabel, label_76)
 #: qt4/config/qtcurveconfigbase.ui:3599 qt5/config/qtcurveconfigbase.ui:3663
 #, kde-format
 msgid "Use window settings for:"
-msgstr ""
+msgstr "Použít nastavení okna pro:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtBtnAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3606 qt5/config/qtcurveconfigbase.ui:3670
@@ -4274,12 +4317,16 @@ msgid ""
 "have their symbols drawn until the mouse hovers over (when the button "
 "background will be drawn)."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, budou tlačítka v oknech doku vypadat (a "
+"fungovat) podobně jako tlačítka ve standardních oknech; v opačném případě se "
+"budou zobrazovat pouze jejich symboly, dokud nad nimi neprojde kurzor myši "
+"(tehdy se vykreslí pozadí tlačítka)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtBtnAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3609 qt5/config/qtcurveconfigbase.ui:3673
 #, kde-format
 msgid "Button appearance"
-msgstr ""
+msgstr "Vzhled tlačítka"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3616 qt5/config/qtcurveconfigbase.ui:3680
@@ -4289,6 +4336,9 @@ msgid ""
 "color settings of standard windows, otherwise they will use the standard "
 "background color."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, pozadí záhlaví oken v doku bude mít barvu "
+"nastavenou ve standardních oknech; v opačném případě bude použita standardní "
+"barva pozadí."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3619 qt5/config/qtcurveconfigbase.ui:3683
@@ -4303,6 +4353,9 @@ msgid ""
 "<p>If enabled, the font of dock window titlebars will have use the font "
 "settings of standard windows, otherwise they will use the standard font."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, budou se pro titulní lišty oken v doku "
+"používat nastavení písma standardních oken; v opačném případě se použije "
+"standardní písmo."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtFontAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3629 qt5/config/qtcurveconfigbase.ui:3693
@@ -4317,6 +4370,9 @@ msgid ""
 "<p>If enabled, the text of dock window titlebars will have use the text "
 "alignment settings of standard windows, otherwise they will be left aligned."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, bude se text v záhlavích oken doku řídit "
+"nastavením zarovnání textu standardních oken; v opačném případě bude "
+"zarovnán vlevo."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtTextAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3639 qt5/config/qtcurveconfigbase.ui:3703
@@ -4332,6 +4388,9 @@ msgid ""
 "effect settings of standard windows, otherwise they will be drawn with no "
 "effect."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, text v záhlavích oken doku bude používat "
+"nastavení textových efektů standardních oken; v opačném případě bude "
+"vykreslen bez jakýchkoli efektů."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtEffectAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3649 qt5/config/qtcurveconfigbase.ui:3713
@@ -4346,6 +4405,9 @@ msgid ""
 "<p>If enabled, the icons of dock window titlebars will have use the colors "
 "of standard window icons, otherwise they will use the text colour setting."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, ikony v záhlavích oken v doku budou mít barvy "
+"standardních ikon oken; v opačném případě budou používat nastavení barvy "
+"textu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtIconColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3659 qt5/config/qtcurveconfigbase.ui:3723
@@ -4357,7 +4419,7 @@ msgstr "Barvy ikon"
 #: qt4/config/qtcurveconfigbase.ui:3673 qt5/config/qtcurveconfigbase.ui:3737
 #, kde-format
 msgid "Dialog buttons:"
-msgstr ""
+msgstr "Tlačítka dialogu:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gtkButtonOrder)
 #: qt4/config/qtcurveconfigbase.ui:3680 qt5/config/qtcurveconfigbase.ui:3744
@@ -4366,12 +4428,15 @@ msgid ""
 "<p>If enabled, dialogs will use the 'Cancel / OK' button order as used in "
 "the GNOME and OSX desktops, otherwise the 'OK / Cancel' order will be used."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, budou dialogová okna používat pořadí tlačítek "
+"'Zrušit / OK', jaké se používá v prostředích GNOME a OS X; v opačném případě "
+"bude použito pořadí 'OK / Zrušit'."
 
 #. i18n: ectx: property (text), widget (QCheckBox, gtkButtonOrder)
 #: qt4/config/qtcurveconfigbase.ui:3683 qt5/config/qtcurveconfigbase.ui:3747
 #, kde-format
 msgid "Use Gtk button order"
-msgstr ""
+msgstr "Použít pořadí tlačítek Gtk"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, reorderGtkButtons)
 #: qt4/config/qtcurveconfigbase.ui:3690 qt5/config/qtcurveconfigbase.ui:3754
@@ -4381,12 +4446,16 @@ msgid ""
 "attempt to manually set the order of buttons in Gtk dialogs.</p><p><b>NOTE:</"
 "b> This is experimental, and may produce unexpected results!</p>"
 msgstr ""
+"<p>Je-li tato možnost zapnutá a možnost 'Použít pořadí tlačítek Gtk' není "
+"zapnutá, QtCurve se pokusí ručně nastavit pořadí tlačítek v dialogových "
+"oknech Gtk.</p><p><b>POZNÁMKA:</b> Jedná se o experimentální funkci, která "
+"může vést k neočekávaným výsledkům!</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, reorderGtkButtons)
 #: qt4/config/qtcurveconfigbase.ui:3693 qt5/config/qtcurveconfigbase.ui:3757
 #, kde-format
 msgid "Manually re-order Gtk buttons"
-msgstr ""
+msgstr "Ruční změna pořadí tlačítek GTK"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stdBtnSizes)
 #: qt4/config/qtcurveconfigbase.ui:3701
@@ -4398,12 +4467,18 @@ msgid ""
 "appearance than standard buttons. QtCurve attempts to mimic this for KDE4 "
 "applications - this may be disabled by enabling this option.</p>"
 msgstr ""
+"<p>Tlačítka s automatickým výchozím nastavením jsou tlačítka, která se mohou "
+"stát 'výchozími' – tj. reagují na stisk 'Return' ze strany uživatele.</p>\n"
+"<p>V aplikacích Gtk2 vypadá většina tlačítek s automatickým výchozím "
+"nastavením vyšší než standardní tlačítka. QtCurve se snaží tento vzhled "
+"napodobit v aplikacích KDE4 – tuto funkci lze deaktivovat zapnutím této "
+"volby.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, stdBtnSizes)
 #: qt4/config/qtcurveconfigbase.ui:3704
 #, kde-format
 msgid "Use standard size for 'auto-default' buttons (KDE4)"
-msgstr ""
+msgstr "Použít standardní velikost pro tlačítka 'auto-default' (KDE4)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_79)
 #: qt4/config/qtcurveconfigbase.ui:3711 qt5/config/qtcurveconfigbase.ui:3775
@@ -4418,30 +4493,32 @@ msgid ""
 "<p>Enable this option so that QtCurve can attempt to map from the KDE icon "
 "names to their Gtk equivalent for Gtk applications."
 msgstr ""
+"<p>Tuto možnost zapněte, aby se QtCurve mohlo pokusit přiřadit názvy ikon "
+"KDE k jejich ekvivalentům v Gtk pro aplikace Gtk."
 
 #. i18n: ectx: property (text), widget (QCheckBox, mapKdeIcons)
 #: qt4/config/qtcurveconfigbase.ui:3721 qt5/config/qtcurveconfigbase.ui:3785
 #, kde-format
 msgid "Use KDE equivalent"
-msgstr ""
+msgstr "Použít ekvivalent v KDE"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: qt4/config/qtcurveconfigbase.ui:3728 qt5/config/qtcurveconfigbase.ui:3792
 #, kde-format
 msgid "Password character:"
-msgstr ""
+msgstr "Znak hesla:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, passwordChar)
 #: qt4/config/qtcurveconfigbase.ui:3741 qt5/config/qtcurveconfigbase.ui:3805
 #, kde-format
 msgid "<p>Sets the character used to hide password entries."
-msgstr ""
+msgstr "<p>Nastaví znak, který se používá ke skrytí zadávaného hesla."
 
 #. i18n: ectx: property (text), widget (QLabel, label_77)
 #: qt4/config/qtcurveconfigbase.ui:3748 qt5/config/qtcurveconfigbase.ui:3812
 #, kde-format
 msgid "Gtk expander highlight:"
-msgstr ""
+msgstr "Zvýraznění v Gtk Expanderu:"
 
 #. i18n: ectx: property (text), widget (QLabel, shadowSizeLabel)
 #: qt4/config/qtcurveconfigbase.ui:3765 qt5/config/qtcurveconfigbase.ui:3829
@@ -4456,12 +4533,14 @@ msgid ""
 "<p>Sets the base value used for determining drop shadow sizes.</p><p>X11 "
 "only.</p>"
 msgstr ""
+"<p>Nastaví základní hodnotu používanou pro určení velikosti stínů.</"
+"p><p>Pouze pro X11.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_81)
 #: qt4/config/qtcurveconfigbase.ui:3788 qt5/config/qtcurveconfigbase.ui:3852
 #, kde-format
 msgid "No background gradient:"
-msgstr ""
+msgstr "Bez pozadí s přechodem:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noBgndGradientApps)
 #: qt4/config/qtcurveconfigbase.ui:3795 qt5/config/qtcurveconfigbase.ui:3859
@@ -4471,12 +4550,15 @@ msgid ""
 "background gradient setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací oddělených čárkami, u nichž by nemělo být použito "
+"nastavení pozadí s přechodem. </p><p>Použijte <i>gtk</i> k deaktivaci u "
+"všech aplikací Gtk2.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_82)
 #: qt4/config/qtcurveconfigbase.ui:3802 qt5/config/qtcurveconfigbase.ui:3866
 #, kde-format
 msgid "No background image:"
-msgstr ""
+msgstr "Žádný obrázek na pozadí:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noBgndImageApps)
 #: qt4/config/qtcurveconfigbase.ui:3809 qt5/config/qtcurveconfigbase.ui:3873
@@ -4486,12 +4568,15 @@ msgid ""
 "background image setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací oddělených čárkami, u nichž by se nemělo používat "
+"nastavení pozadí. </p><p>Použijte <i>gtk</i> k deaktivaci u všech aplikací "
+"Gtk2.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_81b)
 #: qt4/config/qtcurveconfigbase.ui:3816 qt5/config/qtcurveconfigbase.ui:3880
 #, kde-format
 msgid "No background opacity:"
-msgstr ""
+msgstr "Žádná průhlednost pozadí:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noBgndOpacityApps)
 #: qt4/config/qtcurveconfigbase.ui:3823 qt5/config/qtcurveconfigbase.ui:3887
@@ -4501,12 +4586,15 @@ msgid ""
 "background opacity setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací oddělených čárkami, u nichž by nemělo být použito "
+"nastavení průhlednosti pozadí. </p><p>Použijte <i>gtk</i> k deaktivaci u "
+"všech aplikací Gtk2.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_81mnu)
 #: qt4/config/qtcurveconfigbase.ui:3830 qt5/config/qtcurveconfigbase.ui:3894
 #, kde-format
 msgid "No menu opacity (and no alpha channel for Gtk2):"
-msgstr ""
+msgstr "Žádná průhlednost nabídky (a žádný alfa kanál pro Gtk2):"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noMenuBgndOpacityApps)
 #: qt4/config/qtcurveconfigbase.ui:3837 qt5/config/qtcurveconfigbase.ui:3901
@@ -4517,12 +4605,16 @@ msgid ""
 "alpha-channel to smoothly round tooltips and popup menus.</i></p><p>Use "
 "<i>gtk</i> to disable for all Gtk2 applications.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací oddělených čárkami, které by neměly používat "
+"nastavení průhlednosti nabídek.</p><p><i>U Gtk2 tato volba také zakáže "
+"použití alfa kanálu pro plynulé zaoblení popisků a vyskakovacích nabídek.</"
+"i></p><p>Použijte <i>gtk</i> k deaktivaci u všech aplikací Gtk2.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_82y)
 #: qt4/config/qtcurveconfigbase.ui:3844 qt5/config/qtcurveconfigbase.ui:3908
 #, kde-format
 msgid "No menu stripe:"
-msgstr ""
+msgstr "Bez pruhu nabídky:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noMenuStripeApps)
 #: qt4/config/qtcurveconfigbase.ui:3851 qt5/config/qtcurveconfigbase.ui:3915
@@ -4532,12 +4624,15 @@ msgid ""
 "menu stripe setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací oddělených čárkami, u nichž by nemělo být použito "
+"nastavení pruhu v nabídce. </p><p>Použijte <i>gtk</i> k deaktivaci u všech "
+"aplikací Gtk2.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_83)
 #: qt4/config/qtcurveconfigbase.ui:3858 qt5/config/qtcurveconfigbase.ui:3922
 #, kde-format
 msgid "Use Qt file dialog:"
-msgstr ""
+msgstr "Použít dialogové okno pro výběr souboru v Qt:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, useQtFileDialogApps)
 #: qt4/config/qtcurveconfigbase.ui:3865
@@ -4546,12 +4641,14 @@ msgid ""
 "<p>Comma separated list of names of Qt4 applications which should not use "
 "the KDE4 file dialog."
 msgstr ""
+"<p>Seznam názvů aplikací Qt4, oddělených čárkami, které by neměly používat "
+"dialogové okno pro výběr souborů KDE4."
 
 #. i18n: ectx: property (text), widget (QLabel, label_83a)
 #: qt4/config/qtcurveconfigbase.ui:3872 qt5/config/qtcurveconfigbase.ui:3936
 #, kde-format
 msgid "Save menubar visibility:"
-msgstr ""
+msgstr "Uložit nastavení viditelnosti panelu nabídek:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, menubarApps)
 #: qt4/config/qtcurveconfigbase.ui:3879
@@ -4562,12 +4659,16 @@ msgid ""
 "set for all KDE applications. The menubar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací KDE4 oddělený čárkami, u nichž musí QtCurve ručně "
+"ukládat, zda je panel nabídek skrytý či nikoli.</p><p>Použijte <i>kde</i> k "
+"nastavení pro všechny aplikace KDE. Stav panelu nabídek u aplikací Gtk2 se "
+"vždy ukládá ručně.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_89)
 #: qt4/config/qtcurveconfigbase.ui:3886 qt5/config/qtcurveconfigbase.ui:3950
 #, kde-format
 msgid "Save statusbar visibility:"
-msgstr ""
+msgstr "Uložit viditelnost stavového panelu:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, statusbarApps)
 #: qt4/config/qtcurveconfigbase.ui:3893
@@ -4578,12 +4679,16 @@ msgid ""
 "to set for all KDE applications. The statusbar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací KDE4 oddělený čárkami, u nichž musí QtCurve ručně "
+"ukládat, zda je stavový panel skrytý nebo ne.</p><p>Pro nastavení pro "
+"všechny aplikace KDE použijte <i>kde</i>. Stav stavového panelu u aplikací "
+"Gtk2 se vždy ukládá ručně.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_89a)
 #: qt4/config/qtcurveconfigbase.ui:3900 qt5/config/qtcurveconfigbase.ui:3964
 #, kde-format
 msgid "Force non-native menubar:"
-msgstr ""
+msgstr "Vynutit použití nenativní lišty panelů nabídek:"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, nonnativeMenubarApps)
 #: qt4/config/qtcurveconfigbase.ui:3907
@@ -4595,6 +4700,11 @@ msgid ""
 "and Qt5 applications. Applications need to be restarted for changes to take "
 "effect.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>Seznam názvů aplikací KDE/Qt oddělených čárkami, u "
+"nichž musí QtCurve nařídit Qt, aby nepoužívalo nativní panel nabídek.</"
+"p><p>Tato funkce má účinek pouze v systému Mac OS X/macOS a je určena pro "
+"použití s aplikacemi KF5 a Qt5. Aby se změny projevily, je třeba aplikace "
+"restartovat.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_101)
 #: qt4/config/qtcurveconfigbase.ui:3936 qt5/config/qtcurveconfigbase.ui:4000
@@ -4612,6 +4722,15 @@ msgid ""
 "</p>\n"
 "<p><code>QtCurve: Application name: \"firefox\"</code></p></i>"
 msgstr ""
+"<i><p>Do výše uvedených seznamů je třeba zadat název spustitelného souboru. "
+"Například u aplikace Google Earth je to ve skutečnosti \"googleearth-bin\". "
+"Pro deaktivaci všech aplikací Gtk2 můžete použít \"gtk2\" a pro všechny "
+"aplikace KDE/Qt pak \"kde\".</p>\n"
+"<p>Chcete-li zjistit název, který QtCurve rozpozná, můžete spustit aplikaci "
+"z okna konsole pomocí následující syntaxe (příklad je pro Firefox):</p>\n"
+"<p><code>QTCURVE_DEBUG=1 firefox</code></p>\n"
+"<p>Tím se v QtCurve zobrazí rozpoznaný název procesu, a to následovně:</p>\n"
+"<p><code>QtCurve: Název aplikace: \"firefox\"</code></p></i>"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, exportKde3Button)
 #. i18n: ectx: property (toolTip), widget (QPushButton, exportKde3Button)
@@ -4622,13 +4741,16 @@ msgid ""
 "used by KDE3 applications. This creates the relevant entries within the KDE3 "
 "kdeglobals file."
 msgstr ""
+"<p>Exportuje aktuální nastavení palety barev a písma, aby je mohly využívat "
+"aplikace KDE3. Tím se vytvoří příslušné položky v souboru kdeglobals pro "
+"KDE3."
 
 #. i18n: ectx: property (text), widget (KPushButton, exportKde3Button)
 #. i18n: ectx: property (text), widget (QPushButton, exportKde3Button)
 #: qt4/config/qtcurveconfigbase.ui:3956 qt5/config/qtcurveconfigbase.ui:4020
 #, kde-format
 msgid "Export colors and fonts for KDE3 applications..."
-msgstr ""
+msgstr "Export barev a písem pro aplikace KDE3..."
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, exportQt3Button)
 #. i18n: ectx: property (toolTip), widget (QPushButton, exportQt3Button)
@@ -4639,19 +4761,22 @@ msgid ""
 "used by pure-Qt3 applications. This creates the relevant entries within the "
 "Qt3 ~/.qt/qtrc file."
 msgstr ""
+"<p>Exportuje aktuální nastavení palety barev a písem, aby je mohly využívat "
+"aplikace napsané čistě v Qt3. Tím se vytvoří příslušné položky v souboru ~/."
+"qt/qtrc pro Qt3."
 
 #. i18n: ectx: property (text), widget (KPushButton, exportQt3Button)
 #. i18n: ectx: property (text), widget (QPushButton, exportQt3Button)
 #: qt4/config/qtcurveconfigbase.ui:3966 qt5/config/qtcurveconfigbase.ui:4030
 #, kde-format
 msgid "Export colors and fonts for pure-Qt3 applications..."
-msgstr ""
+msgstr "Export barev a písem pro aplikace napsané čistě v Qt3..."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, gradCombo)
 #: qt4/config/qtcurveconfigbase.ui:3990 qt5/config/qtcurveconfigbase.ui:4054
 #, kde-format
 msgid "<p>Select the custom gradient to be configured."
-msgstr ""
+msgstr "<p>Vyberte vlastní přechod, který chcete nastavit."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_b)
 #: qt4/config/qtcurveconfigbase.ui:4011 qt5/config/qtcurveconfigbase.ui:4075
@@ -4699,12 +4824,29 @@ msgid ""
 "p>\n"
 "\n"
 msgstr ""
+"<p>Definuje vnitřní ohraničení používané při vykreslování tlačítek atd. s "
+"tímto přechodem.</p>\n"
+"<ul>\n"
+"<li><i>Žádné ohraničení</i> – nevykreslí se žádné vnitřní ohraničení a "
+"přechod bude sahat až k vnějším okrajům.</li>\n"
+"<li><i>Světlé ohraničení</i> – kolem všech okrajů se vykreslí 'světlá' čára."
+"</li>\n"
+"<li><i>3D ohraničení (pouze světlé)</i> – kolem horního a levého okraje se "
+"nakreslí 'světlá' čára.</li>\n"
+"<li><i>3D ohraničení (tmavé a světlé)</i> – kolem horního a levého okraje se "
+"nakreslí 'světlá' čára a kolem spodního a pravého okraje tmavší čára.</li>\n"
+"<li><i>Lesk</i> – Při vykreslení tohoto přechodu na tlačítkách nebo "
+"posuvnících se k hornímu (nebo levému) okraji přidá lesk.</li>\n"
+"</ul>\n"
+"<p><i>Poznámka: Toto nastavení se při vykreslování níže uvedeného náhledu "
+"nepoužívá.</i></p>\n"
+"\n"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: qt4/config/qtcurveconfigbase.ui:4071 qt5/config/qtcurveconfigbase.ui:4135
 #, kde-format
 msgid "Gradient Stop"
-msgstr ""
+msgstr "Zastavení přechodu"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: qt4/config/qtcurveconfigbase.ui:4095 qt5/config/qtcurveconfigbase.ui:4159
@@ -4726,6 +4868,8 @@ msgid ""
 "<p>Set the position of the gradient value. 0% means the top of horizontal "
 "gradients, and the left for vertical gradients."
 msgstr ""
+"<p>Nastaví polohu hodnoty přechodu. Hodnota 0% odpovídá hornímu okraji u "
+"vodorovných přechodů a levému okraji u svislých přechodů."
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, stopValue)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, stopValue)
@@ -4736,13 +4880,15 @@ msgid ""
 "lighten a color by 10%, 90% would darken it by 10%, and 100% would be the "
 "original color."
 msgstr ""
+"<p>Nastaví intenzitu přechodu v zadané pozici. Hodnota 110% barvu zesvětlí o "
+"10%, hodnota 90% ji ztmaví o 10% a hodnota 100% odpovídá původní barvě."
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, stopAlpha)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, stopAlpha)
 #: qt4/config/qtcurveconfigbase.ui:4153 qt5/config/qtcurveconfigbase.ui:4217
 #, kde-format
 msgid "<p>Sets the alpha value of the gradient at the defined position."
-msgstr ""
+msgstr "<p>Nastaví hodnotu průhlednosti přechodu v zadané pozici."
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: qt4/config/qtcurveconfigbase.ui:4210 qt5/config/qtcurveconfigbase.ui:4274
@@ -4754,30 +4900,35 @@ msgid ""
 "<p><i><u>Value</u> has a range of 0% to 200%. A value of 120% implies "
 "lightening by 20%, and a value of 80% implies darkening by 20%</i></p>"
 msgstr ""
+"<p><b>POZNÁMKA: </b></p>\n"
+"<p><i><u>Poloha</u> má rozsah od 0% do 100% – přičemž 0% odpovídá levému "
+"hornímu rohu a 100% pravému dolnímu rohu.</i></p>\n"
+"<p><i><u>Hodnota</u> má rozsah od 0% do 200%. Hodnota 120% znamená "
+"zesvětlení o 20% a hodnota 80% znamená ztmavení o 20%</i></p>"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, previewColor)
 #: qt4/config/qtcurveconfigbase.ui:4248 qt5/config/qtcurveconfigbase.ui:4312
 #, kde-format
 msgid "<p>Set the color to be used in the preview."
-msgstr ""
+msgstr "<p>Nastavit barvu, která se má použít v náhledu."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: qt4/config/qtcurveconfigbase.ui:4263 qt5/config/qtcurveconfigbase.ui:4327
 #, kde-format
 msgid "Shading routine:"
-msgstr ""
+msgstr "Rutina pro stínování:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, shading)
 #: qt4/config/qtcurveconfigbase.ui:4276 qt5/config/qtcurveconfigbase.ui:4340
 #, kde-format
 msgid "<p>Sets the color space that is used when shading a color."
-msgstr ""
+msgstr "<p>Nastaví barevný prostor, který se používá při stínování barvy."
 
 #. i18n: ectx: property (title), widget (QGroupBox, customShading)
 #: qt4/config/qtcurveconfigbase.ui:4283 qt5/config/qtcurveconfigbase.ui:4347
 #, kde-format
 msgid "Use Custom Shades"
-msgstr ""
+msgstr "Použít vlastní odstíny"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: qt4/config/qtcurveconfigbase.ui:4310 qt5/config/qtcurveconfigbase.ui:4374
@@ -4801,12 +4952,30 @@ msgid ""
 "<li>Is used as the border of most widgets.</li>\n"
 "</ol></p></i>"
 msgstr ""
+"<i><p>QtCurve používá různé pevně zakódované hodnoty odstínů k vykreslování "
+"prvků, jako jsou rámečky tlačítek, pozadí stisknutých tlačítek atd. "
+"Následuje stručný přehled toho, jak se jednotlivé odstíny používají – berte "
+"to pouze jako orientační vodítko, protože odstíny se využívají k různým "
+"účelům.</p>\n"
+"<p><ol>\n"
+"<li>Používá se pro světlou část 3D prvků – například pro ohraničení widgetů "
+"karet.</li>\n"
+"<li>Používá se pro světlejší odstín pruhovaných ukazatelů průběhu.</li>\n"
+"<li>Používá se pro tmavou část 3D prvků – například pro ohraničení widgetů "
+"karet.</li>\n"
+"<li>Používá se pro stínované ohraničení zaškrtávacích políček a přepínačů, "
+"ohraničení panelů nástrojů (jsou-li nastaveny na tmavé), tmavou část "
+"zapuštěných/vyvýšených úchytů posuvníků atd.</li>\n"
+"<li>Používá se pro pozadí stisknutých ovládacích prvků a ohraničení panelů "
+"nástrojů (nejsou-li nastaveny na tmavé).</li>\n"
+"<li>Používá se jako ohraničení většiny ovládacích prvků.</li>\n"
+"</ol></p></i>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, customAlphas)
 #: qt4/config/qtcurveconfigbase.ui:4392 qt5/config/qtcurveconfigbase.ui:4456
 #, kde-format
 msgid "Use Custom Alpha Values"
-msgstr ""
+msgstr "Použít vlastní hodnoty alfa"
 
 #. i18n: ectx: property (text), widget (QLabel, label_light_alpha)
 #: qt4/config/qtcurveconfigbase.ui:4401 qt5/config/qtcurveconfigbase.ui:4465
@@ -4824,6 +4993,12 @@ msgid ""
 "alpha value set. This behaviour maybe overridden, and alpha values always "
 "used, by checking the option above.</i></p>"
 msgstr ""
+"<p><i>QtCurve využívá tmavé/světlé okraje k vytvoření efektů obrysů a stínů. "
+"Ve výchozím nastavení se QtCurve snaží k dosažení tohoto efektu zesvětlit "
+"(nebo ztmavit) pozadí nadřazeného prvku – pokud nelze žádný nadřazený prvek "
+"najít, použije se bílá/černá barva s nastavenou hodnotou průhlednosti. Toto "
+"chování lze přepsat a vždy používat hodnoty průhlednosti zaškrtnutím výše "
+"uvedené možnosti.</i></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_dark_alpha)
 #: qt4/config/qtcurveconfigbase.ui:4440 qt5/config/qtcurveconfigbase.ui:4504
@@ -4926,7 +5101,7 @@ msgstr "Karta 2"
 #: qt4/config/stylepreview.ui:275
 #, kde-format
 msgid "Dock Widget"
-msgstr ""
+msgstr "Widget doku"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:310 qt5/config/stylepreview.ui:310
@@ -5031,12 +5206,16 @@ msgid ""
 "One in front with a cross held high\n"
 "Come to wash my sins away..."
 msgstr ""
+"Jedenáct svatých mužů v pláštích\n"
+"Siluety se rýsují proti obloze\n"
+"Jeden vpředu s křížem vztyčeným vysoko\n"
+"Přišli, aby smyli mé hříchy..."
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:546 qt5/config/stylepreview.ui:546
 #, kde-format
 msgid "&Regular item 1"
-msgstr ""
+msgstr "&Běžná položka 1"
 
 #. i18n: ectx: property (shortcut), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:549 qt5/config/stylepreview.ui:549
@@ -5048,7 +5227,7 @@ msgstr "Ctrl+1"
 #: qt4/config/stylepreview.ui:560 qt5/config/stylepreview.ui:560
 #, kde-format
 msgid "Regular &item 2"
-msgstr ""
+msgstr "Běžná &položka 2"
 
 #. i18n: ectx: property (shortcut), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:563 qt5/config/stylepreview.ui:563
@@ -5060,31 +5239,31 @@ msgstr "Ctrl+2"
 #: qt4/config/stylepreview.ui:577 qt5/config/stylepreview.ui:577
 #, kde-format
 msgid "&Checkable item"
-msgstr ""
+msgstr "Polož&ka k zaškrtnutí"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:588 qt5/config/stylepreview.ui:588
 #, kde-format
 msgid "&Exclusive item 1"
-msgstr ""
+msgstr "&Exkluzivní položka 1"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:602 qt5/config/stylepreview.ui:602
 #, kde-format
 msgid "Exclusive &item 2"
-msgstr ""
+msgstr "Exkluzivní &položka 2"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:613 qt5/config/stylepreview.ui:613
 #, kde-format
 msgid "Exclusive item &3"
-msgstr ""
+msgstr "Exkluzivní položka &3"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:621
 #, kde-format
 msgid "regular submenu item"
-msgstr ""
+msgstr "běžná položka podnabídky"
 
 #: qt4/kwin/qtcurveclient.cpp:314 qt5/kwin/qtcurveclient.cpp:314
 #, kde-format
@@ -5201,6 +5380,8 @@ msgid ""
 "<h3>Already Open</h3><p>Another QtCurve configuration dialog is already "
 "open. Please close the other before proceeding."
 msgstr ""
+"<h3>Již otevřeno</h3><p>Další dialogové okno pro konfiguraci QtCurve je již "
+"otevřeno. Než budete pokračovat, zavřete prosím to druhé."
 
 #. i18n: ectx: property (text), widget (QLabel, label_4x)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:38
@@ -5214,7 +5395,7 @@ msgstr "Velikost okraje:"
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:45
 #, kde-format
 msgid "Controls the size of the window borders (bottom, left, and right)."
-msgstr ""
+msgstr "Umožňuje nastavit velikost okrajů okna (spodní, levý a pravý)."
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:55
@@ -5232,13 +5413,16 @@ msgid ""
 "window decoration will be rounded. Otherwise, only the top corners will be "
 "rounded."
 msgstr ""
+"Je-li tato možnost zapnutá a styl QtCurve je nastaven na zaoblený, budou "
+"zaobleny všechny rohy ohraničení okna. V opačném případě budou zaobleny "
+"pouze horní rohy."
 
 #. i18n: ectx: property (text), widget (QCheckBox, roundBottom)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:65
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:65
 #, kde-format
 msgid "Round all corners"
-msgstr ""
+msgstr "Zaoblit všechny rohy"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, borderlessMax)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:72
@@ -5248,13 +5432,15 @@ msgid ""
 "If enabled, all borders (including the titlebar) will be removed from "
 "maximised windows."
 msgstr ""
+"Je-li tato možnost zapnutá, budou z maximalizovaných oken odstraněny všechny "
+"okraje (včetně záhlaví)."
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderlessMax)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:75
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:75
 #, kde-format
 msgid "Remove from maximised windows"
-msgstr ""
+msgstr "Odstranit z maximalizovaných oken"
 
 #. i18n: ectx: property (text), widget (QLabel, outerBorder_label)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:82
@@ -5271,6 +5457,8 @@ msgid ""
 "Adds 1 pixel border around the outside of windows. This is useful if you are "
 "not using desktop effects."
 msgstr ""
+"Přidá 1pixelový rámeček kolem vnějšího okraje oken. To se hodí, pokud "
+"nepoužíváte efekty pracovní plochy."
 
 #. i18n: ectx: property (text), widget (QLabel, innerBorder_label)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:96
@@ -5287,13 +5475,15 @@ msgid ""
 "Adds a 1 pixel dark border between the window contents and the decoration. "
 "This is useful if you are using transparent decorations."
 msgstr ""
+"Vloží 1pixelový tmavý okraj mezi obsah okna a jeho rámeček. To se hodí, "
+"pokud používáte průhledné rámečky."
 
 #. i18n: ectx: property (text), widget (QLabel, groupingLabel)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:110
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:110
 #, kde-format
 msgid "Window grouping:"
-msgstr ""
+msgstr "Seskupení oken:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, grouping)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:117
@@ -5303,13 +5493,15 @@ msgid ""
 "If enabled, QtCurve will allow windows to be grouped - causing the titlebar "
 "to act as a kind-of tab-widget."
 msgstr ""
+"Je-li tato možnost zapnutá, QtCurve umožní seskupování oken – díky čemuž "
+"bude záhlaví okna fungovat jako jakýsi widget karet."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:127
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:127
 #, kde-format
 msgid "Titlebar text padding:"
-msgstr ""
+msgstr "Odsazení textu v záhlaví:"
 
 #. i18n: ectx: property (whatsThis), widget (KIntSpinBox, titleBarPad)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, titleBarPad)
@@ -5321,6 +5513,8 @@ msgid ""
 "titlebar text height. Changing this will affect the height of the titlebar "
 "and its buttons. "
 msgstr ""
+"Určuje velikost dodatečného odsazení nahoře a dole od výšky textu v záhlaví. "
+"Změna této hodnoty ovlivní výšku záhlaví a jeho tlačítek."
 
 #. i18n: ectx: property (suffix), widget (KIntSpinBox, titleBarPad)
 #. i18n: ectx: property (suffix), widget (KIntSpinBox, edgePad)
@@ -5339,7 +5533,7 @@ msgstr "px"
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:144
 #, kde-format
 msgid "Titlebar border padding:"
-msgstr ""
+msgstr "Odsazení okrajů záhlaví:"
 
 #. i18n: ectx: property (whatsThis), widget (KIntSpinBox, edgePad)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, edgePad)
@@ -5350,6 +5544,8 @@ msgid ""
 "Controls the amount of extra padding added to the titlebar border. Changing "
 "this will only affect the height of the titlebar, and not the buttons. "
 msgstr ""
+"Určuje velikost dodatečného odsazení přidaného k okraji záhlaví. Změna "
+"tohoto nastavení ovlivní pouze výšku záhlaví, nikoli tlačítka."
 
 #. i18n: ectx: property (text), widget (QLabel, noteLabel)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:182
@@ -5362,6 +5558,11 @@ msgid ""
 "gradient, or text alignment, please set the appropriate options in the "
 "widget style.</i></p>"
 msgstr ""
+"<p><b>POZNÁMKA:</b> <i>Tato okenní dekorace využívá styl widgetu QtCurve a "
+"sdílí s ním jeho nastavení. Zde jsou zobrazena pouze nastavení, která "
+"používá výhradně tato okenní dekorace. Chcete-li změnit nastavení, jako je "
+"například přechod barev v záhlaví okna nebo zarovnání textu, nastavte "
+"příslušné možnosti ve stylu widgetu.</i></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:217
@@ -5379,6 +5580,8 @@ msgid ""
 "Controls the opacity of the active window decoration. 0% would cause the "
 "decoration to be totally translucent."
 msgstr ""
+"Upravuje průhlednost dekorace aktivního okna. Hodnota 0% by způsobila, že by "
+"dekorace byla zcela průsvitná."
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:246
@@ -5396,13 +5599,15 @@ msgid ""
 "Controls the opacity of the inactive window decoration. 0% would cause the "
 "decoration to be totally translucent."
 msgstr ""
+"Ovládá průhlednost dekorace neaktivního okna. Hodnota 0% by způsobila, že by "
+"dekorace byla zcela průsvitná."
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:275
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:275
 #, kde-format
 msgid "Side and bottom borders:"
-msgstr ""
+msgstr "Boční a spodní okraje:"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, opaqueBorder)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:282
@@ -5412,13 +5617,15 @@ msgid ""
 "If enabled, only the titlebar part of the decoration will use the opacity "
 "setting."
 msgstr ""
+"Je-li tato možnost zapnutá, nastavení průhlednosti se použije pouze na část "
+"dekorace představující záhlaví okna."
 
 #. i18n: ectx: property (text), widget (QCheckBox, opaqueBorder)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:285
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:285
 #, kde-format
 msgid "Ignore opacity settings"
-msgstr ""
+msgstr "Ignorovat nastavení průhlednosti"
 
 #. i18n: ectx: property (text), widget (QLabel, noteLabel_2)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:316
@@ -5429,6 +5636,9 @@ msgid ""
 "titlebar (and border) opacity will be controlled by the style's window and "
 "dialog background opacity settings.</i></p>"
 msgstr ""
+"<p><b>POZNÁMKA:</b> <i>Pokud nastavíte výše uvedené hodnoty na 100%, bude "
+"průhlednost záhlaví okna (a rámečku) řízena nastavením průhlednosti pozadí "
+"okna a dialogového okna v daném stylu.</i></p>"
 
 #. i18n: ectx: attribute (title), widget (QWidget, shadowTab)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:343
@@ -5446,6 +5656,9 @@ msgid ""
 "window manager shadows. This will allow you to specify different shadow "
 "colours, etc, for active and inactive windows."
 msgstr ""
+"Je-li tato možnost zapnutá, bude QtCurve vykreslovat vlastní stíny – a "
+"nebude používat standardní stíny správce oken. To vám umožní nastavit pro "
+"aktivní a neaktivní okna různé barvy stínů atd."
 
 #. i18n: ectx: property (text), widget (QCheckBox, useShadows)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:352
@@ -5523,13 +5736,15 @@ msgid ""
 "If enabled, the shadows of inactive windows will be drawn using the same "
 "gradient routine as that used for active windows."
 msgstr ""
+"Je-li tato možnost zapnutá, budou stíny neaktivních oken vykreslovány pomocí "
+"stejného postupu pro vytváření přechodů, jaký se používá u aktivních oken."
 
 #. i18n: ectx: property (text), widget (QCheckBox, inactiveUsesActiveGradients)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:502
 #: qt5/kwinconfig/qtcurvekwinconfigwidget.ui:502
 #, kde-format
 msgid "As per active windows"
-msgstr ""
+msgstr "Podle aktivních oken"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gbLabel_centred)
 #: qt5/config/qtcurveconfigbase.ui:724
@@ -5544,18 +5759,22 @@ msgid ""
 "<p>In Gtk, the list that is attached to a combo-box appears in the same "
 "style as a popup-menu. KDE has the ability to mimic this look.</p>"
 msgstr ""
+"<p>V GTK se seznam připojený ke kombinovanému poli zobrazuje ve stejném "
+"stylu jako rozbalovací nabídka. KDE dokáže tento vzhled napodobit.</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_useHover)
 #: qt5/config/qtcurveconfigbase.ui:2453
 #, kde-format
 msgid "<p>If enabled, symbols will use the KDE hover color when moused-over."
 msgstr ""
+"<p>Je-li tato možnost zapnutá, budou symboly při najetí myší zobrazovat "
+"barvu KDE."
 
 #. i18n: ectx: property (text), widget (QLabel, label_45)
 #: qt5/config/qtcurveconfigbase.ui:3315
 #, kde-format
 msgid "Sub-menu open delay:"
-msgstr ""
+msgstr "Zpoždění otevření podnabídky:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuCloseDelay)
 #: qt5/config/qtcurveconfigbase.ui:3419
@@ -5563,6 +5782,7 @@ msgstr ""
 msgid ""
 "Defines the delay before a sub-menu closes. Applicable on Qt5.5 or later"
 msgstr ""
+"Určuje dobu, po které se podnabídka zavře. Platí pro Qt 5.5 a novější verze"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stdBtnSizes)
 #: qt5/config/qtcurveconfigbase.ui:3765
@@ -5574,12 +5794,18 @@ msgid ""
 "appearance than standard buttons. QtCurve attempts to mimic this for KDE "
 "applications - this may be disabled by enabling this option.</p>"
 msgstr ""
+"<p>Tlačítka s automatickým výchozím nastavením jsou tlačítka, která se mohou "
+"stát 'výchozími' – tj. reagují na stisk 'Return' ze strany uživatele.</p>\n"
+"<p>V aplikacích Gtk2 vypadá většina tlačítek s automatickým výchozím "
+"nastavením vyšší než standardní tlačítka. QtCurve se snaží tento vzhled "
+"napodobit v aplikacích KDE – tuto funkci lze deaktivovat zapnutím této volby."
+"</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, stdBtnSizes)
 #: qt5/config/qtcurveconfigbase.ui:3768
 #, kde-format
 msgid "Use standard size for 'auto-default' buttons (KDE)"
-msgstr ""
+msgstr "Použít standardní velikost pro tlačítka 'auto-default' (KDE)"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, useQtFileDialogApps)
 #: qt5/config/qtcurveconfigbase.ui:3929
@@ -5588,6 +5814,8 @@ msgid ""
 "<p>Comma separated list of names of Qt4 applications which should not use "
 "the KDE file dialog."
 msgstr ""
+"<p>Seznam názvů aplikací Qt, oddělených čárkami, které by neměly používat "
+"dialogové okno pro výběr souborů KDE4."
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, menubarApps)
 #: qt5/config/qtcurveconfigbase.ui:3943
@@ -5598,6 +5826,10 @@ msgid ""
 "set for all KDE applications. The menubar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací KDE oddělený čárkami, u nichž musí QtCurve ručně "
+"ukládat, zda je panel nabídek skrytý či nikoli.</p><p>Použijte <i>kde</i> k "
+"nastavení pro všechny aplikace KDE. Stav panelu nabídek u aplikací Gtk2 se "
+"vždy ukládá ručně.</p>"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, statusbarApps)
 #: qt5/config/qtcurveconfigbase.ui:3957
@@ -5608,6 +5840,10 @@ msgid ""
 "to set for all KDE applications. The statusbar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>Seznam názvů aplikací KDE oddělený čárkami, u nichž musí QtCurve ručně "
+"ukládat, zda je stavový panel skrytý nebo ne.</p><p>Pro nastavení pro "
+"všechny aplikace KDE použijte <i>kde</i>. Stav stavového panelu u aplikací "
+"Gtk2 se vždy ukládá ručně.</p>"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, nonnativeMenubarApps)
 #: qt5/config/qtcurveconfigbase.ui:3971
@@ -5621,6 +5857,12 @@ msgid ""
 "menu. Applications need to be restarted for changes to take effect.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>Seznam názvů aplikací KDE/Qt oddělených čárkami, u "
+"nichž musí QtCurve nařídit Qt, aby nepoužívalo nativní panel nabídek.</"
+"p><p>Vyzkoušejte toto na Macu u aplikací, u nichž se určité položky nabídky "
+"nechovají podle očekávání, pokud jsou součástí panelů nabídek v horní liště "
+"ve stylu Macu, ale chovají se správně například v kontextové nabídce. Aby se "
+"změny projevily, je třeba aplikace restartovat.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton1)
 #: qt5/config/stylepreview.ui:79
@@ -5638,10 +5880,10 @@ msgstr "Přepínací &tlačítko"
 #: qt5/config/stylepreview.ui:275
 #, kde-format
 msgid "&Dock Widget"
-msgstr ""
+msgstr "&Widget doku"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt5/config/stylepreview.ui:621
 #, kde-format
 msgid "&regular submenu item"
-msgstr ""
+msgstr "&běžná položka podnabídky"
