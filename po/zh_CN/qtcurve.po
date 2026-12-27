@@ -20,12 +20,14 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "KDE 中国"
+msgstr "KDE 中国, Guo Yunhe, Henry Hu, JD Wang, shlinux, Tyson Tan"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "kde-china@kde.org"
+msgstr ""
+"kde-china@kde.org, i@guoyunhe.me, henryhu@kde.org, q756809891@kde.org, "
+"shlinux@kde.org, tds00@qq.com"
 
 #: qt4/config/exportthemedialog.cpp:42 qt5/config/exportthemedialog.cpp:47
 #: qt6/config/exportthemedialog.cpp:47
@@ -61,7 +63,7 @@ msgstr "基于 QtCurve 的主题"
 #: qt6/config/exportthemedialog.cpp:88
 #, kde-format
 msgid "Name is empty!"
-msgstr "名字为空！"
+msgstr "名字为空。"
 
 #: qt4/config/exportthemedialog.cpp:97 qt5/config/exportthemedialog.cpp:106
 #: qt6/config/exportthemedialog.cpp:106
@@ -70,35 +72,35 @@ msgid ""
 "Successfully created:\n"
 "%1"
 msgstr ""
-"成功建立：\n"
+"创建成功：\n"
 "%1"
 
 #: qt4/config/exportthemedialog.cpp:100 qt5/config/exportthemedialog.cpp:109
 #: qt6/config/exportthemedialog.cpp:109
 #, kde-format
 msgid "Failed to create file: %1"
-msgstr "无法创建文件：%1"
+msgstr "创建文件失败：%1"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: qt4/config/imageproperties.ui:17 qt5/config/imageproperties.ui:17
 #: qt6/config/imageproperties.ui:17
 #, kde-format
 msgid "File:"
-msgstr ""
+msgstr "文件："
 
 #. i18n: ectx: property (text), widget (QCheckBox, scaleImage)
 #: qt4/config/imageproperties.ui:27 qt5/config/imageproperties.ui:27
 #: qt6/config/imageproperties.ui:27
 #, kde-format
 msgid "Scale to:"
-msgstr ""
+msgstr "缩放到："
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: qt4/config/imageproperties.ui:49 qt5/config/imageproperties.ui:49
 #: qt6/config/imageproperties.ui:49
 #, kde-format
 msgid "x"
-msgstr ""
+msgstr "x"
 
 #. i18n: ectx: property (text), widget (QLabel, posLabel)
 #. i18n: ectx: property (text), widget (QLabel, label_5)
@@ -107,14 +109,14 @@ msgstr ""
 #: qt6/config/imageproperties.ui:62 qt6/config/qtcurveconfigbase.ui:4152
 #, kde-format
 msgid "Position:"
-msgstr ""
+msgstr "位置："
 
 #. i18n: ectx: property (text), widget (QLabel, onBorderLabel)
 #: qt4/config/imageproperties.ui:73 qt5/config/imageproperties.ui:73
 #: qt6/config/imageproperties.ui:73
 #, kde-format
 msgid "On window border:"
-msgstr ""
+msgstr "在窗口边框上："
 
 #. i18n: ectx: property (text), widget (QCheckBox, onBorder)
 #. i18n: ectx: property (text), widget (QCheckBox, lvLines)
@@ -139,70 +141,70 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:120
 #, kde-format
 msgid "Enabled"
-msgstr ""
+msgstr "启用"
 
 #: qt4/config/imagepropertiesdialog.cpp:39
 #: qt5/config/imagepropertiesdialog.cpp:42
 #: qt6/config/imagepropertiesdialog.cpp:42
 #, kde-format
 msgid "Top left"
-msgstr "左上方"
+msgstr "顶部左侧"
 
 #: qt4/config/imagepropertiesdialog.cpp:40
 #: qt5/config/imagepropertiesdialog.cpp:43
 #: qt6/config/imagepropertiesdialog.cpp:43
 #, kde-format
 msgid "Top middle"
-msgstr "中上方"
+msgstr "顶部居中"
 
 #: qt4/config/imagepropertiesdialog.cpp:41
 #: qt5/config/imagepropertiesdialog.cpp:44
 #: qt6/config/imagepropertiesdialog.cpp:44
 #, kde-format
 msgid "Top right"
-msgstr "右上方"
+msgstr "顶部右侧"
 
 #: qt4/config/imagepropertiesdialog.cpp:42
 #: qt5/config/imagepropertiesdialog.cpp:45
 #: qt6/config/imagepropertiesdialog.cpp:45
 #, kde-format
 msgid "Bottom left"
-msgstr "左下方"
+msgstr "底部左侧"
 
 #: qt4/config/imagepropertiesdialog.cpp:43
 #: qt5/config/imagepropertiesdialog.cpp:46
 #: qt6/config/imagepropertiesdialog.cpp:46
 #, kde-format
 msgid "Bottom middle"
-msgstr "中下方"
+msgstr "底部居中"
 
 #: qt4/config/imagepropertiesdialog.cpp:44
 #: qt5/config/imagepropertiesdialog.cpp:47
 #: qt6/config/imagepropertiesdialog.cpp:47
 #, kde-format
 msgid "Bottom right"
-msgstr "右下方"
+msgstr "底部右侧"
 
 #: qt4/config/imagepropertiesdialog.cpp:45
 #: qt5/config/imagepropertiesdialog.cpp:48
 #: qt6/config/imagepropertiesdialog.cpp:48
 #, kde-format
 msgid "Left middle"
-msgstr "左中方"
+msgstr "左侧居中"
 
 #: qt4/config/imagepropertiesdialog.cpp:46
 #: qt5/config/imagepropertiesdialog.cpp:49
 #: qt6/config/imagepropertiesdialog.cpp:49
 #, kde-format
 msgid "Right middle"
-msgstr "右中方"
+msgstr "右侧居中"
 
 #: qt4/config/imagepropertiesdialog.cpp:47
 #: qt5/config/imagepropertiesdialog.cpp:50
 #: qt6/config/imagepropertiesdialog.cpp:50
 #, kde-format
 msgid "Centred"
-msgstr "正中方"
+msgstr "中间"
 
 #: qt4/config/imagepropertiesdialog.cpp:60
 #: qt5/config/imagepropertiesdialog.cpp:66
@@ -319,7 +321,7 @@ msgstr "菜单背景"
 #: qt6/config/qtcurveconfig.cpp:546 qt6/config/qtcurveconfig.cpp:637
 #, kde-format
 msgid "Darken"
-msgstr "变暗"
+msgstr "调暗"
 
 #: qt4/config/qtcurveconfig.cpp:547 qt4/kwinconfig/qtcurvekwinconfig.cpp:48
 #: qt5/config/qtcurveconfig.cpp:548 qt5/kwinconfig/qtcurvekwinconfig.cpp:45
@@ -333,7 +335,7 @@ msgstr "标题栏"
 #: qt6/config/qtcurveconfig.cpp:570 qt6/config/qtcurveconfig.cpp:2272
 #, kde-format
 msgid "Custom gradient %1"
-msgstr "自定义渐变度%1"
+msgstr "自定义渐变 %1"
 
 #. i18n: ectx: property (text), widget (QCheckBox, flatSbarButtons)
 #: qt4/config/qtcurveconfig.cpp:573 qt4/config/qtcurveconfigbase.ui:1040
@@ -384,7 +386,7 @@ msgstr "标准渐变"
 #: qt6/config/qtcurveconfig.cpp:581
 #, kde-format
 msgid "Harsh gradient"
-msgstr "迅速渐变"
+msgstr "硬朗渐变"
 
 #: qt4/config/qtcurveconfig.cpp:581 qt5/config/qtcurveconfig.cpp:582
 #: qt6/config/qtcurveconfig.cpp:582
@@ -402,7 +404,7 @@ msgstr "深色反向渐变"
 #: qt6/config/qtcurveconfig.cpp:584
 #, kde-format
 msgid "Split gradient"
-msgstr "分开渐变"
+msgstr "分割渐变"
 
 #: qt4/config/qtcurveconfig.cpp:584 qt5/config/qtcurveconfig.cpp:585
 #: qt6/config/qtcurveconfig.cpp:585
@@ -441,7 +443,7 @@ msgstr "平铺图像"
 #: qt6/config/qtcurveconfig.cpp:619
 #, kde-format
 msgid "Sunken lines"
-msgstr "凹线条"
+msgstr "凹陷线条"
 
 #: qt4/config/qtcurveconfig.cpp:619 qt5/config/qtcurveconfig.cpp:620
 #: qt6/config/qtcurveconfig.cpp:620
@@ -453,7 +455,7 @@ msgstr "扁平线条"
 #: qt6/config/qtcurveconfig.cpp:621
 #, kde-format
 msgid "Dots"
-msgstr "点"
+msgstr "多点"
 
 #: qt4/config/qtcurveconfig.cpp:623 qt5/config/qtcurveconfig.cpp:624
 #: qt6/config/qtcurveconfig.cpp:624
@@ -471,7 +473,7 @@ msgstr "虚线"
 #: qt6/config/qtcurveconfig.cpp:632
 #, kde-format
 msgid "Corner indicator"
-msgstr "角落指示"
+msgstr "角落指示色"
 
 #: qt4/config/qtcurveconfig.cpp:632 qt5/config/qtcurveconfig.cpp:633
 #: qt6/config/qtcurveconfig.cpp:633
@@ -495,19 +497,19 @@ msgstr "选中背景着色"
 #: qt6/config/qtcurveconfig.cpp:636
 #, kde-format
 msgid "A slight glow"
-msgstr "微弱光亮"
+msgstr "轻微发光"
 
 #: qt4/config/qtcurveconfig.cpp:637 qt5/config/qtcurveconfig.cpp:638
 #: qt6/config/qtcurveconfig.cpp:638
 #, kde-format
 msgid "Use selected background color"
-msgstr "使用选中背景色"
+msgstr "使用选中的背景颜色"
 
 #: qt4/config/qtcurveconfig.cpp:638 qt5/config/qtcurveconfig.cpp:639
 #: qt6/config/qtcurveconfig.cpp:639
 #, kde-format
 msgid "No indicator"
-msgstr "无指示器"
+msgstr "无指示色"
 
 #: qt4/config/qtcurveconfig.cpp:643 qt5/config/qtcurveconfig.cpp:644
 #: qt6/config/qtcurveconfig.cpp:644
@@ -519,13 +521,13 @@ msgstr "KDE"
 #: qt6/config/qtcurveconfig.cpp:645
 #, kde-format
 msgid "MS Windows"
-msgstr "微软Windows"
+msgstr "Windows"
 
 #: qt4/config/qtcurveconfig.cpp:645 qt5/config/qtcurveconfig.cpp:646
 #: qt6/config/qtcurveconfig.cpp:646
 #, kde-format
 msgid "Platinum"
-msgstr "白金"
+msgstr "Platinum"
 
 #: qt4/config/qtcurveconfig.cpp:646 qt5/config/qtcurveconfig.cpp:647
 #: qt6/config/qtcurveconfig.cpp:647
@@ -549,31 +551,31 @@ msgstr "方形"
 #: qt6/config/qtcurveconfig.cpp:654
 #, kde-format
 msgid "Slightly rounded"
-msgstr "略微圆角"
+msgstr "轻微圆角"
 
 #: qt4/config/qtcurveconfig.cpp:654 qt5/config/qtcurveconfig.cpp:655
 #: qt6/config/qtcurveconfig.cpp:655
 #, kde-format
 msgid "Fully rounded"
-msgstr "完全圆角"
+msgstr "正常圆角"
 
 #: qt4/config/qtcurveconfig.cpp:655 qt5/config/qtcurveconfig.cpp:656
 #: qt6/config/qtcurveconfig.cpp:656
 #, kde-format
 msgid "Extra rounded"
-msgstr "特别圆角"
+msgstr "加强圆角"
 
 #: qt4/config/qtcurveconfig.cpp:656 qt5/config/qtcurveconfig.cpp:657
 #: qt6/config/qtcurveconfig.cpp:657
 #, kde-format
 msgid "Max rounded"
-msgstr "最为圆角"
+msgstr "最大圆角"
 
 #: qt4/config/qtcurveconfig.cpp:661 qt5/config/qtcurveconfig.cpp:662
 #: qt6/config/qtcurveconfig.cpp:662
 #, kde-format
 msgid "No coloration"
-msgstr "无着色"
+msgstr "不着色"
 
 #: qt4/config/qtcurveconfig.cpp:662 qt5/config/qtcurveconfig.cpp:663
 #: qt6/config/qtcurveconfig.cpp:663
@@ -591,7 +593,7 @@ msgstr "厚有色边框"
 #: qt6/config/qtcurveconfig.cpp:665
 #, kde-format
 msgid "Plastik style"
-msgstr "Plastik 风格"
+msgstr "Plastik 百相风格"
 
 #: qt4/config/qtcurveconfig.cpp:665 qt4/config/qtcurveconfig.cpp:724
 #: qt5/config/qtcurveconfig.cpp:666 qt5/config/qtcurveconfig.cpp:725
@@ -615,7 +617,7 @@ msgstr "浅色"
 #: qt6/config/qtcurveconfig.cpp:673 qt6/kwinconfig/qtcurvekwinconfig.cpp:66
 #, kde-format
 msgid "Dark"
-msgstr "暗场"
+msgstr "深色"
 
 #: qt4/config/qtcurveconfig.cpp:673 qt5/config/qtcurveconfig.cpp:674
 #: qt6/config/qtcurveconfig.cpp:674
@@ -636,13 +638,13 @@ msgstr "深色 (所有边)"
 #: qt6/config/qtcurveconfig.cpp:703
 #, kde-format
 msgid "Plain"
-msgstr "扁平"
+msgstr "普通"
 
 #: qt4/config/qtcurveconfig.cpp:680 qt5/config/qtcurveconfig.cpp:681
 #: qt6/config/qtcurveconfig.cpp:681
 #, kde-format
 msgid "Etched"
-msgstr "蚀刻"
+msgstr "下陷"
 
 #: qt4/config/qtcurveconfig.cpp:681 qt5/config/qtcurveconfig.cpp:682
 #: qt6/config/qtcurveconfig.cpp:682
@@ -690,7 +692,7 @@ msgstr "斜纹"
 #: qt6/config/qtcurveconfig.cpp:698
 #, kde-format
 msgid "Faded stripes"
-msgstr "凋纹"
+msgstr "淡化条纹"
 
 #: qt4/config/qtcurveconfig.cpp:703 qt5/config/qtcurveconfig.cpp:704
 #: qt6/config/qtcurveconfig.cpp:704
@@ -702,13 +704,13 @@ msgstr "圆角"
 #: qt6/config/qtcurveconfig.cpp:705
 #, kde-format
 msgid "Plain - rotated"
-msgstr "朴素（转向）"
+msgstr "普通 - 旋转"
 
 #: qt4/config/qtcurveconfig.cpp:705 qt5/config/qtcurveconfig.cpp:706
 #: qt6/config/qtcurveconfig.cpp:706
 #, kde-format
 msgid "Round - rotated"
-msgstr "圆滑（转向）"
+msgstr "圆角 - 旋转"
 
 #: qt4/config/qtcurveconfig.cpp:706 qt5/config/qtcurveconfig.cpp:707
 #: qt6/config/qtcurveconfig.cpp:707
@@ -740,7 +742,7 @@ msgstr "背景颜色"
 #: qt6/config/qtcurveconfig.cpp:715
 #, kde-format
 msgid "Darkened background color"
-msgstr "加深的背景颜色"
+msgstr "调暗背景颜色"
 
 #: qt4/config/qtcurveconfig.cpp:719 qt5/config/qtcurveconfig.cpp:720
 #: qt6/config/qtcurveconfig.cpp:720
@@ -752,13 +754,13 @@ msgstr "标准 (圆点)"
 #: qt6/config/qtcurveconfig.cpp:721
 #, kde-format
 msgid "Highlight color"
-msgstr "突出显示颜色"
+msgstr "高亮颜色"
 
 #: qt4/config/qtcurveconfig.cpp:721 qt5/config/qtcurveconfig.cpp:722
 #: qt6/config/qtcurveconfig.cpp:722
 #, kde-format
 msgid "Highlight color (full size)"
-msgstr "高亮颜色 (完整尺寸)"
+msgstr "高亮颜色 (完整大小)"
 
 #: qt4/config/qtcurveconfig.cpp:722 qt5/config/qtcurveconfig.cpp:723
 #: qt6/config/qtcurveconfig.cpp:723
@@ -770,13 +772,13 @@ msgstr "高亮颜色，并填充"
 #: qt6/config/qtcurveconfig.cpp:724
 #, kde-format
 msgid "Line drawn with highlight color"
-msgstr "使用高亮颜色划线"
+msgstr "高亮颜色绘制的线条"
 
 #: qt4/config/qtcurveconfig.cpp:725 qt5/config/qtcurveconfig.cpp:726
 #: qt6/config/qtcurveconfig.cpp:726
 #, kde-format
 msgid "Nothing"
-msgstr "无操作"
+msgstr "无"
 
 #: qt4/config/qtcurveconfig.cpp:730 qt4/config/qtcurveconfig.cpp:825
 #: qt5/config/qtcurveconfig.cpp:731 qt5/config/qtcurveconfig.cpp:826
@@ -807,7 +809,7 @@ msgstr "3D 边框 (深色和浅色)"
 #: qt6/config/qtcurveconfig.cpp:735
 #, kde-format
 msgid "Shine"
-msgstr "阳光"
+msgstr "光泽"
 
 #: qt4/config/qtcurveconfig.cpp:739 qt5/config/qtcurveconfig.cpp:740
 #: qt6/config/qtcurveconfig.cpp:740
@@ -819,13 +821,13 @@ msgstr "左侧"
 #: qt6/config/qtcurveconfig.cpp:741
 #, kde-format
 msgid "Center (between controls)"
-msgstr "居中 (在控件之间)"
+msgstr "居中 (控件之间)"
 
 #: qt4/config/qtcurveconfig.cpp:741 qt5/config/qtcurveconfig.cpp:742
 #: qt6/config/qtcurveconfig.cpp:742
 #, kde-format
 msgid "Center (full width)"
-msgstr "居中 (完整宽度)"
+msgstr "居中 (全宽度)"
 
 #: qt4/config/qtcurveconfig.cpp:742 qt5/config/qtcurveconfig.cpp:743
 #: qt6/config/qtcurveconfig.cpp:743
@@ -849,7 +851,7 @@ msgstr "在菜单按钮上"
 #: qt6/config/qtcurveconfig.cpp:757
 #, kde-format
 msgid "Place next to title"
-msgstr "在标题旁"
+msgstr "在标题旁边"
 
 #: qt4/config/qtcurveconfig.cpp:761 qt5/config/qtcurveconfig.cpp:762
 #: qt6/config/qtcurveconfig.cpp:762
@@ -867,7 +869,7 @@ msgstr "底部高亮"
 #: qt6/config/qtcurveconfig.cpp:764
 #, kde-format
 msgid "Add a slight glow"
-msgstr "增添一个轻微的光晕"
+msgstr "添加轻微发光"
 
 #: qt4/config/qtcurveconfig.cpp:768 qt5/config/qtcurveconfig.cpp:769
 #: qt6/config/qtcurveconfig.cpp:769
@@ -879,37 +881,37 @@ msgstr "从上到下"
 #: qt6/config/qtcurveconfig.cpp:770
 #, kde-format
 msgid "Left to right"
-msgstr "左到右"
+msgstr "从左到右"
 
 #: qt4/config/qtcurveconfig.cpp:776 qt5/config/qtcurveconfig.cpp:777
 #: qt6/config/qtcurveconfig.cpp:777
 #, kde-format
 msgid "New style (KDE and Gtk2 similar)"
-msgstr "新风格 (KDE 跟 Gtk2 相似)"
+msgstr "新版样式 (KDE 与 GTK 2 相似)"
 
 #: qt4/config/qtcurveconfig.cpp:777 qt5/config/qtcurveconfig.cpp:778
 #: qt6/config/qtcurveconfig.cpp:778
 #, kde-format
 msgid "Old style (KDE and Gtk2 different)"
-msgstr "旧风格 (KDE 跟 Gtk2 不同)"
+msgstr "旧版样式 (KDE 与 GTK 2 不同)"
 
 #: qt4/config/qtcurveconfig.cpp:784 qt5/config/qtcurveconfig.cpp:785
 #: qt6/config/qtcurveconfig.cpp:785
 #, kde-format
 msgid "Bordered rings"
-msgstr "框环"
+msgstr "带边框环"
 
 #: qt4/config/qtcurveconfig.cpp:785 qt5/config/qtcurveconfig.cpp:786
 #: qt6/config/qtcurveconfig.cpp:786
 #, kde-format
 msgid "Plain rings"
-msgstr "素环"
+msgstr "普通环"
 
 #: qt4/config/qtcurveconfig.cpp:786 qt5/config/qtcurveconfig.cpp:787
 #: qt6/config/qtcurveconfig.cpp:787
 #, kde-format
 msgid "Square rings"
-msgstr ""
+msgstr "方形环"
 
 #: qt4/config/qtcurveconfig.cpp:787 qt5/config/qtcurveconfig.cpp:788
 #: qt6/config/qtcurveconfig.cpp:788
@@ -921,37 +923,37 @@ msgstr "文件"
 #: qt6/config/qtcurveconfig.cpp:793
 #, kde-format
 msgid "No glow"
-msgstr "无光晕"
+msgstr "不发光"
 
 #: qt4/config/qtcurveconfig.cpp:793 qt5/config/qtcurveconfig.cpp:794
 #: qt6/config/qtcurveconfig.cpp:794
 #, kde-format
 msgid "Add glow at the start"
-msgstr ""
+msgstr "开头添加微光"
 
 #: qt4/config/qtcurveconfig.cpp:794 qt5/config/qtcurveconfig.cpp:795
 #: qt6/config/qtcurveconfig.cpp:795
 #, kde-format
 msgid "Add glow in the middle"
-msgstr ""
+msgstr "中间添加微光"
 
 #: qt4/config/qtcurveconfig.cpp:795 qt5/config/qtcurveconfig.cpp:796
 #: qt6/config/qtcurveconfig.cpp:796
 #, kde-format
 msgid "Add glow at the end"
-msgstr ""
+msgstr "末尾添加微光"
 
 #: qt4/config/qtcurveconfig.cpp:800 qt5/config/qtcurveconfig.cpp:801
 #: qt6/config/qtcurveconfig.cpp:801
 #, kde-format
 msgid "Small (%1 pixels)"
-msgstr "小(%1 像素)"
+msgstr "小 (%1 像素)"
 
 #: qt4/config/qtcurveconfig.cpp:801 qt5/config/qtcurveconfig.cpp:802
 #: qt6/config/qtcurveconfig.cpp:802
 #, kde-format
 msgid "Large (%1 pixels)"
-msgstr "超大(%1 像素)"
+msgstr "大 (%1 像素)"
 
 #: qt4/config/qtcurveconfig.cpp:816 qt5/config/qtcurveconfig.cpp:817
 #: qt6/config/qtcurveconfig.cpp:817
@@ -969,67 +971,67 @@ msgstr "标题栏和菜单栏"
 #: qt6/config/qtcurveconfig.cpp:819
 #, kde-format
 msgid "Titlebar, menubar, and toolbars"
-msgstr "标题栏，菜单栏和工具栏"
+msgstr "标题栏、菜单栏和工具栏"
 
 #: qt4/config/qtcurveconfig.cpp:819 qt5/config/qtcurveconfig.cpp:820
 #: qt6/config/qtcurveconfig.cpp:820
 #, kde-format
 msgid "All empty areas"
-msgstr ""
+msgstr "所有空白区域"
 
 #: qt4/config/qtcurveconfig.cpp:826 qt5/config/qtcurveconfig.cpp:827
 #: qt6/config/qtcurveconfig.cpp:827
 #, kde-format
 msgid "Standard frame border"
-msgstr ""
+msgstr "标准窗体边框"
 
 #: qt4/config/qtcurveconfig.cpp:827 qt5/config/qtcurveconfig.cpp:828
 #: qt6/config/qtcurveconfig.cpp:828
 #, kde-format
 msgid "Single separator line"
-msgstr ""
+msgstr "单分隔线"
 
 #: qt4/config/qtcurveconfig.cpp:828 qt5/config/qtcurveconfig.cpp:829
 #: qt6/config/qtcurveconfig.cpp:829
 #, kde-format
 msgid "Shaded background"
-msgstr ""
+msgstr "加深背景"
 
 #: qt4/config/qtcurveconfig.cpp:829 qt5/config/qtcurveconfig.cpp:830
 #: qt6/config/qtcurveconfig.cpp:830
 #, kde-format
 msgid "Faded background"
-msgstr ""
+msgstr "淡化背景"
 
 #: qt4/config/qtcurveconfig.cpp:841 qt5/config/qtcurveconfig.cpp:842
 #: qt6/config/qtcurveconfig.cpp:842
 #, kde-format
 msgid "Outside frame"
-msgstr ""
+msgstr "在窗体外"
 
 #: qt4/config/qtcurveconfig.cpp:842 qt5/config/qtcurveconfig.cpp:843
 #: qt6/config/qtcurveconfig.cpp:843
 #, kde-format
 msgid "On frame"
-msgstr ""
+msgstr "在窗体上"
 
 #: qt4/config/qtcurveconfig.cpp:843 qt5/config/qtcurveconfig.cpp:844
 #: qt6/config/qtcurveconfig.cpp:844
 #, kde-format
 msgid "Inside frame"
-msgstr ""
+msgstr "在窗体内"
 
 #: qt4/config/qtcurveconfig.cpp:848 qt5/config/qtcurveconfig.cpp:849
 #: qt6/config/qtcurveconfig.cpp:849
 #, kde-format
 msgid "Standard (auto-raise)"
-msgstr ""
+msgstr "标准 (自动提升)"
 
 #: qt4/config/qtcurveconfig.cpp:850 qt5/config/qtcurveconfig.cpp:851
 #: qt6/config/qtcurveconfig.cpp:851
 #, kde-format
 msgid "Raised and joined"
-msgstr ""
+msgstr "提升与合并"
 
 #. i18n: ectx: property (suffix), widget (KIntNumInput, sliderWidth)
 #. i18n: ectx: property (suffix), widget (QSpinBox, sliderWidth)
@@ -1038,7 +1040,7 @@ msgstr ""
 #: qt6/config/qtcurveconfig.cpp:978 qt6/config/qtcurveconfigbase.ui:1094
 #, kde-format
 msgid " pixels"
-msgstr " 个像素"
+msgstr " 像素"
 
 #: qt4/config/qtcurveconfig.cpp:985 qt5/config/qtcurveconfig.cpp:991
 #: qt6/config/qtcurveconfig.cpp:991
@@ -1062,7 +1064,7 @@ msgstr "菜单图像"
 #: qt6/config/qtcurveconfig.cpp:1668
 #, kde-format
 msgid "Presets and Preview"
-msgstr ""
+msgstr "预设和预览"
 
 #. i18n: ectx: attribute (title), widget (QWidget, generalTab)
 #: qt4/config/qtcurveconfig.cpp:1733
@@ -1079,7 +1081,7 @@ msgstr "常规"
 #: qt6/config/qtcurveconfig.cpp:1670
 #, kde-format
 msgid "Rounding"
-msgstr ""
+msgstr "圆角"
 
 #. i18n: ectx: attribute (title), widget (QWidget, opacityTab)
 #: qt4/config/qtcurveconfig.cpp:1735
@@ -1090,37 +1092,37 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:209
 #, kde-format
 msgid "Opacity"
-msgstr "透明度"
+msgstr "不透明度"
 
 #: qt4/config/qtcurveconfig.cpp:1736 qt5/config/qtcurveconfig.cpp:1672
 #: qt6/config/qtcurveconfig.cpp:1672
 #, kde-format
 msgid "Group Boxes"
-msgstr ""
+msgstr "分组框"
 
 #: qt4/config/qtcurveconfig.cpp:1737 qt5/config/qtcurveconfig.cpp:1673
 #: qt6/config/qtcurveconfig.cpp:1673
 #, kde-format
 msgid "Combos"
-msgstr ""
+msgstr "组合框"
 
 #: qt4/config/qtcurveconfig.cpp:1738 qt5/config/qtcurveconfig.cpp:1674
 #: qt6/config/qtcurveconfig.cpp:1674
 #, kde-format
 msgid "Spin Buttons"
-msgstr ""
+msgstr "微调按钮"
 
 #: qt4/config/qtcurveconfig.cpp:1739 qt5/config/qtcurveconfig.cpp:1675
 #: qt6/config/qtcurveconfig.cpp:1675
 #, kde-format
 msgid "Splitters"
-msgstr ""
+msgstr "分隔线"
 
 #: qt4/config/qtcurveconfig.cpp:1740 qt5/config/qtcurveconfig.cpp:1676
 #: qt6/config/qtcurveconfig.cpp:1676
 #, kde-format
 msgid "Sliders and Scrollbars"
-msgstr ""
+msgstr "滑块和滚动条"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareProgress)
 #: qt4/config/qtcurveconfig.cpp:1741 qt4/config/qtcurveconfigbase.ui:484
@@ -1140,7 +1142,7 @@ msgstr "默认按钮"
 #: qt6/config/qtcurveconfig.cpp:1679
 #, kde-format
 msgid "Mouse-over"
-msgstr "鼠标滑过"
+msgstr "鼠标悬停"
 
 #: qt4/config/qtcurveconfig.cpp:1744 qt5/config/qtcurveconfig.cpp:1680
 #: qt6/config/qtcurveconfig.cpp:1680
@@ -1170,7 +1172,7 @@ msgstr "复选框和单选按钮"
 #: qt6/config/qtcurveconfig.cpp:1684
 #, kde-format
 msgid "Windows"
-msgstr "Windows"
+msgstr "窗口"
 
 #: qt4/config/qtcurveconfig.cpp:1755 qt5/config/qtcurveconfig.cpp:1690
 #: qt6/config/qtcurveconfig.cpp:1690
@@ -1181,6 +1183,9 @@ msgid ""
 "Therefore, these settings will <b>not</b> be reflected in the Preview page.</"
 "i></p>"
 msgstr ""
+"<p><b>注意：</b><i>此处的设置会影响围绕应用程序窗口和对话框绘制的边框，而不会"
+"影响内部窗口 (或 MDI 窗口)。因此，这些设置的效果<b>不会</b>反映在“预览”页面。"
+"</i></p>"
 
 #: qt4/config/qtcurveconfig.cpp:1761 qt5/config/qtcurveconfig.cpp:1696
 #: qt6/config/qtcurveconfig.cpp:1696
@@ -1204,7 +1209,7 @@ msgstr "窗口按钮颜色"
 #: qt6/config/qtcurveconfig.cpp:1700
 #, kde-format
 msgid "Menubars"
-msgstr ""
+msgstr "菜单栏"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squarePopupMenus)
 #: qt4/config/qtcurveconfig.cpp:1766 qt4/config/qtcurveconfigbase.ui:559
@@ -1224,13 +1229,13 @@ msgstr "工具栏"
 #: qt6/config/qtcurveconfig.cpp:1703
 #, kde-format
 msgid "Statusbars"
-msgstr ""
+msgstr "状态栏"
 
 #: qt4/config/qtcurveconfig.cpp:1769 qt5/config/qtcurveconfig.cpp:1704
 #: qt6/config/qtcurveconfig.cpp:1704
 #, kde-format
 msgid "Dock windows"
-msgstr ""
+msgstr "停靠窗口"
 
 #: qt4/config/qtcurveconfig.cpp:1770 qt5/config/qtcurveconfig.cpp:1705
 #: qt6/config/qtcurveconfig.cpp:1705
@@ -1242,25 +1247,25 @@ msgstr "高级设置"
 #: qt6/config/qtcurveconfig.cpp:1706
 #, kde-format
 msgid "Applications"
-msgstr "程序"
+msgstr "应用程序"
 
 #: qt4/config/qtcurveconfig.cpp:1772 qt5/config/qtcurveconfig.cpp:1707
 #: qt6/config/qtcurveconfig.cpp:1707
 #, kde-format
 msgid "Legacy"
-msgstr "继承"
+msgstr "旧式设置"
 
 #: qt4/config/qtcurveconfig.cpp:1773 qt5/config/qtcurveconfig.cpp:1708
 #: qt6/config/qtcurveconfig.cpp:1708
 #, kde-format
 msgid "Custom Gradients"
-msgstr ""
+msgstr "自定义渐变"
 
 #: qt4/config/qtcurveconfig.cpp:1774 qt5/config/qtcurveconfig.cpp:1709
 #: qt6/config/qtcurveconfig.cpp:1709
 #, kde-format
 msgid "Custom Shades"
-msgstr ""
+msgstr "自定义阴影"
 
 #: qt4/config/qtcurveconfig.cpp:1791 qt5/config/qtcurveconfig.cpp:1747
 #: qt6/config/qtcurveconfig.cpp:1747
@@ -1304,7 +1309,7 @@ msgstr "(默认)"
 msgid ""
 "Export your current KDE4 color palette, and font, so that they can be used "
 "by KDE3 applications?"
-msgstr ""
+msgstr "导出当前的配色和字体设置，以便将它们应用于 KDE3 应用程序？"
 
 #: qt4/config/qtcurveconfig.cpp:2134 qt5/config/qtcurveconfig.cpp:2105
 #: qt6/config/qtcurveconfig.cpp:2105
@@ -1312,7 +1317,7 @@ msgstr ""
 msgid ""
 "Export your current KDE4 color palette, and font, so that they can be used "
 "by pure-Qt3 applications?"
-msgstr ""
+msgstr "导出当前的配色和字体设置，以便将它们应用于纯 Qt3 应用程序？"
 
 #: qt4/config/qtcurveconfig.cpp:2187 qt5/config/qtcurveconfig.cpp:2165
 #: qt6/config/qtcurveconfig.cpp:2164
@@ -1324,12 +1329,15 @@ msgid ""
 "li><li>Set menubar coloration to \"%2\"</li><li>Extend window dragging into "
 "menubar</li>"
 msgstr ""
+"<p>设置以下配置项，使窗口标题栏和菜单栏呈现融合效果？</p><ul><li>菜单栏、标题"
+"栏和非活动标题栏的渐变设置为“%1”</li><li>禁用“标题栏颜色融入背景颜色”</"
+"li><li>菜单栏着色设置为“%2”</li><li>窗口拖拽范围延伸至菜单栏</li>"
 
 #: qt4/config/qtcurveconfig.cpp:2260 qt5/config/qtcurveconfig.cpp:2241
 #: qt6/config/qtcurveconfig.cpp:2240
 #, kde-format
 msgid "Reattach"
-msgstr ""
+msgstr "合并"
 
 #. i18n: ectx: property (text), widget (QPushButton, previewControlButton)
 #: qt4/config/qtcurveconfig.cpp:2277 qt4/config/qtcurveconfigbase.ui:206
@@ -1343,7 +1351,7 @@ msgstr "分离"
 #: qt6/config/qtcurveconfig.cpp:2277
 #, kde-format
 msgid "Copy settings from another gradient"
-msgstr ""
+msgstr "复制其他渐变的设置"
 
 #: qt4/config/qtcurveconfig.cpp:2310 qt5/config/qtcurveconfig.cpp:2292
 #: qt6/config/qtcurveconfig.cpp:2291
@@ -1373,13 +1381,13 @@ msgstr "保存预设"
 #: qt6/config/qtcurveconfig.cpp:2517
 #, kde-format
 msgid "Please enter a name for the preset:"
-msgstr ""
+msgstr "请输入预设的名称："
 
 #: qt4/config/qtcurveconfig.cpp:2529 qt5/config/qtcurveconfig.cpp:2520
 #: qt6/config/qtcurveconfig.cpp:2519
 #, kde-format
 msgid "New preset"
-msgstr "新的预设"
+msgstr "新预设"
 
 #: qt4/config/qtcurveconfig.cpp:2532 qt4/config/qtcurveconfig.cpp:2613
 #: qt4/config/qtcurveconfig.cpp:2623 qt4/config/qtcurveconfig.cpp:2634
@@ -1389,20 +1397,20 @@ msgstr "新的预设"
 #: qt6/config/qtcurveconfig.cpp:2617 qt6/config/qtcurveconfig.cpp:2632
 #, kde-format
 msgid "%1 New"
-msgstr ""
+msgstr "%1 新"
 
 #: qt4/config/qtcurveconfig.cpp:2535 qt5/config/qtcurveconfig.cpp:2526
 #: qt6/config/qtcurveconfig.cpp:2525
 #, kde-format
 msgid "Sorry, failed to save preset"
-msgstr ""
+msgstr "对不起，保存预设失败..."
 
 #: qt4/config/qtcurveconfig.cpp:2611 qt5/config/qtcurveconfig.cpp:2606
 #: qt6/config/qtcurveconfig.cpp:2605
 #, kde-format
 msgid ""
 "<p>You cannot use the name \"%1\".</p><p>Please enter a different name:</p>"
-msgstr ""
+msgstr "<p>您不能使用名称“%1”。</p><p>请输入一个不同的名称：</p>"
 
 #: qt4/config/qtcurveconfig.cpp:2620 qt5/config/qtcurveconfig.cpp:2615
 #: qt6/config/qtcurveconfig.cpp:2614
@@ -1410,7 +1418,7 @@ msgstr ""
 msgid ""
 "<p>A system defined preset named \"%1\" already exists.</p><p>Please enter a "
 "new name:</p>"
-msgstr ""
+msgstr "<p>已存在一个名为“%1”的系统预设。</p><p>请输入一个新的名称：</p>"
 
 #: qt4/config/qtcurveconfig.cpp:2627 qt5/config/qtcurveconfig.cpp:2626
 #: qt6/config/qtcurveconfig.cpp:2621
@@ -1418,36 +1426,36 @@ msgstr ""
 msgid ""
 "<p>A preset named \"%1\" already exists.</p><p>Do you wish to overwrite this?"
 "</p>"
-msgstr ""
+msgstr "<p>名为“%1”的预设已存在。</p><p>您想要覆盖它吗？</p>"
 
 #: qt4/config/qtcurveconfig.cpp:2633 qt5/config/qtcurveconfig.cpp:2640
 #: qt6/config/qtcurveconfig.cpp:2631
 #, kde-format
 msgid "<p>Please enter a new name:</p>"
-msgstr ""
+msgstr "<p>请输入一个新的名称：</p>"
 
 #: qt4/config/qtcurveconfig.cpp:2651 qt5/config/qtcurveconfig.cpp:2663
 #: qt6/config/qtcurveconfig.cpp:2650
 #, kde-format
 msgid "<p>Are you sure you wish to delete:</p><p><b>%1</b></p>"
-msgstr ""
+msgstr "<p>您是否确定要删除：</p><p><b>%1</b></p>"
 
 #: qt4/config/qtcurveconfig.cpp:2661 qt5/config/qtcurveconfig.cpp:2676
 #: qt6/config/qtcurveconfig.cpp:2663
 #, kde-format
 msgid "<p>Sorry, failed to remove the preset file:</p><p><i>%1</i></p>"
-msgstr ""
+msgstr "<p>对不起，移除预设文件失败：</p><p><i>%1</i></p>"
 
 #: qt4/config/qtcurveconfig.cpp:2669 qt4/config/qtcurveconfig.cpp:2830
 #, kde-format
 msgid "*"
-msgstr ""
+msgstr "*"
 
 #: qt4/config/qtcurveconfig.cpp:2682 qt5/config/qtcurveconfig.cpp:2697
 #: qt6/config/qtcurveconfig.cpp:2684
 #, kde-format
 msgid "<p>Sorry, failed to load file.</p><p><i>Empty preset name?</i></p>"
-msgstr "<p>抱歉，加载文件失败。</p><p><i>预设名为空？</i></p>"
+msgstr "<p>对不起，加载文件失败。</p><p><i>预设名为空？</i></p>"
 
 #: qt4/config/qtcurveconfig.cpp:2685 qt5/config/qtcurveconfig.cpp:2699
 #: qt6/config/qtcurveconfig.cpp:2686
@@ -1455,13 +1463,13 @@ msgstr "<p>抱歉，加载文件失败。</p><p><i>预设名为空？</i></p>"
 msgid ""
 "<p>Sorry, failed to load file.</p><p><i>Cannot have a preset named \"%1\"</"
 "i></p>"
-msgstr ""
+msgstr "<p>对不起，加载文件失败。</p><p><i>无法将预设命名为“%1”。</i></p>"
 
 #: qt4/config/qtcurveconfig.cpp:2695 qt5/config/qtcurveconfig.cpp:2708
 #: qt6/config/qtcurveconfig.cpp:2695
 #, kde-format
 msgid "Sorry, failed to open compressed file."
-msgstr "抱歉，打开压缩文件失败。"
+msgstr "对不起，打开压缩文件失败。"
 
 #: qt4/config/qtcurveconfig.cpp:2714 qt5/config/qtcurveconfig.cpp:2727
 #: qt6/config/qtcurveconfig.cpp:2714
@@ -1470,6 +1478,8 @@ msgid ""
 "Invalid compressed settings file.\n"
 "(Could not locate settings file.)"
 msgstr ""
+"无效的设置压缩文件\n"
+"(无法定位设置文件。)"
 
 #: qt4/config/qtcurveconfig.cpp:2720 qt5/config/qtcurveconfig.cpp:2729
 #: qt6/config/qtcurveconfig.cpp:2716
@@ -1478,6 +1488,8 @@ msgid ""
 "Invalid compressed settings file.\n"
 "(Could not list ZIP contents.)"
 msgstr ""
+"无效的设置压缩文件\n"
+"(无法列出 ZIP 压缩文件内容。)"
 
 #: qt4/config/qtcurveconfig.cpp:2729 qt5/config/qtcurveconfig.cpp:2737
 #: qt6/config/qtcurveconfig.cpp:2724
@@ -1489,7 +1501,7 @@ msgstr "导入预设"
 #: qt6/config/qtcurveconfig.cpp:2798
 #, kde-format
 msgid "Sorry, failed to load file."
-msgstr ""
+msgstr "对不起，加载文件失败。"
 
 #: qt4/config/qtcurveconfig.cpp:2811 qt5/config/qtcurveconfig.cpp:2826
 #: qt6/config/qtcurveconfig.cpp:2809
@@ -1500,6 +1512,9 @@ msgid ""
 "dialog.</li><li><i>Standalone theme</i> - a style that user's can select "
 "from the KDE style panel.</li></ul></p>"
 msgstr ""
+"<p>您想将 QtCurve 配置导出为哪种格式？<ul><li><i>QtCurve 设置文件</i> - 可通"
+"过此配置对话框导入</li><li><i>独立主题文件</i> - 可在 KDE 视觉样式面板中选择"
+"</li></ul></p>"
 
 #: qt4/config/qtcurveconfig.cpp:2816 qt5/config/qtcurveconfig.cpp:2832
 #: qt6/config/qtcurveconfig.cpp:2815
@@ -1511,13 +1526,13 @@ msgstr "导出设置"
 #: qt6/config/qtcurveconfig.cpp:2816
 #, kde-format
 msgid "QtCurve Settings File"
-msgstr "QtCurve配置文件"
+msgstr "QtCurve 设置文件"
 
 #: qt4/config/qtcurveconfig.cpp:2818 qt5/config/qtcurveconfig.cpp:2834
 #: qt6/config/qtcurveconfig.cpp:2817
 #, kde-format
 msgid "Standalone Theme"
-msgstr ""
+msgstr "独立主题文件"
 
 #: qt4/config/qtcurveconfig.cpp:2899 qt5/config/qtcurveconfig.cpp:2922
 #: qt6/config/qtcurveconfig.cpp:2897
@@ -1526,20 +1541,22 @@ msgid ""
 "Could not write to file:\n"
 "%1"
 msgstr ""
+"无法写入文件：\n"
+"%1"
 
 #. i18n: ectx: property (text), widget (QLabel, titleLabel)
 #: qt4/config/qtcurveconfigbase.ui:23 qt5/config/qtcurveconfigbase.ui:23
 #: qt6/config/qtcurveconfigbase.ui:23
 #, kde-format
 msgid "title"
-msgstr ""
+msgstr "标题"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: qt4/config/qtcurveconfigbase.ui:100 qt5/config/qtcurveconfigbase.ui:100
 #: qt6/config/qtcurveconfigbase.ui:100
 #, kde-format
 msgid "Presets"
-msgstr ""
+msgstr "预设"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, presetsCombo)
 #: qt4/config/qtcurveconfigbase.ui:110 qt5/config/qtcurveconfigbase.ui:110
@@ -1554,6 +1571,11 @@ msgid ""
 "default style.</li>\n"
 "</ul>"
 msgstr ""
+"<p>此组合包含预定义的设置列表。\n"
+"<ul>\n"
+"<li><i>(当前)</i> 将丢弃所有更改，并恢复为当前保存的样式。</li>\n"
+"<li><i>(默认)</i> 将丢弃所有更改，并恢复为 QtCurve 的默认样式。</li>\n"
+"</ul>"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, saveButton)
 #. i18n: ectx: property (toolTip), widget (QPushButton, saveButton)
@@ -1561,7 +1583,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:132
 #, kde-format
 msgid "<p>Save the current settings to be retrieved later.</p>"
-msgstr ""
+msgstr "<p>保存当前配置以便日后恢复。</p>"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, deleteButton)
 #. i18n: ectx: property (toolTip), widget (QPushButton, deleteButton)
@@ -1569,7 +1591,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:139
 #, kde-format
 msgid "<p>Delete a previously stored setting.</p>"
-msgstr ""
+msgstr "<p>删除先前保存的配置。</p>"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, importButton)
 #. i18n: ectx: property (toolTip), widget (QPushButton, importButton)
@@ -1580,6 +1602,7 @@ msgid ""
 "<p>Import a QtCurve settings file - such as one downloaded from www.kde-look."
 "org</p>"
 msgstr ""
+"<p>导入 QtCurve 设置文件 - 例如从 www.kde-look.org 网站下载的此类文件</p>"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, exportButton)
 #. i18n: ectx: property (toolTip), widget (QPushButton, exportButton)
@@ -1589,7 +1612,7 @@ msgstr ""
 msgid ""
 "<p>Export the currently defined settings to a file, so that these may be "
 "shared with others.</p>"
-msgstr ""
+msgstr "<p>导出当前设置为文件，以便与其他人分享。</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, previewGroupBox)
 #. i18n: ectx: property (title), widget (QGroupBox, gradPreviewBox)
@@ -1598,7 +1621,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:171 qt6/config/qtcurveconfigbase.ui:4297
 #, kde-format
 msgid "Preview"
-msgstr ""
+msgstr "预览"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #. i18n: ectx: property (text), widget (QLabel, label_11)
@@ -1612,7 +1635,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:2983 qt6/config/qtcurveconfigbase.ui:3440
 #, kde-format
 msgid "Appearance:"
-msgstr ""
+msgstr "外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, appearance)
 #: qt4/config/qtcurveconfigbase.ui:236 qt5/config/qtcurveconfigbase.ui:245
@@ -1622,6 +1645,7 @@ msgid ""
 "<p>The setting here affects the general appearance - and will be applied to "
 "buttons, combo boxes, and spin buttons.</p>"
 msgstr ""
+"<p>此处的设置影响常规外观效果 - 他们将应用于按钮、组合框和微调按钮。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_47)
 #. i18n: ectx: property (text), widget (QLabel, label_75)
@@ -1630,7 +1654,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:252 qt6/config/qtcurveconfigbase.ui:3257
 #, kde-format
 msgid "Background appearance:"
-msgstr ""
+msgstr "背景外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, bgndAppearance)
 #: qt4/config/qtcurveconfigbase.ui:252 qt5/config/qtcurveconfigbase.ui:261
@@ -1641,6 +1665,8 @@ msgid ""
 "p><p><b>NOTE:</b> This is an experimental option, and will (probably) have a "
 "detrimental effect on performance.</p>"
 msgstr ""
+"<p>设置窗口和对话框的的渐变背景。</p><p><b>注意：</b>这是一个实验性选项，可能"
+"会导致不良效果。</p>"
 
 #. i18n: ectx: property (text), widget (QToolButton, bgndAppearance_btn)
 #. i18n: ectx: property (text), widget (QToolButton, bgndImage_btn)
@@ -1654,14 +1680,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3273 qt6/config/qtcurveconfigbase.ui:3306
 #, kde-format
 msgid "..."
-msgstr ""
+msgstr "..."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, bgndGrad)
 #: qt4/config/qtcurveconfigbase.ui:268 qt5/config/qtcurveconfigbase.ui:277
 #: qt6/config/qtcurveconfigbase.ui:277
 #, kde-format
 msgid "<p>Control the orientation of the background gradient.</p>"
-msgstr ""
+msgstr "<p>控制背景渐变的方向。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_47b)
 #. i18n: ectx: property (text), widget (QLabel, label_xx)
@@ -1670,7 +1696,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:284 qt6/config/qtcurveconfigbase.ui:3289
 #, kde-format
 msgid "Background image:"
-msgstr ""
+msgstr "背景图像："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, bgndImage)
 #: qt4/config/qtcurveconfigbase.ui:285 qt5/config/qtcurveconfigbase.ui:294
@@ -1682,13 +1708,17 @@ msgid ""
 "rings with borders.</li><li>Plain rings - 'Air' like rings, but without any "
 "border.</li><li>Square rings - 3 simple rounded squares.</li></ul></p>"
 msgstr ""
+"<p>这会在对话框和窗口的右上角添加背景图像。\n"
+"            <ul><li>无 - 无图像。</li><li>带边框环 - 类似“Air 空灵”主题的带边"
+"框环。</li><li>普通环 - 类似“Air 空灵”主题的环，但不带边框。</li><li>方形环 "
+"- 3 个简约的圆角正方形环。</li></ul></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_29)
 #: qt4/config/qtcurveconfigbase.ui:301 qt5/config/qtcurveconfigbase.ui:310
 #: qt6/config/qtcurveconfigbase.ui:310
 #, kde-format
 msgid "Sunken appearance:"
-msgstr ""
+msgstr "凹陷外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sunkenAppearance)
 #: qt4/config/qtcurveconfigbase.ui:308 qt5/config/qtcurveconfigbase.ui:317
@@ -1697,7 +1727,7 @@ msgstr ""
 msgid ""
 "<p>Define the gradient to be used for sunken widgets - e.g. pressed buttons."
 "</p>"
-msgstr ""
+msgstr "<p>定义用于凹陷部件的渐变效果，例如按下的按钮。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #. i18n: ectx: property (text), widget (QLabel, label_102)
@@ -1706,7 +1736,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:324 qt6/config/qtcurveconfigbase.ui:3573
 #, kde-format
 msgid "Button effect:"
-msgstr ""
+msgstr "按钮效果："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, buttonEffect)
 #: qt4/config/qtcurveconfigbase.ui:322 qt5/config/qtcurveconfigbase.ui:331
@@ -1714,21 +1744,21 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Control what effect should be applied to buttons, combo boxes, etc.</p>"
-msgstr ""
+msgstr "<p>控制用于按钮、组合框等处的效果。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, thin_buttons)
 #: qt4/config/qtcurveconfigbase.ui:329 qt5/config/qtcurveconfigbase.ui:338
 #: qt6/config/qtcurveconfigbase.ui:338
 #, kde-format
 msgid "<p>Make buttons, and other widgets, slightly thinner.</p>"
-msgstr ""
+msgstr "<p>让按钮和其他部件更细更窄。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, thin_buttons)
 #: qt4/config/qtcurveconfigbase.ui:332 qt5/config/qtcurveconfigbase.ui:341
 #: qt6/config/qtcurveconfigbase.ui:341
 #, kde-format
 msgid "Thinner buttons"
-msgstr ""
+msgstr "细窄按钮"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, etchEntry)
 #: qt4/config/qtcurveconfigbase.ui:339 qt5/config/qtcurveconfigbase.ui:348
@@ -1739,41 +1769,43 @@ msgid ""
 "controls whether line-edits and scrollviews (such as listviews and "
 "treeviews) should have an etched look.</p>"
 msgstr ""
+"<p>当“按钮效果”设置为“下陷”或“阴影”时，此选项用于控制行编辑框和滚动视图 (如列"
+"表视图和树状视图) 是否应呈现下陷外观。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, etchEntry)
 #: qt4/config/qtcurveconfigbase.ui:342 qt5/config/qtcurveconfigbase.ui:351
 #: qt6/config/qtcurveconfigbase.ui:351
 #, kde-format
 msgid "Etch entries and scrollviews "
-msgstr ""
+msgstr "下陷显示输入区和滚动视图"
 
 #. i18n: ectx: property (text), widget (QLabel, label_25)
 #: qt4/config/qtcurveconfigbase.ui:349 qt5/config/qtcurveconfigbase.ui:358
 #: qt6/config/qtcurveconfigbase.ui:358
 #, kde-format
 msgid "Focus rectangle:"
-msgstr ""
+msgstr "焦点框："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, focus)
 #: qt4/config/qtcurveconfigbase.ui:356 qt5/config/qtcurveconfigbase.ui:365
 #: qt6/config/qtcurveconfigbase.ui:365
 #, kde-format
 msgid "<p>Controls how QtCurve indicates that a widget has keyboard focus.</p>"
-msgstr ""
+msgstr "<p>控制 QtCurve 如何指示某个部件具有键盘焦点。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_tt)
 #: qt4/config/qtcurveconfigbase.ui:363 qt5/config/qtcurveconfigbase.ui:372
 #: qt6/config/qtcurveconfigbase.ui:372
 #, kde-format
 msgid "Tooltips:"
-msgstr ""
+msgstr "悬停提示："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tooltipAppearance)
 #: qt4/config/qtcurveconfigbase.ui:370 qt5/config/qtcurveconfigbase.ui:379
 #: qt6/config/qtcurveconfigbase.ui:379
 #, kde-format
 msgid "<p>Controls the appearance of tooltip backgrounds.</p>"
-msgstr ""
+msgstr "<p>控制悬停提示框背景的外观效果。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, vArrows)
 #: qt4/config/qtcurveconfigbase.ui:386 qt5/config/qtcurveconfigbase.ui:395
@@ -1782,14 +1814,14 @@ msgstr ""
 msgid ""
 "<p>QtCurve supports 2 arrows types; plain (i.e. triangular) and the more "
 "modern looking 'V' style arrows.</p>"
-msgstr ""
+msgstr "<p>QtCurve 提供两种样式的箭头：普通 (三角形箭头) 和 V 型箭头。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, vArrows)
 #: qt4/config/qtcurveconfigbase.ui:389 qt5/config/qtcurveconfigbase.ui:398
 #: qt6/config/qtcurveconfigbase.ui:398
 #, kde-format
 msgid "'V' style arrows"
-msgstr ""
+msgstr "V 型箭头"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stdSidebarButtons)
 #: qt4/config/qtcurveconfigbase.ui:396 qt5/config/qtcurveconfigbase.ui:405
@@ -1801,27 +1833,29 @@ msgid ""
 "in a more flat style with the active tab colored with the highlight color.</"
 "p>"
 msgstr ""
+"<p>勾选该项会将konqueror、kate、kaffeine、ktorrent 等程序的侧边栏按钮绘制成普"
+"通按钮的样式；否则会绘制成一个更扁平的用高亮色着色的活动标签页样式。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, stdSidebarButtons)
 #: qt4/config/qtcurveconfigbase.ui:399 qt5/config/qtcurveconfigbase.ui:408
 #: qt6/config/qtcurveconfigbase.ui:408
 #, kde-format
 msgid "Standard buttons for sidebars"
-msgstr ""
+msgstr "侧边栏标准按钮"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, darkerBorders)
 #: qt4/config/qtcurveconfigbase.ui:406 qt5/config/qtcurveconfigbase.ui:415
 #: qt6/config/qtcurveconfigbase.ui:415
 #, kde-format
 msgid "<p>Darkens the borders of frames, buttons, etc.</p>"
-msgstr ""
+msgstr "<p>调暗框架和按钮等的边框。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, darkerBorders)
 #: qt4/config/qtcurveconfigbase.ui:409 qt5/config/qtcurveconfigbase.ui:418
 #: qt6/config/qtcurveconfigbase.ui:418
 #, kde-format
 msgid "Darker borders"
-msgstr ""
+msgstr "变暗显示边框"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, fadeLines)
 #: qt4/config/qtcurveconfigbase.ui:416 qt5/config/qtcurveconfigbase.ui:425
@@ -1830,14 +1864,14 @@ msgstr ""
 msgid ""
 "<p>Controls whether horizontal and vertical lines should be drawn with "
 "fading ends.</p>"
-msgstr ""
+msgstr "<p>控制水平线和垂直线的两端是否淡出。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fadeLines)
 #: qt4/config/qtcurveconfigbase.ui:419 qt5/config/qtcurveconfigbase.ui:428
 #: qt6/config/qtcurveconfigbase.ui:428
 #, kde-format
 msgid "Draw fading lines"
-msgstr ""
+msgstr "绘制淡出线条"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, thin_frames)
 #: qt4/config/qtcurveconfigbase.ui:426 qt5/config/qtcurveconfigbase.ui:435
@@ -1846,28 +1880,28 @@ msgstr ""
 msgid ""
 "<p>Controls whether the internal 3d part of frames, etc., should be drawn.</"
 "p>"
-msgstr ""
+msgstr "<p>控制是否绘制框架等处的内部 3D 效果。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, thin_frames)
 #: qt4/config/qtcurveconfigbase.ui:429 qt5/config/qtcurveconfigbase.ui:438
 #: qt6/config/qtcurveconfigbase.ui:438
 #, kde-format
 msgid "Thinner frames, edit boxes, etc."
-msgstr ""
+msgstr "更细的框架、编辑框等。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, hideShortcutUnderline)
 #: qt4/config/qtcurveconfigbase.ui:436 qt5/config/qtcurveconfigbase.ui:445
 #: qt6/config/qtcurveconfigbase.ui:445
 #, kde-format
 msgid "Hide shortcut underline until 'Alt' key is pressed."
-msgstr ""
+msgstr "默认隐藏快捷键下划线，按“Alt”键时显示。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: qt4/config/qtcurveconfigbase.ui:450 qt5/config/qtcurveconfigbase.ui:459
 #: qt6/config/qtcurveconfigbase.ui:459
 #, kde-format
 msgid "General setting:"
-msgstr ""
+msgstr "常规设置："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, round)
 #: qt4/config/qtcurveconfigbase.ui:457 qt5/config/qtcurveconfigbase.ui:466
@@ -1876,14 +1910,14 @@ msgstr ""
 msgid ""
 "<p>Set how 'rounded' widgets can be. The 'max' round setting only applies to "
 "buttons.</p>"
-msgstr ""
+msgstr "<p>设置部件的圆角程度。其中，“最大圆角”仅对按钮有效。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_93)
 #: qt4/config/qtcurveconfigbase.ui:464 qt5/config/qtcurveconfigbase.ui:473
 #: qt6/config/qtcurveconfigbase.ui:473
 #, kde-format
 msgid "Do not round:"
-msgstr ""
+msgstr "不使用圆角："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, squareEntry)
 #: qt4/config/qtcurveconfigbase.ui:471 qt5/config/qtcurveconfigbase.ui:480
@@ -1892,14 +1926,14 @@ msgstr ""
 msgid ""
 "<p>Controls whether text entry fields should respect the general round "
 "setting, or always be square.</p>"
-msgstr ""
+msgstr "<p>控制文本输入区域是圆角还是保持方形。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareEntry)
 #: qt4/config/qtcurveconfigbase.ui:474 qt5/config/qtcurveconfigbase.ui:483
 #: qt6/config/qtcurveconfigbase.ui:483
 #, kde-format
 msgid "Entry fields"
-msgstr ""
+msgstr "输入区域"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, squareProgress)
 #: qt4/config/qtcurveconfigbase.ui:481 qt5/config/qtcurveconfigbase.ui:490
@@ -1908,7 +1942,7 @@ msgstr ""
 msgid ""
 "<p>Controls whether progress bars should respect the general round setting, "
 "or always be square.</p>"
-msgstr ""
+msgstr "<p>控制进度条是否应遵循整体圆角设置，还是始终为方形。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, squareScrollViews)
 #: qt4/config/qtcurveconfigbase.ui:491 qt5/config/qtcurveconfigbase.ui:500
@@ -1917,14 +1951,14 @@ msgstr ""
 msgid ""
 "<p>Controls whether the frame of a scrollview should respect the general "
 "round setting, or always be square.</p>"
-msgstr ""
+msgstr "<p>控制滚动视图的框架是应遵循整体圆角设置，还是始终为方形。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareScrollViews)
 #: qt4/config/qtcurveconfigbase.ui:494 qt5/config/qtcurveconfigbase.ui:503
 #: qt6/config/qtcurveconfigbase.ui:503
 #, kde-format
 msgid "Scrollable windows"
-msgstr ""
+msgstr "可滚动窗口"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, squareLvSelection)
 #: qt4/config/qtcurveconfigbase.ui:501 qt5/config/qtcurveconfigbase.ui:510
@@ -1934,13 +1968,15 @@ msgid ""
 "<p>If enabled, then selected items in listviews and treeviews will be drawn "
 "with square edges, regardless of the general round setting.</p>"
 msgstr ""
+"<p>如果启用，则列表视图和树状视图中的选中项将以直角边缘绘制，而不受整体圆角设"
+"置的影响。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareLvSelection)
 #: qt4/config/qtcurveconfigbase.ui:504 qt5/config/qtcurveconfigbase.ui:513
 #: qt6/config/qtcurveconfigbase.ui:513
 #, kde-format
 msgid "Listview selections"
-msgstr ""
+msgstr "列表视图选择"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, squareTabFrame)
 #: qt4/config/qtcurveconfigbase.ui:511 qt5/config/qtcurveconfigbase.ui:520
@@ -1949,14 +1985,14 @@ msgstr ""
 msgid ""
 "<p>Controls whether the frames of tab widgets should respect the general "
 "round setting, or always be square.</p>"
-msgstr ""
+msgstr "<p>控制标签页控件的边框是遵循整体圆角设置，还是始终为方形。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareTabFrame)
 #: qt4/config/qtcurveconfigbase.ui:514 qt5/config/qtcurveconfigbase.ui:523
 #: qt6/config/qtcurveconfigbase.ui:523
 #, kde-format
 msgid "Tab widget frames"
-msgstr ""
+msgstr "标签页部件框架"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, squareFrame)
 #: qt4/config/qtcurveconfigbase.ui:521 qt5/config/qtcurveconfigbase.ui:530
@@ -1965,49 +2001,49 @@ msgstr ""
 msgid ""
 "<p>Controls whether general frames should respect the general round setting, "
 "or always be square.</p>"
-msgstr ""
+msgstr "<p>控制常规框架是遵循常规圆角设置，还是始终为方形。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareFrame)
 #: qt4/config/qtcurveconfigbase.ui:524 qt5/config/qtcurveconfigbase.ui:533
 #: qt6/config/qtcurveconfigbase.ui:533
 #, kde-format
 msgid "General frames"
-msgstr ""
+msgstr "常规框架"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareSlider)
 #: qt4/config/qtcurveconfigbase.ui:531 qt5/config/qtcurveconfigbase.ui:540
 #: qt6/config/qtcurveconfigbase.ui:540
 #, kde-format
 msgid "Sliders"
-msgstr ""
+msgstr "滑块"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareScrollbarSlider)
 #: qt4/config/qtcurveconfigbase.ui:538 qt5/config/qtcurveconfigbase.ui:547
 #: qt6/config/qtcurveconfigbase.ui:547
 #, kde-format
 msgid "Scrollbar sliders"
-msgstr ""
+msgstr "滚动条滑块"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareWindows)
 #: qt4/config/qtcurveconfigbase.ui:545 qt5/config/qtcurveconfigbase.ui:554
 #: qt6/config/qtcurveconfigbase.ui:554
 #, kde-format
 msgid "Window borders (will use slight round)"
-msgstr ""
+msgstr "窗口边框 (将使用轻微圆角)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, squareTooltips)
 #: qt4/config/qtcurveconfigbase.ui:552 qt5/config/qtcurveconfigbase.ui:561
 #: qt6/config/qtcurveconfigbase.ui:561
 #, kde-format
 msgid "Tooltips"
-msgstr ""
+msgstr "悬停提示"
 
 #. i18n: ectx: property (text), widget (QLabel, label_47a)
 #: qt4/config/qtcurveconfigbase.ui:575 qt5/config/qtcurveconfigbase.ui:584
 #: qt6/config/qtcurveconfigbase.ui:584
 #, kde-format
 msgid "Windows:"
-msgstr ""
+msgstr "窗口："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, bgndOpacity)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, bgndOpacity)
@@ -2016,7 +2052,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Sets the opacity of window backgrounds when using desktop effects.</p>"
-msgstr ""
+msgstr "<p>设置使用桌面效果时，窗口背景的透明度。</p>"
 
 #. i18n: ectx: property (suffix), widget (KIntNumInput, bgndOpacity)
 #. i18n: ectx: property (suffix), widget (KIntNumInput, dlgOpacity)
@@ -2078,14 +2114,14 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:268
 #, no-c-format, kde-format
 msgid "%"
-msgstr ""
+msgstr "%"
 
 #. i18n: ectx: property (text), widget (QLabel, label_47x)
 #: qt4/config/qtcurveconfigbase.ui:592 qt5/config/qtcurveconfigbase.ui:601
 #: qt6/config/qtcurveconfigbase.ui:601
 #, kde-format
 msgid "Dialogs:"
-msgstr ""
+msgstr "对话框："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, dlgOpacity)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, dlgOpacity)
@@ -2094,14 +2130,14 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Sets the opacity of dialog backgrounds when using desktop effects.</p>"
-msgstr ""
+msgstr "<p>设置使用桌面效果时，对话框背景的透明度。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_yy)
 #: qt4/config/qtcurveconfigbase.ui:609 qt5/config/qtcurveconfigbase.ui:618
 #: qt6/config/qtcurveconfigbase.ui:618
 #, kde-format
 msgid "Pop-up menus:"
-msgstr ""
+msgstr "弹出菜单："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, menuBgndOpacity)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuBgndOpacity)
@@ -2109,7 +2145,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:625
 #, kde-format
 msgid "<p>Sets the opacity of popup menus when using desktop effects.</p>"
-msgstr ""
+msgstr "<p>设置使用桌面效果时，弹出菜单的透明度。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_100)
 #: qt4/config/qtcurveconfigbase.ui:651 qt5/config/qtcurveconfigbase.ui:660
@@ -2123,13 +2159,18 @@ msgid ""
 "<p><b>NOTE:</b> <i><b>DON'T</b> use opacity settings when using the compiz "
 "window manager.</i></p>"
 msgstr ""
+"<p><b>注意：</b> <i>不透明度设置是<b>实验性</b>的，可能导致某些应用程序 (主要"
+"是 GTK2 应用程序) 崩溃。如果某个应用程序崩溃，请使用“应用程序”页面禁用该应用"
+"程序的不透明度设置。</i></p>\n"
+"<p><b>注意：</b><i><b>不要</b>在使用 Compiz 窗口管理器时启用不透明度设置。</"
+"i></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_98)
 #: qt4/config/qtcurveconfigbase.ui:668 qt5/config/qtcurveconfigbase.ui:677
 #: qt6/config/qtcurveconfigbase.ui:677
 #, kde-format
 msgid "Frame type:"
-msgstr ""
+msgstr "框架类型： "
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, gbFactor)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, gbFactor)
@@ -2139,35 +2180,35 @@ msgstr ""
 msgid ""
 "<p>Defines how much a group box's background should be darkened or lightened "
 "by.</p>"
-msgstr ""
+msgstr "<p>定义分组框背景应被调暗或调亮的程度。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_99)
 #: qt4/config/qtcurveconfigbase.ui:688 qt5/config/qtcurveconfigbase.ui:697
 #: qt6/config/qtcurveconfigbase.ui:697
 #, kde-format
 msgid "Label:"
-msgstr ""
+msgstr "标签："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gbLabel_bold)
 #: qt4/config/qtcurveconfigbase.ui:695 qt5/config/qtcurveconfigbase.ui:704
 #: qt6/config/qtcurveconfigbase.ui:704
 #, kde-format
 msgid "<p>Controls whether group boxes should use a bold for their title.</p>"
-msgstr ""
+msgstr "<p>控制分组框是否应使用粗体显示标题。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gbLabel_bold)
 #: qt4/config/qtcurveconfigbase.ui:698 qt5/config/qtcurveconfigbase.ui:707
 #: qt6/config/qtcurveconfigbase.ui:707
 #, kde-format
 msgid "Use bold font"
-msgstr ""
+msgstr "使用加粗字体"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, gbLabel_textPos)
 #: qt4/config/qtcurveconfigbase.ui:705 qt5/config/qtcurveconfigbase.ui:714
 #: qt6/config/qtcurveconfigbase.ui:714
 #, kde-format
 msgid "<p>Specifies the vertical position of a group box's text label.</p>"
-msgstr ""
+msgstr "<p>指定分组框文本标签的垂直位置。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gbLabel_centred)
 #: qt4/config/qtcurveconfigbase.ui:712 qt5/config/qtcurveconfigbase.ui:721
@@ -2176,20 +2217,20 @@ msgstr ""
 msgid ""
 "<p>Controls whether a group boxe's label should be centred, or left/right "
 "aligned.</p>"
-msgstr ""
+msgstr "<p>控制分组框的标签是居中、左对齐还是右对齐。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gbLabel_centred)
 #: qt4/config/qtcurveconfigbase.ui:715
 #, kde-format
 msgid "Centred (KDE4 only)"
-msgstr ""
+msgstr "居中 (仅KDE4)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_46)
 #: qt4/config/qtcurveconfigbase.ui:726 qt5/config/qtcurveconfigbase.ui:735
 #: qt6/config/qtcurveconfigbase.ui:735
 #, kde-format
 msgid "Button:"
-msgstr ""
+msgstr "按钮："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, comboBtn)
 #: qt4/config/qtcurveconfigbase.ui:733 qt5/config/qtcurveconfigbase.ui:742
@@ -2198,7 +2239,7 @@ msgstr ""
 msgid ""
 "<p>Controls the coloration of the button part (i.e. the part with the arrow) "
 "of combo boxes.</p>"
-msgstr ""
+msgstr "<p>控制组合框按钮部分 (即带有箭头的部分) 的颜色。</p>"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customComboBtnColor)
 #. i18n: ectx: property (toolTip), widget (KColorButton, customSlidersColor)
@@ -2207,7 +2248,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:755 qt6/config/qtcurveconfigbase.ui:942
 #, kde-format
 msgid "<p>Sets the custom color.</p>"
-msgstr ""
+msgstr "<p>设置自定义颜色。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, comboSplitter)
 #: qt4/config/qtcurveconfigbase.ui:753 qt5/config/qtcurveconfigbase.ui:762
@@ -2216,21 +2257,21 @@ msgstr ""
 msgid ""
 "<p>This option controls whether a line is drawn near non-editable combo box "
 "arrow buttons.</p>"
-msgstr ""
+msgstr "<p>此选项控制是否在不可编辑的组合框箭头按钮附近绘制一条线。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, comboSplitter)
 #: qt4/config/qtcurveconfigbase.ui:756 qt5/config/qtcurveconfigbase.ui:765
 #: qt6/config/qtcurveconfigbase.ui:765
 #, kde-format
 msgid "Draw splitter"
-msgstr ""
+msgstr "绘制分隔线"
 
 #. i18n: ectx: property (text), widget (QLabel, label_64)
 #: qt4/config/qtcurveconfigbase.ui:763 qt5/config/qtcurveconfigbase.ui:772
 #: qt6/config/qtcurveconfigbase.ui:772
 #, kde-format
 msgid "Editable style:"
-msgstr ""
+msgstr "可编辑样式："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, unifyCombo)
 #: qt4/config/qtcurveconfigbase.ui:770 qt5/config/qtcurveconfigbase.ui:779
@@ -2239,21 +2280,21 @@ msgstr ""
 msgid ""
 "<p>Controls whether the combo box button, of editable combos, should appear "
 "as a button or an arrow within the edit field.</p>"
-msgstr ""
+msgstr "<p>控制可编辑组合框的下拉按钮在编辑区域中显示为按钮还是箭头。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, unifyCombo)
 #: qt4/config/qtcurveconfigbase.ui:773 qt5/config/qtcurveconfigbase.ui:782
 #: qt6/config/qtcurveconfigbase.ui:782
 #, kde-format
 msgid "Draw arrow within edit field"
-msgstr ""
+msgstr "在编辑区域中绘制箭头"
 
 #. i18n: ectx: property (text), widget (QLabel, label_63)
 #: qt4/config/qtcurveconfigbase.ui:780 qt5/config/qtcurveconfigbase.ui:789
 #: qt6/config/qtcurveconfigbase.ui:789
 #, kde-format
 msgid "Non-editable style:"
-msgstr ""
+msgstr "不可编辑样式："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gtkComboMenus)
 #: qt4/config/qtcurveconfigbase.ui:787
@@ -2262,13 +2303,15 @@ msgid ""
 "<p>In Gtk, the list that is attached to a combo-box appears in the same "
 "style as a popup-menu. KDE4 has the ability to mimic this look.</p>"
 msgstr ""
+"<p>在 GTK 中，附加到组合框的列表会以与弹出菜单相同的样式显示。KDE4 具备模仿这"
+"种外观的能力。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gtkComboMenus)
 #: qt4/config/qtcurveconfigbase.ui:790 qt5/config/qtcurveconfigbase.ui:799
 #: qt6/config/qtcurveconfigbase.ui:799
 #, kde-format
 msgid "Gtk-style"
-msgstr ""
+msgstr "GTK 样式"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, doubleGtkComboArrow)
 #: qt4/config/qtcurveconfigbase.ui:797 qt5/config/qtcurveconfigbase.ui:806
@@ -2278,13 +2321,14 @@ msgid ""
 "<p>Controls whether a single down arrow, or a up and down arrow, should be "
 "drawn on non-editable combo boxes.</p>"
 msgstr ""
+"<p>控制是否在不支持编辑的组合框上绘制单个向下箭头，还是向上和向下箭头。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, doubleGtkComboArrow)
 #: qt4/config/qtcurveconfigbase.ui:800 qt5/config/qtcurveconfigbase.ui:809
 #: qt6/config/qtcurveconfigbase.ui:809
 #, kde-format
 msgid "Draw double-arrow for Gtk style"
-msgstr ""
+msgstr "为 GTK 样式绘制双箭头"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, unifySpinBtns)
 #: qt4/config/qtcurveconfigbase.ui:824 qt5/config/qtcurveconfigbase.ui:833
@@ -2293,14 +2337,14 @@ msgstr ""
 msgid ""
 "<p>Controls whether the up and down buttons should appear as individual "
 "buttons, or be combined.</p>"
-msgstr ""
+msgstr "<p>控制上下按钮是显示为独立按钮，还是合并显示。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, unifySpinBtns)
 #: qt4/config/qtcurveconfigbase.ui:827 qt5/config/qtcurveconfigbase.ui:836
 #: qt6/config/qtcurveconfigbase.ui:836
 #, kde-format
 msgid "Combine both buttons"
-msgstr ""
+msgstr "合并两个按钮"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, unifySpin)
 #: qt4/config/qtcurveconfigbase.ui:834 qt5/config/qtcurveconfigbase.ui:843
@@ -2309,28 +2353,28 @@ msgstr ""
 msgid ""
 "<p>Controls whether the up and down buttons should appear as buttons, or "
 "just arrows within the edit field.</p>"
-msgstr ""
+msgstr "<p>控制上下按钮是显示为按钮，还是仅显示为编辑区域内的箭头。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, unifySpin)
 #: qt4/config/qtcurveconfigbase.ui:837 qt5/config/qtcurveconfigbase.ui:846
 #: qt6/config/qtcurveconfigbase.ui:846
 #, kde-format
 msgid "Draw arrows within edit field"
-msgstr ""
+msgstr "在编辑区域中绘制箭头"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
 #: qt4/config/qtcurveconfigbase.ui:864 qt5/config/qtcurveconfigbase.ui:873
 #: qt6/config/qtcurveconfigbase.ui:873
 #, kde-format
 msgid "Markings:"
-msgstr ""
+msgstr "标记："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, splitters)
 #: qt4/config/qtcurveconfigbase.ui:871 qt5/config/qtcurveconfigbase.ui:880
 #: qt6/config/qtcurveconfigbase.ui:880
 #, kde-format
 msgid "<p>Sets the marking used to indicate that the widget is a splitter.</p>"
-msgstr ""
+msgstr "<p>设置用于指示该控件为分隔线的标记。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_69)
 #. i18n: ectx: property (text), widget (QLabel, label_54)
@@ -2339,7 +2383,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:887 qt6/config/qtcurveconfigbase.ui:2131
 #, kde-format
 msgid "Background mouse-over highlight:"
-msgstr ""
+msgstr "鼠标悬停背景高亮："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, splitterHighlight)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, splitterHighlight)
@@ -2349,7 +2393,7 @@ msgstr ""
 msgid ""
 "<p>Defines by how much the theme should brighten (or darken) the background "
 "of the splitter when the mouse hovers over.</p>"
-msgstr ""
+msgstr "<p>定义当鼠标悬停时，主题应将分隔线背景调亮 (或调暗) 多少。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sliderAppearance)
 #: qt4/config/qtcurveconfigbase.ui:906 qt5/config/qtcurveconfigbase.ui:915
@@ -2357,7 +2401,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Controls the appearance of both scrollbar sliders and other sliders.</p>"
-msgstr ""
+msgstr "<p>控制滚动条滑块和其他滑块的外观效果。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
 #. i18n: ectx: property (text), widget (QLabel, label_18)
@@ -2374,7 +2418,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3010
 #, kde-format
 msgid "Coloration:"
-msgstr ""
+msgstr "着色："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, shadeSliders)
 #: qt4/config/qtcurveconfigbase.ui:920 qt5/config/qtcurveconfigbase.ui:929
@@ -2383,7 +2427,7 @@ msgstr ""
 msgid ""
 "<p>Controls the color setting of both scrollbar sliders and other sliders.</"
 "p>"
-msgstr ""
+msgstr "<p>控制滚动条滑块和其他滑块的配色设置。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, colorSliderMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:943 qt5/config/qtcurveconfigbase.ui:952
@@ -2392,21 +2436,21 @@ msgstr ""
 msgid ""
 "<p>Controls whether the coloration happens all the time, or only when the "
 "mouse hovers over the slider.</p>"
-msgstr ""
+msgstr "<p>控制着色是始终发生，还是仅在鼠标悬停在滑块上时发生。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, colorSliderMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:946 qt5/config/qtcurveconfigbase.ui:955
 #: qt6/config/qtcurveconfigbase.ui:955
 #, kde-format
 msgid "Mouse-over only"
-msgstr ""
+msgstr "仅鼠标悬停时"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
 #: qt4/config/qtcurveconfigbase.ui:953 qt5/config/qtcurveconfigbase.ui:962
 #: qt6/config/qtcurveconfigbase.ui:962
 #, kde-format
 msgid "Style:"
-msgstr ""
+msgstr "样式："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sliderStyle)
 #: qt4/config/qtcurveconfigbase.ui:960 qt5/config/qtcurveconfigbase.ui:969
@@ -2416,13 +2460,15 @@ msgid ""
 "<p>Controls the appearance of standard sliders - i.e. not scrollbar sliders. "
 "'Triangular' is very similar to plastik's sliders.</p>"
 msgstr ""
+"<p>控制标准滑块的外观 (非滚动条滑块)。三角形与 Plastik 百相主题的滑块非常相"
+"似。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_50)
 #: qt4/config/qtcurveconfigbase.ui:967 qt5/config/qtcurveconfigbase.ui:976
 #: qt6/config/qtcurveconfigbase.ui:976
 #, kde-format
 msgid "Used slider groove:"
-msgstr ""
+msgstr "使用滑块凹槽："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, fillSlider)
 #: qt4/config/qtcurveconfigbase.ui:974 qt5/config/qtcurveconfigbase.ui:983
@@ -2431,14 +2477,14 @@ msgstr ""
 msgid ""
 "<p>Indicates whether the used part of a slider's groove should be filled or "
 "not. (Does not affect scrollbar sliders).</p>"
-msgstr ""
+msgstr "<p>指示滑块凹槽中已使用部分是否应填充。(不影响滚动条滑块。)</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fillSlider)
 #: qt4/config/qtcurveconfigbase.ui:977 qt5/config/qtcurveconfigbase.ui:986
 #: qt6/config/qtcurveconfigbase.ui:986
 #, kde-format
 msgid "Fill"
-msgstr ""
+msgstr "填充"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sliderFill)
 #: qt4/config/qtcurveconfigbase.ui:984 qt5/config/qtcurveconfigbase.ui:993
@@ -2447,14 +2493,14 @@ msgstr ""
 msgid ""
 "<p>Controls the gradient setting used for the used part of a standard "
 "sliders' groove.</p>"
-msgstr ""
+msgstr "<p>控制标准滑块凹槽中已使用部分所使用的渐变设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_30)
 #: qt4/config/qtcurveconfigbase.ui:991 qt5/config/qtcurveconfigbase.ui:1000
 #: qt6/config/qtcurveconfigbase.ui:1000
 #, kde-format
 msgid "<p>Groove appearance:</p>"
-msgstr ""
+msgstr "<p>凹槽外观：</p>"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, grooveAppearance)
 #: qt4/config/qtcurveconfigbase.ui:998 qt5/config/qtcurveconfigbase.ui:1007
@@ -2463,7 +2509,7 @@ msgstr ""
 msgid ""
 "<p>Controls the gradient setting used for both scrollbar sliders, and other "
 "sliders.</p>"
-msgstr ""
+msgstr "<p>控制用于滚动条滑块及其他滑块的渐变设置。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, thinSbarGroove)
 #: qt4/config/qtcurveconfigbase.ui:1005 qt5/config/qtcurveconfigbase.ui:1014
@@ -2474,13 +2520,15 @@ msgid ""
 "the slider, or be thinner (and more like the groove of a standard slider).</"
 "p>"
 msgstr ""
+"<p>控制滚动条滑块凹槽的厚度是否与滑块相同，还是更窄 (更接近标准滑块的凹槽)。"
+"</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, thinSbarGroove)
 #: qt4/config/qtcurveconfigbase.ui:1008 qt5/config/qtcurveconfigbase.ui:1017
 #: qt6/config/qtcurveconfigbase.ui:1017
 #, kde-format
 msgid "Thin"
-msgstr ""
+msgstr "窄"
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderSbarGroove)
 #. i18n: ectx: property (text), widget (QCheckBox, borderSelection)
@@ -2489,14 +2537,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:1024 qt6/config/qtcurveconfigbase.ui:1434
 #, kde-format
 msgid "Bordered"
-msgstr ""
+msgstr "带边框"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
 #: qt4/config/qtcurveconfigbase.ui:1022 qt5/config/qtcurveconfigbase.ui:1031
 #: qt6/config/qtcurveconfigbase.ui:1031
 #, kde-format
 msgid "Scrollbar buttons:"
-msgstr ""
+msgstr "滚动条按钮："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, scrollbarType)
 #: qt4/config/qtcurveconfigbase.ui:1030 qt5/config/qtcurveconfigbase.ui:1039
@@ -2510,6 +2558,11 @@ msgid ""
 "left, none at bottom/right</li><li>None - no buttons, only the slider</li></"
 "ul></p>"
 msgstr ""
+"<p>此选项用于控制滚动条上按钮的位置和数量。\n"
+"            <ul><li>KDE - 顶部/左侧 1 个按钮，底部/右侧 2 个按钮</"
+"li><li>Windows - 两端各 1 个按钮</li><li>Platinum - 顶部/左侧无按钮，底部/右"
+"侧 2 个按钮</li><li>NeXT - 顶部/左侧 2 个按钮，底部/右侧无按钮</li><li>无 - "
+"无按钮，只有滑块</li></ul></p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, flatSbarButtons)
 #: qt4/config/qtcurveconfigbase.ui:1037 qt5/config/qtcurveconfigbase.ui:1046
@@ -2518,14 +2571,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, then scrollbar buttons are not drawn and only the arrows will "
 "appear.</p>"
-msgstr ""
+msgstr "<p>如果启用，则不绘制滚动条按钮，只显示箭头。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_32)
 #: qt4/config/qtcurveconfigbase.ui:1047 qt5/config/qtcurveconfigbase.ui:1056
 #: qt6/config/qtcurveconfigbase.ui:1056
 #, kde-format
 msgid "Background:"
-msgstr ""
+msgstr "背景："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sbarBgndAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1054 qt5/config/qtcurveconfigbase.ui:1063
@@ -2534,14 +2587,14 @@ msgstr ""
 msgid ""
 "<p>Configures the background gradient to be used with 'Flat' scrollbar "
 "buttons.</p>"
-msgstr ""
+msgstr "<p>配置与“扁平”滚动条按钮配合使用的背景渐变。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15)
 #: qt4/config/qtcurveconfigbase.ui:1061 qt5/config/qtcurveconfigbase.ui:1070
 #: qt6/config/qtcurveconfigbase.ui:1070
 #, kde-format
 msgid "Slider thumbs:"
-msgstr ""
+msgstr "滑块标记："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sliderThumbs)
 #: qt4/config/qtcurveconfigbase.ui:1068 qt5/config/qtcurveconfigbase.ui:1077
@@ -2550,14 +2603,14 @@ msgstr ""
 msgid ""
 "<p>Defines what markings should be placed in the center of scrollbar sliders "
 "(and plain style sliders).</p>"
-msgstr ""
+msgstr "<p>定义应在滚动条滑块  (以及普通样式滑块) 中心放置哪些标记。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_15a)
 #: qt4/config/qtcurveconfigbase.ui:1075 qt5/config/qtcurveconfigbase.ui:1084
 #: qt6/config/qtcurveconfigbase.ui:1084
 #, kde-format
 msgid "Slider width:"
-msgstr ""
+msgstr "滑块宽度："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, sliderWidth)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, sliderWidth)
@@ -2566,21 +2619,21 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Controls the width of scrollbar sliders, and plain style sliders.</p>"
-msgstr ""
+msgstr "<p>控制滚动条滑块和普通样式滑块的宽度。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stripedSbar)
 #: qt4/config/qtcurveconfigbase.ui:1095 qt5/config/qtcurveconfigbase.ui:1104
 #: qt6/config/qtcurveconfigbase.ui:1104
 #, kde-format
 msgid "<p>If enabled, a fading stripe will be added.</p>"
-msgstr ""
+msgstr "<p>如果启用该项，将添加一条淡出条纹。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_16)
 #: qt4/config/qtcurveconfigbase.ui:1112 qt5/config/qtcurveconfigbase.ui:1121
 #: qt6/config/qtcurveconfigbase.ui:1121
 #, kde-format
 msgid "Bar:"
-msgstr ""
+msgstr "进度条："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, progressAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1119 qt5/config/qtcurveconfigbase.ui:1128
@@ -2589,7 +2642,7 @@ msgstr ""
 msgid ""
 "<p>Defines the gradient to be used for the progress part of a progressbar.</"
 "p>"
-msgstr ""
+msgstr "<p>定义进度条进度部分所使用的渐变。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, stripedProgress)
 #: qt4/config/qtcurveconfigbase.ui:1126 qt5/config/qtcurveconfigbase.ui:1135
@@ -2598,7 +2651,7 @@ msgstr ""
 msgid ""
 "<p>Defines the stripe type to be used for the progress part of a progressbar."
 "</p>"
-msgstr ""
+msgstr "<p>定义进度条进度部分所使用的条纹样式。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, animatedProgress)
 #: qt4/config/qtcurveconfigbase.ui:1133 qt5/config/qtcurveconfigbase.ui:1142
@@ -2606,21 +2659,21 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Determines if the stripes on progressbars should be animated, or not.</p>"
-msgstr ""
+msgstr "<p>决定进度条上的条纹是否有动效。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, animatedProgress)
 #: qt4/config/qtcurveconfigbase.ui:1136 qt5/config/qtcurveconfigbase.ui:1145
 #: qt6/config/qtcurveconfigbase.ui:1145
 #, kde-format
 msgid "Animated"
-msgstr ""
+msgstr "动效"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, glowProgress)
 #: qt4/config/qtcurveconfigbase.ui:1143 qt5/config/qtcurveconfigbase.ui:1152
 #: qt6/config/qtcurveconfigbase.ui:1152
 #, kde-format
 msgid "<p>Add a white 'glow' to progressbars.</p>"
-msgstr ""
+msgstr "<p>在进度条上添加白色发光。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, fillProgress)
 #: qt4/config/qtcurveconfigbase.ui:1156 qt5/config/qtcurveconfigbase.ui:1165
@@ -2629,21 +2682,21 @@ msgstr ""
 msgid ""
 "<p>Enable this option to remove the 1 pixel border around the filled element."
 "</p>"
-msgstr ""
+msgstr "<p>启用此选项可移除填充元素周围的 1 像素边框。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fillProgress)
 #: qt4/config/qtcurveconfigbase.ui:1159 qt5/config/qtcurveconfigbase.ui:1168
 #: qt6/config/qtcurveconfigbase.ui:1168
 #, kde-format
 msgid "Fill groove"
-msgstr ""
+msgstr "凹槽填充"
 
 #. i18n: ectx: property (text), widget (QLabel, label_24)
 #: qt4/config/qtcurveconfigbase.ui:1166 qt5/config/qtcurveconfigbase.ui:1175
 #: qt6/config/qtcurveconfigbase.ui:1175
 #, kde-format
 msgid "Groove:"
-msgstr ""
+msgstr "凹槽："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, progressGrooveAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1173 qt5/config/qtcurveconfigbase.ui:1182
@@ -2651,7 +2704,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Defines the gradient to be used for the groove part of a progressbar.</p>"
-msgstr ""
+msgstr "<p>定义进度条凹槽部分使用的渐变。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, progressGrooveColor)
 #: qt4/config/qtcurveconfigbase.ui:1180 qt5/config/qtcurveconfigbase.ui:1189
@@ -2660,6 +2713,8 @@ msgstr ""
 msgid ""
 "<p>Defines the color to be used for the groove part of a progressbar.</p>"
 msgstr ""
+"<p>定义进度条凹槽部分所使用的颜色。\n"
+"</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, borderProgress)
 #: qt4/config/qtcurveconfigbase.ui:1193 qt5/config/qtcurveconfigbase.ui:1202
@@ -2668,14 +2723,14 @@ msgstr ""
 msgid ""
 "<p>Enable this option to have a border around the progress bar groove and "
 "contents.</p>"
-msgstr ""
+msgstr "<p>启用此选项，可为进度条凹槽和进度内容添加边框。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderProgress)
 #: qt4/config/qtcurveconfigbase.ui:1196 qt5/config/qtcurveconfigbase.ui:1205
 #: qt6/config/qtcurveconfigbase.ui:1205
 #, kde-format
 msgid "Border all sides"
-msgstr ""
+msgstr "全部边加边框"
 
 #. i18n: ectx: property (text), widget (QLabel, label_85)
 #. i18n: ectx: property (text), widget (QLabel, label_86)
@@ -2684,7 +2739,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:1212 qt6/config/qtcurveconfigbase.ui:1905
 #, kde-format
 msgid "Text:"
-msgstr ""
+msgstr "文本："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, boldProgress_false)
 #: qt4/config/qtcurveconfigbase.ui:1224 qt5/config/qtcurveconfigbase.ui:1233
@@ -2693,35 +2748,35 @@ msgstr ""
 msgid ""
 "<p>If enabled, the text on a progressbar will use the general widget font.</"
 "p>"
-msgstr ""
+msgstr "<p>如果启用，进度条上的文本将使用常规控件字体。</p>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, boldProgress_false)
 #: qt4/config/qtcurveconfigbase.ui:1227 qt5/config/qtcurveconfigbase.ui:1236
 #: qt6/config/qtcurveconfigbase.ui:1236
 #, kde-format
 msgid "Standard font"
-msgstr ""
+msgstr "标准字体"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, boldProgress)
 #: qt4/config/qtcurveconfigbase.ui:1234 qt5/config/qtcurveconfigbase.ui:1243
 #: qt6/config/qtcurveconfigbase.ui:1243
 #, kde-format
 msgid "<p>If enabled, the text on a progressbar will use a bold font.</p>"
-msgstr ""
+msgstr "<p>如果启用，进度条上的文本将使用加粗字体。</p>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, boldProgress)
 #: qt4/config/qtcurveconfigbase.ui:1237 qt5/config/qtcurveconfigbase.ui:1246
 #: qt6/config/qtcurveconfigbase.ui:1246
 #, kde-format
 msgid "Bold font"
-msgstr ""
+msgstr "加粗字体"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
 #: qt4/config/qtcurveconfigbase.ui:1256 qt5/config/qtcurveconfigbase.ui:1265
 #: qt6/config/qtcurveconfigbase.ui:1265
 #, kde-format
 msgid "Indicate with:"
-msgstr ""
+msgstr "指示方式："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, defBtnIndicator)
 #: qt4/config/qtcurveconfigbase.ui:1263 qt5/config/qtcurveconfigbase.ui:1272
@@ -2730,7 +2785,7 @@ msgstr ""
 msgid ""
 "<p>Defines the way in which the theme indicates which button is the "
 "'default' button.</p>"
-msgstr ""
+msgstr "<p>定义主题指示“默认”按钮的方式。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, embolden)
 #: qt4/config/qtcurveconfigbase.ui:1270 qt5/config/qtcurveconfigbase.ui:1279
@@ -2741,13 +2796,15 @@ msgid ""
 "second time will be 1 pixel to the left. This gives it a more 'bold' look.</"
 "p>"
 msgstr ""
+"<p>如果启用，默认按钮的文本将被绘制两次——第二次会向左偏移 1 像素，以呈现伪粗"
+"体的效果。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, embolden)
 #: qt4/config/qtcurveconfigbase.ui:1273 qt5/config/qtcurveconfigbase.ui:1282
 #: qt6/config/qtcurveconfigbase.ui:1282
 #, kde-format
 msgid "Embolden text"
-msgstr ""
+msgstr "加粗文本"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, coloredMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:1291 qt5/config/qtcurveconfigbase.ui:1300
@@ -2756,7 +2813,7 @@ msgstr ""
 msgid ""
 "<p>Defines how the theme can use color to indicate which active widget is "
 "under the mouse.</p>"
-msgstr ""
+msgstr "<p>定义主题如何使用颜色来指示鼠标悬停在其上的活动小部件。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, textLabel1_8)
 #: qt4/config/qtcurveconfigbase.ui:1298 qt5/config/qtcurveconfigbase.ui:1307
@@ -2765,14 +2822,14 @@ msgstr ""
 msgid ""
 "<p>This controls the % that widgets will be highlighted by when the mouse "
 "hovers over them.</p>"
-msgstr ""
+msgstr "<p>此选项控制鼠标悬停在组件上时，组件被高亮显示的程度 (百分比)。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_8)
 #: qt4/config/qtcurveconfigbase.ui:1301 qt5/config/qtcurveconfigbase.ui:1310
 #: qt6/config/qtcurveconfigbase.ui:1310
 #, kde-format
 msgid "Highlight by:"
-msgstr ""
+msgstr "高亮程度："
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, highlightFactor)
 #: qt4/config/qtcurveconfigbase.ui:1311 qt5/config/qtcurveconfigbase.ui:1320
@@ -2781,14 +2838,14 @@ msgstr ""
 msgid ""
 "<p>Defines by how much the theme should brighten (or darken) the color of "
 "the active widget under the mouse.</p>"
-msgstr ""
+msgstr "<p>定义主题对鼠标悬停的当前活动控件颜色进行调亮 (或调暗) 的程度。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_19)
 #: qt4/config/qtcurveconfigbase.ui:1328 qt5/config/qtcurveconfigbase.ui:1337
 #: qt6/config/qtcurveconfigbase.ui:1337
 #, kde-format
 msgid "Header appearance:"
-msgstr ""
+msgstr "标题外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, lvAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1335 qt5/config/qtcurveconfigbase.ui:1344
@@ -2797,7 +2854,7 @@ msgstr ""
 msgid ""
 "<p>Defines the gradient to be used in the header of listviews and treeviews."
 "</p>"
-msgstr ""
+msgstr "<p>定义要在列表视图和树状视图的标题栏中使用的渐变。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, lvButton)
 #: qt4/config/qtcurveconfigbase.ui:1348 qt5/config/qtcurveconfigbase.ui:1357
@@ -2807,20 +2864,21 @@ msgid ""
 "<p>If enabled, headers will be drawn using the button color, otherwise the "
 "standard window background color will be used.</p>"
 msgstr ""
+"<p>如果启用，标题栏将使用按钮颜色绘制，否则将使用标准窗口背景颜色。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, lvButton)
 #: qt4/config/qtcurveconfigbase.ui:1351 qt5/config/qtcurveconfigbase.ui:1360
 #: qt6/config/qtcurveconfigbase.ui:1360
 #, kde-format
 msgid "Button color"
-msgstr ""
+msgstr "按钮颜色"
 
 #. i18n: ectx: property (text), widget (QLabel, label_65)
 #: qt4/config/qtcurveconfigbase.ui:1358 qt5/config/qtcurveconfigbase.ui:1367
 #: qt6/config/qtcurveconfigbase.ui:1367
 #, kde-format
 msgid "Shade header of sorted column:"
-msgstr ""
+msgstr "对已排序列的表头调暗显示："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, sortedLv)
 #: qt4/config/qtcurveconfigbase.ui:1365 qt5/config/qtcurveconfigbase.ui:1374
@@ -2829,7 +2887,7 @@ msgstr ""
 msgid ""
 "<p>Controls the coloration to be applied to the header of the currently "
 "sorted column."
-msgstr ""
+msgstr "<p>控制当前排序列的表头所应用的颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customSortedLvColor)
 #. i18n: ectx: property (toolTip), widget (KColorButton, customCheckRadioColor)
@@ -2846,14 +2904,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3358
 #, kde-format
 msgid "<p>Sets the custom color."
-msgstr ""
+msgstr "<p>设置自定义颜色。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_66)
 #: qt4/config/qtcurveconfigbase.ui:1388 qt5/config/qtcurveconfigbase.ui:1397
 #: qt6/config/qtcurveconfigbase.ui:1397
 #, kde-format
 msgid "Rows:"
-msgstr ""
+msgstr "行："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, forceAlternateLvCols)
 #: qt4/config/qtcurveconfigbase.ui:1395 qt5/config/qtcurveconfigbase.ui:1404
@@ -2864,27 +2922,29 @@ msgid ""
 "treeviews have alternating row colors - regardless of whether the "
 "application author has enabled this or not."
 msgstr ""
+"<p>如果启用此选项，QtCurve 将尝试让所有列表视图和树状视图都采用交替行颜色——无"
+"论应用程序作者是否已启用此功能。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, forceAlternateLvCols)
 #: qt4/config/qtcurveconfigbase.ui:1398 qt5/config/qtcurveconfigbase.ui:1407
 #: qt6/config/qtcurveconfigbase.ui:1407
 #, kde-format
 msgid "Force alternate colors"
-msgstr ""
+msgstr "强制交替色"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_8_2_4)
 #: qt4/config/qtcurveconfigbase.ui:1405 qt5/config/qtcurveconfigbase.ui:1414
 #: qt6/config/qtcurveconfigbase.ui:1414
 #, kde-format
 msgid "Selection appearance:"
-msgstr ""
+msgstr "选中对象外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, selectionAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1415 qt5/config/qtcurveconfigbase.ui:1424
 #: qt6/config/qtcurveconfigbase.ui:1424
 #, kde-format
 msgid "<p>Defines the gradient to be used when selecting items."
-msgstr ""
+msgstr "<p>定义选中项目时使用的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, borderSelection)
 #: qt4/config/qtcurveconfigbase.ui:1422 qt5/config/qtcurveconfigbase.ui:1431
@@ -2894,20 +2954,22 @@ msgid ""
 "<p>If enabled, then selected items in listviews and treeviews will be drawn "
 "with bordered edges - but only if they are set to be rounded as well."
 msgstr ""
+"<p>如果启用，则列表视图和树状视图中选中的项目将以带边框的边缘绘制——但前提是它"
+"们也设置为圆角。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_48)
 #: qt4/config/qtcurveconfigbase.ui:1432 qt5/config/qtcurveconfigbase.ui:1441
 #: qt6/config/qtcurveconfigbase.ui:1441
 #, kde-format
 msgid "Lines between items:"
-msgstr ""
+msgstr "项目分隔线："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, lvLines)
 #: qt4/config/qtcurveconfigbase.ui:1439 qt5/config/qtcurveconfigbase.ui:1448
 #: qt6/config/qtcurveconfigbase.ui:1448
 #, kde-format
 msgid "<p>Controls the style of lines drawn between items in a treeview."
-msgstr ""
+msgstr "<p>控制树装视图中在项目之间所绘制线条的样式。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gtkScrollViews)
 #: qt4/config/qtcurveconfigbase.ui:1453 qt5/config/qtcurveconfigbase.ui:1462
@@ -2916,14 +2978,14 @@ msgstr ""
 msgid ""
 "<p>Controls whether the scrollbars should be detached from the scrollview (i."
 "e. on the outside), or embedded within the scrollview."
-msgstr ""
+msgstr "<p>控制滚动条是脱离滚动视图 (即位于外部)，还是嵌入滚动视图内部。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gtkScrollViews)
 #: qt4/config/qtcurveconfigbase.ui:1456 qt5/config/qtcurveconfigbase.ui:1465
 #: qt6/config/qtcurveconfigbase.ui:1465
 #, kde-format
 msgid "Scrollbars on the outside"
-msgstr ""
+msgstr "滚动条在外"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, highlightScrollViews)
 #: qt4/config/qtcurveconfigbase.ui:1463 qt5/config/qtcurveconfigbase.ui:1472
@@ -2932,28 +2994,28 @@ msgstr ""
 msgid ""
 "<p>Controls whether the active scrollview should be highlighted as per line-"
 "edits."
-msgstr ""
+msgstr "<p>控制活动滚动视图是否应像整行编辑一样被高亮显示。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, highlightScrollViews)
 #: qt4/config/qtcurveconfigbase.ui:1466 qt5/config/qtcurveconfigbase.ui:1475
 #: qt6/config/qtcurveconfigbase.ui:1475
 #, kde-format
 msgid "Highlight on focus (KDE)"
-msgstr ""
+msgstr "焦点高亮 (KDE)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_20)
 #: qt4/config/qtcurveconfigbase.ui:1490 qt5/config/qtcurveconfigbase.ui:1499
 #: qt6/config/qtcurveconfigbase.ui:1499
 #, kde-format
 msgid "Active tab appearance:"
-msgstr ""
+msgstr "活动标签页外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, activeTabAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1497 qt5/config/qtcurveconfigbase.ui:1506
 #: qt6/config/qtcurveconfigbase.ui:1506
 #, kde-format
 msgid "<p>Defines the gradient to be used for the currently active tab."
-msgstr ""
+msgstr "<p>定义当前活动标签页所使用的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, highlightTab)
 #: qt4/config/qtcurveconfigbase.ui:1504 qt5/config/qtcurveconfigbase.ui:1513
@@ -2962,14 +3024,14 @@ msgstr ""
 msgid ""
 "<p>This will cause a colored stripe to be drawn at the top/bottom of the "
 "current tab."
-msgstr ""
+msgstr "<p>这将在当前标签页的顶部/底部绘制一条彩色条纹。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, highlightTab)
 #: qt4/config/qtcurveconfigbase.ui:1507 qt5/config/qtcurveconfigbase.ui:1516
 #: qt6/config/qtcurveconfigbase.ui:1516
 #, kde-format
 msgid "Highlight"
-msgstr ""
+msgstr "高亮"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, colorSelTab)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, colorSelTab)
@@ -2980,6 +3042,8 @@ msgid ""
 "<p>Controls the amount of tinting applied to the active tab. The active tab "
 "is tinted by blending the 'highlight' color with the background color."
 msgstr ""
+"<p>控制应用于当前标签页的着色量。当前标签页通过将“高亮”颜色与背景颜色混合来着"
+"色。"
 
 #. i18n: ectx: property (prefix), widget (KIntNumInput, colorSelTab)
 #. i18n: ectx: property (prefix), widget (QSpinBox, colorSelTab)
@@ -2987,28 +3051,28 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:1529
 #, kde-format
 msgid "Tint by "
-msgstr ""
+msgstr "着色"
 
 #. i18n: ectx: property (text), widget (QLabel, label_21)
 #: qt4/config/qtcurveconfigbase.ui:1527 qt5/config/qtcurveconfigbase.ui:1536
 #: qt6/config/qtcurveconfigbase.ui:1536
 #, kde-format
 msgid "Inactive tab appearance:"
-msgstr ""
+msgstr "非活动标签页外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tabAppearance)
 #: qt4/config/qtcurveconfigbase.ui:1534 qt5/config/qtcurveconfigbase.ui:1543
 #: qt6/config/qtcurveconfigbase.ui:1543
 #, kde-format
 msgid "<p>Defines the gradient to be used for the inactive tabs."
-msgstr ""
+msgstr "<p>定义用于非活动标签卡的渐变。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_33)
 #: qt4/config/qtcurveconfigbase.ui:1541 qt5/config/qtcurveconfigbase.ui:1550
 #: qt6/config/qtcurveconfigbase.ui:1550
 #, kde-format
 msgid "Mouse-over:"
-msgstr ""
+msgstr "鼠标悬停："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tabMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:1548 qt5/config/qtcurveconfigbase.ui:1557
@@ -3019,13 +3083,15 @@ msgid ""
 "mouse. Note, if 'glow' is selected, then 'Round tabs' will be set to 'All' - "
 "and this creates a 2 pixel gap between tabs."
 msgstr ""
+"<p>控制当前鼠标所在标签页的鼠标悬停效果。注意，如果选择“发光”，则“圆角标签"
+"页”将设置为“全部”——这会在标签页之间产生 2 像素的间隙。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_49)
 #: qt4/config/qtcurveconfigbase.ui:1555 qt5/config/qtcurveconfigbase.ui:1564
 #: qt6/config/qtcurveconfigbase.ui:1564
 #, kde-format
 msgid "Alter background by:"
-msgstr ""
+msgstr "背景交替："
 
 #. i18n: ectx: property (toolTip), widget (KIntSpinBox, tabBgnd)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, tabBgnd)
@@ -3033,14 +3099,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:1571
 #, kde-format
 msgid "<p>Lightens, or darkens, the background of the whole tab widget."
-msgstr ""
+msgstr "调亮或调暗整个标签页部件的背景。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_51)
 #: qt4/config/qtcurveconfigbase.ui:1575 qt5/config/qtcurveconfigbase.ui:1584
 #: qt6/config/qtcurveconfigbase.ui:1584
 #, kde-format
 msgid "Round tabs:"
-msgstr ""
+msgstr "圆角标签页："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, roundAllTabs_false)
 #: qt4/config/qtcurveconfigbase.ui:1606 qt5/config/qtcurveconfigbase.ui:1624
@@ -3050,13 +3116,14 @@ msgid ""
 "<p>If enabled, only the active tab is rounded - and all the inactive tabs "
 "appear closer together."
 msgstr ""
+"<p>如果启用，只有当前标签页会显示圆角——所有非活动的标签页将显示得更紧凑。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, roundAllTabs_false)
 #: qt4/config/qtcurveconfigbase.ui:1609 qt5/config/qtcurveconfigbase.ui:1627
 #: qt6/config/qtcurveconfigbase.ui:1627
 #, kde-format
 msgid "Selected only"
-msgstr ""
+msgstr "仅选中"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, roundAllTabs)
 #: qt4/config/qtcurveconfigbase.ui:1619 qt5/config/qtcurveconfigbase.ui:1637
@@ -3066,13 +3133,15 @@ msgid ""
 "<p>If enabled, all tabs are rounded - there will be a 2 pixel gap between "
 "each tab if 'glow' is selected as the general colored mouse over style."
 msgstr ""
+"<p>如果启用，所有选项卡都会变为圆角——如果将“发光”选为常规彩色鼠标悬停样式，每"
+"个选项卡之间会有 2 像素的间隙。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, roundAllTabs)
 #: qt4/config/qtcurveconfigbase.ui:1622 qt5/config/qtcurveconfigbase.ui:1640
 #: qt6/config/qtcurveconfigbase.ui:1640
 #, kde-format
 msgid "All"
-msgstr ""
+msgstr "全部"
 
 #. i18n: ectx: property (text), widget (QLabel, label_52)
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4)
@@ -3081,7 +3150,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:1653 qt6/config/qtcurveconfigbase.ui:3491
 #, kde-format
 msgid "Border:"
-msgstr ""
+msgstr "边框："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, borderTab_false)
 #: qt4/config/qtcurveconfigbase.ui:1666 qt5/config/qtcurveconfigbase.ui:1693
@@ -3092,13 +3161,15 @@ msgid ""
 "with a light shade on the top and left, and a dark shade on the bottom and "
 "right."
 msgstr ""
+"<p>如果启用，标签页和标签页部件将具有 3D 风格边框——顶部和左侧为浅色色调，底部"
+"和右侧为深色色调。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, borderTab_false)
 #: qt4/config/qtcurveconfigbase.ui:1669 qt5/config/qtcurveconfigbase.ui:1696
 #: qt6/config/qtcurveconfigbase.ui:1696
 #, kde-format
 msgid "Standard"
-msgstr ""
+msgstr "标准"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, borderTab)
 #: qt4/config/qtcurveconfigbase.ui:1676 qt5/config/qtcurveconfigbase.ui:1703
@@ -3107,14 +3178,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, the tabs and tab widget will have an outer dark border, and a "
 "light inner border."
-msgstr ""
+msgstr "<p>如果启用，标签页和标签页部件将具有深色外边框和浅色内边框。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_62)
 #: qt4/config/qtcurveconfigbase.ui:1692 qt5/config/qtcurveconfigbase.ui:1719
 #: qt6/config/qtcurveconfigbase.ui:1719
 #, kde-format
 msgid "Inactive tab inner border:"
-msgstr ""
+msgstr "非活动标签页内边框："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, borderInactiveTab)
 #: qt4/config/qtcurveconfigbase.ui:1723 qt5/config/qtcurveconfigbase.ui:1759
@@ -3122,35 +3193,35 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>If enabled, inactive tabs will have a border as per the 'Border' setting."
-msgstr ""
+msgstr "<p>如果启用，非活动标签页将按“边框”设置显示边框。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, borderInactiveTab)
 #: qt4/config/qtcurveconfigbase.ui:1726 qt5/config/qtcurveconfigbase.ui:1762
 #: qt6/config/qtcurveconfigbase.ui:1762
 #, kde-format
 msgid "Same as active tab"
-msgstr ""
+msgstr "与活动标签页相同"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, borderInactiveTab_false)
 #: qt4/config/qtcurveconfigbase.ui:1736 qt5/config/qtcurveconfigbase.ui:1772
 #: qt6/config/qtcurveconfigbase.ui:1772
 #, kde-format
 msgid "<p>If enabled, inactive tabs will have no inner border."
-msgstr ""
+msgstr "<p>如果启用，非活动标签页将没有内边框。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, borderInactiveTab_false)
 #: qt4/config/qtcurveconfigbase.ui:1739 qt5/config/qtcurveconfigbase.ui:1775
 #: qt6/config/qtcurveconfigbase.ui:1775
 #, kde-format
 msgid "No inner border"
-msgstr ""
+msgstr "无内边框"
 
 #. i18n: ectx: property (text), widget (QLabel, label_67)
 #: qt4/config/qtcurveconfigbase.ui:1749 qt5/config/qtcurveconfigbase.ui:1785
 #: qt6/config/qtcurveconfigbase.ui:1785
 #, kde-format
 msgid "Shade of bottom tabs:"
-msgstr ""
+msgstr "底部标签页阴影："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, invertBotTab_false)
 #: qt4/config/qtcurveconfigbase.ui:1777 qt5/config/qtcurveconfigbase.ui:1822
@@ -3162,13 +3233,16 @@ msgid ""
 "the bottom tabs will go from the background color to light - this can "
 "sometimes give the appearance that the bottom tabs are sticking out."
 msgstr ""
+"<p>如果启用，底部标签页将使用与顶部标签页相同的渐变。也就是说，如果顶部标签页"
+"从浅色渐变到背景色，那么底部标签页将从背景色渐变到浅色——这有时会让底部标签页"
+"看起来像是凸出来。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, invertBotTab_false)
 #: qt4/config/qtcurveconfigbase.ui:1780 qt5/config/qtcurveconfigbase.ui:1825
 #: qt6/config/qtcurveconfigbase.ui:1825
 #, kde-format
 msgid "Same as top tabs"
-msgstr ""
+msgstr "与顶部标签页相同"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, invertBotTab)
 #: qt4/config/qtcurveconfigbase.ui:1787 qt5/config/qtcurveconfigbase.ui:1832
@@ -3179,20 +3253,22 @@ msgid ""
 "on the top. i.e. if the top tabs shades from light to the background color, "
 "then bottom tabs will go from the background color to dark."
 msgstr ""
+"<p>如果启用，底部标签页将使用与顶部标签页相反的渐变。也就是说，如果顶部标签页"
+"的颜色从浅色渐变到背景色，那么底部标签页将从背景色渐变到深色。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, invertBotTab)
 #: qt4/config/qtcurveconfigbase.ui:1790 qt5/config/qtcurveconfigbase.ui:1835
 #: qt6/config/qtcurveconfigbase.ui:1835
 #, kde-format
 msgid "Invert"
-msgstr ""
+msgstr "反相"
 
 #. i18n: ectx: property (text), widget (QLabel, label_67a)
 #: qt4/config/qtcurveconfigbase.ui:1800 qt5/config/qtcurveconfigbase.ui:1845
 #: qt6/config/qtcurveconfigbase.ui:1845
 #, kde-format
 msgid "Tabs within toolbars:"
-msgstr ""
+msgstr "工具栏标签页："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, toolbarTabs)
 #. i18n: ectx: property (toolTip), widget (QRadioButton, centerTabText_false)
@@ -3201,14 +3277,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:1882 qt6/config/qtcurveconfigbase.ui:1942
 #, kde-format
 msgid "<p>If enabled, tabs that are within toolbars will be drawn as normal."
-msgstr ""
+msgstr "<p>如果启用该项，工具栏上的标签页会被绘制成与标准标签页一致。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, toolbarTabs)
 #: qt4/config/qtcurveconfigbase.ui:1831 qt5/config/qtcurveconfigbase.ui:1885
 #: qt6/config/qtcurveconfigbase.ui:1885
 #, kde-format
 msgid "Draw as standard tabs"
-msgstr ""
+msgstr "作为标准标签页绘制"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, toolbarTabs_false)
 #. i18n: ectx: property (toolTip), widget (QRadioButton, centerTabText)
@@ -3219,28 +3295,28 @@ msgstr ""
 msgid ""
 "<p>If enabled, tabs that are within toolbars will be drawn the same as "
 "sidebar buttons."
-msgstr ""
+msgstr "<p>如果启用，工具栏中的标签页将按侧边栏按钮的样式绘制。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, toolbarTabs_false)
 #: qt4/config/qtcurveconfigbase.ui:1841 qt5/config/qtcurveconfigbase.ui:1895
 #: qt6/config/qtcurveconfigbase.ui:1895
 #, kde-format
 msgid "Draw as per sidebar button settings"
-msgstr ""
+msgstr "根据侧边栏按钮设置绘制"
 
 #. i18n: ectx: property (text), widget (QRadioButton, centerTabText_false)
 #: qt4/config/qtcurveconfigbase.ui:1882 qt5/config/qtcurveconfigbase.ui:1945
 #: qt6/config/qtcurveconfigbase.ui:1945
 #, kde-format
 msgid "Left aligned"
-msgstr ""
+msgstr "左对齐"
 
 #. i18n: ectx: property (text), widget (QRadioButton, centerTabText)
 #: qt4/config/qtcurveconfigbase.ui:1892 qt5/config/qtcurveconfigbase.ui:1955
 #: qt6/config/qtcurveconfigbase.ui:1955
 #, kde-format
 msgid "Centre aligned"
-msgstr ""
+msgstr "居中"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, shadeCheckRadio)
 #: qt4/config/qtcurveconfigbase.ui:1916 qt5/config/qtcurveconfigbase.ui:1979
@@ -3249,14 +3325,14 @@ msgstr ""
 msgid ""
 "<p>Controls the color of the indicator part of a check or radio - ie. the "
 "'dot' or 'check' mark."
-msgstr ""
+msgstr "<p>控制复选框或单选按钮指示部分的颜色，即“圆点”或“对勾”标记。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_53)
 #: qt4/config/qtcurveconfigbase.ui:1939 qt5/config/qtcurveconfigbase.ui:2002
 #: qt6/config/qtcurveconfigbase.ui:2002
 #, kde-format
 msgid "Checkmarks:"
-msgstr ""
+msgstr "复选框标记："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, xCheck_false)
 #: qt4/config/qtcurveconfigbase.ui:1970 qt5/config/qtcurveconfigbase.ui:2042
@@ -3265,14 +3341,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, checkboxes will have a 'tick' to indicate that they are "
 "selected."
-msgstr ""
+msgstr "<p>如果启用，复选框将显示“对勾”，以表示其处于选中状态。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, xCheck_false)
 #: qt4/config/qtcurveconfigbase.ui:1973 qt5/config/qtcurveconfigbase.ui:2045
 #: qt6/config/qtcurveconfigbase.ui:2045
 #, kde-format
 msgid "Tick"
-msgstr ""
+msgstr "对勾"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, xCheck)
 #: qt4/config/qtcurveconfigbase.ui:1983 qt5/config/qtcurveconfigbase.ui:2055
@@ -3281,21 +3357,21 @@ msgstr ""
 msgid ""
 "<p>If enabled, checkboxes will have a 'cross' (or 'X') to indicate that they "
 "are selected."
-msgstr ""
+msgstr "<p>如果启用，复选框将显示一个“叉” (或“X”)，以表示其处于选中状态。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, xCheck)
 #: qt4/config/qtcurveconfigbase.ui:1986 qt5/config/qtcurveconfigbase.ui:2058
 #: qt6/config/qtcurveconfigbase.ui:2058
 #, kde-format
 msgid "Cross"
-msgstr ""
+msgstr "叉"
 
 #. i18n: ectx: property (text), widget (QLabel, label_71)
 #: qt4/config/qtcurveconfigbase.ui:1996 qt5/config/qtcurveconfigbase.ui:2068
 #: qt6/config/qtcurveconfigbase.ui:2068
 #, kde-format
 msgid "Radio 'dot':"
-msgstr ""
+msgstr "单选钮标记："
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, smallRadio_false)
 #: qt4/config/qtcurveconfigbase.ui:2027 qt5/config/qtcurveconfigbase.ui:2108
@@ -3304,7 +3380,7 @@ msgstr ""
 msgid ""
 "<p>If enabled, radio buttons will have a large 'dot' to indicate that they "
 "are selected."
-msgstr ""
+msgstr "<p>如果启用，单选按钮将显示一个较大的“圆点”，以表示其处于选中状态。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, smallRadio_false)
 #: qt4/config/qtcurveconfigbase.ui:2030 qt4/kwinconfig/qtcurvekwinconfig.cpp:59
@@ -3312,7 +3388,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:2111 qt6/kwinconfig/qtcurvekwinconfig.cpp:56
 #, kde-format
 msgid "Large"
-msgstr "大型"
+msgstr "大"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, smallRadio)
 #: qt4/config/qtcurveconfigbase.ui:2037 qt5/config/qtcurveconfigbase.ui:2118
@@ -3321,14 +3397,14 @@ msgstr "大型"
 msgid ""
 "<p>If enabled, radio buttons will have a small 'dot' to indicate that they "
 "are selected."
-msgstr ""
+msgstr "<p>如果启用，单选按钮将显示一个小“圆点”，以表示其处于选中状态。"
 
 #. i18n: ectx: property (text), widget (QRadioButton, smallRadio)
 #: qt4/config/qtcurveconfigbase.ui:2040 qt5/config/qtcurveconfigbase.ui:2121
 #: qt6/config/qtcurveconfigbase.ui:2121
 #, kde-format
 msgid "Small"
-msgstr ""
+msgstr "小"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, crHighlight)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, crHighlight)
@@ -3340,13 +3416,14 @@ msgid ""
 "of the text associated with a checkbox, or radio button, when the mouse "
 "hovers over it."
 msgstr ""
+"<p>定义当鼠标悬停在复选框或单选按钮上时，主题调亮或调暗关联文本背景的程度。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_70)
 #: qt4/config/qtcurveconfigbase.ui:2067 qt5/config/qtcurveconfigbase.ui:2148
 #: qt6/config/qtcurveconfigbase.ui:2148
 #, kde-format
 msgid "Emblem:"
-msgstr ""
+msgstr "徽章："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, crButton)
 #: qt4/config/qtcurveconfigbase.ui:2074 qt5/config/qtcurveconfigbase.ui:2155
@@ -3355,28 +3432,28 @@ msgstr ""
 msgid ""
 "<p>Controls whether the background of the checkbox, or radio button, should "
 "appear sunken like or button like."
-msgstr ""
+msgstr "<p>控制复选框或单选按钮的背景是否应呈现凹陷或类似按钮的外观。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, crButton)
 #: qt4/config/qtcurveconfigbase.ui:2077 qt5/config/qtcurveconfigbase.ui:2158
 #: qt6/config/qtcurveconfigbase.ui:2158
 #, kde-format
 msgid "Button like"
-msgstr ""
+msgstr "按钮式"
 
 #. i18n: ectx: property (text), widget (QLabel, label_87)
 #: qt4/config/qtcurveconfigbase.ui:2084 qt5/config/qtcurveconfigbase.ui:2165
 #: qt6/config/qtcurveconfigbase.ui:2165
 #, kde-format
 msgid "Size:"
-msgstr ""
+msgstr "大小："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, crSize)
 #: qt4/config/qtcurveconfigbase.ui:2091 qt5/config/qtcurveconfigbase.ui:2172
 #: qt6/config/qtcurveconfigbase.ui:2172
 #, kde-format
 msgid "<p>Configures the size of checkboxes and radio buttons."
-msgstr ""
+msgstr "<p>配置复选框和单选按钮的大小。"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, crColor)
 #: qt4/config/qtcurveconfigbase.ui:2098 qt5/config/qtcurveconfigbase.ui:2179
@@ -3385,49 +3462,49 @@ msgstr ""
 msgid ""
 "<p>Sets the color of selected checkboxes and radio buttons when these are "
 "set to 'button like'."
-msgstr ""
+msgstr "<p>设置复选框和单选按钮在设置为“按钮样式”时在选中状态下的颜色。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_88)
 #: qt4/config/qtcurveconfigbase.ui:2112 qt5/config/qtcurveconfigbase.ui:2193
 #: qt6/config/qtcurveconfigbase.ui:2193
 #, kde-format
 msgid "Selected emblem:"
-msgstr ""
+msgstr "选中的徽章："
 
 #. i18n: ectx: property (text), widget (QLabel, label_23)
 #: qt4/config/qtcurveconfigbase.ui:2123 qt5/config/qtcurveconfigbase.ui:2204
 #: qt6/config/qtcurveconfigbase.ui:2204
 #, kde-format
 msgid "Active appearance:"
-msgstr ""
+msgstr "活动外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, titlebarAppearance)
 #: qt4/config/qtcurveconfigbase.ui:2130 qt5/config/qtcurveconfigbase.ui:2211
 #: qt6/config/qtcurveconfigbase.ui:2211
 #, kde-format
 msgid "<p>Controls the gradient applied to the titlebar of active windows."
-msgstr ""
+msgstr "<p>控制应用于活动窗口标题栏的渐变。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_28)
 #: qt4/config/qtcurveconfigbase.ui:2137 qt5/config/qtcurveconfigbase.ui:2218
 #: qt6/config/qtcurveconfigbase.ui:2218
 #, kde-format
 msgid "Inactive appearance:"
-msgstr ""
+msgstr "非活动外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, inactiveTitlebarAppearance)
 #: qt4/config/qtcurveconfigbase.ui:2144 qt5/config/qtcurveconfigbase.ui:2225
 #: qt6/config/qtcurveconfigbase.ui:2225
 #, kde-format
 msgid "<p>Controls the gradient applied to the titlebar of inactive windows."
-msgstr ""
+msgstr "<p>控制应用于非活动窗口标题栏的渐变。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_31)
 #: qt4/config/qtcurveconfigbase.ui:2151 qt5/config/qtcurveconfigbase.ui:2232
 #: qt6/config/qtcurveconfigbase.ui:2232
 #, kde-format
 msgid "Text alignment:"
-msgstr ""
+msgstr "文本对齐："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, titlebarAlignment)
 #: qt4/config/qtcurveconfigbase.ui:2158 qt5/config/qtcurveconfigbase.ui:2239
@@ -3439,13 +3516,15 @@ msgid ""
 "with 'Center (between controls)' the text is centered between the window "
 "controls to the left and right."
 msgstr ""
+"<p>控制标题栏文本的对齐方式。“居中 (全宽度)”表示文本在整个标题栏的中间居中，"
+"而“居中 (控件之间) ”表示文本在左右两侧窗口控件之间居中。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_74)
 #: qt4/config/qtcurveconfigbase.ui:2165 qt5/config/qtcurveconfigbase.ui:2246
 #: qt6/config/qtcurveconfigbase.ui:2246
 #, kde-format
 msgid "Text/icon effect:"
-msgstr ""
+msgstr "文本和图标效果："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, titlebarEffect)
 #: qt4/config/qtcurveconfigbase.ui:2172 qt5/config/qtcurveconfigbase.ui:2253
@@ -3454,14 +3533,14 @@ msgstr ""
 msgid ""
 "<p>Controls the 'effect' applied to the text and icons - shadow, etching, or "
 "none."
-msgstr ""
+msgstr "<p>控制应用于文本和图标的“效果”——阴影、下陷或无。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_43)
 #: qt4/config/qtcurveconfigbase.ui:2179 qt5/config/qtcurveconfigbase.ui:2260
 #: qt6/config/qtcurveconfigbase.ui:2260
 #, kde-format
 msgid "Application icon:"
-msgstr ""
+msgstr "应用程序图标："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, titlebarIcon)
 #: qt4/config/qtcurveconfigbase.ui:2186 qt5/config/qtcurveconfigbase.ui:2267
@@ -3472,6 +3551,8 @@ msgid ""
 "'Place on menu button' is selected, then the icon takes place of the menu "
 "button."
 msgstr ""
+"<p>控制应用程序图标在标题栏上的绘制位置。如果选择“在菜单按钮上”，则图标将取代"
+"菜单按钮。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, windowBorder_colorTitlebarOnly)
 #: qt4/config/qtcurveconfigbase.ui:2200 qt5/config/qtcurveconfigbase.ui:2281
@@ -3480,14 +3561,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, only the titlebar, and not the border, of windows will be "
 "colored."
-msgstr ""
+msgstr "<p>如果启用，仅窗口标题栏会着色，而边框不会。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, windowBorder_colorTitlebarOnly)
 #: qt4/config/qtcurveconfigbase.ui:2203 qt5/config/qtcurveconfigbase.ui:2284
 #: qt6/config/qtcurveconfigbase.ui:2284
 #, kde-format
 msgid "Only color titlebar"
-msgstr ""
+msgstr "仅对标题栏着色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, windowBorder_blend)
 #: qt4/config/qtcurveconfigbase.ui:2210 qt5/config/qtcurveconfigbase.ui:2291
@@ -3496,14 +3577,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, the background color will be used as the last part of the "
 "titlebar gradient."
-msgstr ""
+msgstr "<p>如果启用，背景色将用作标题栏渐变的最后一部分。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, windowBorder_blend)
 #: qt4/config/qtcurveconfigbase.ui:2213 qt5/config/qtcurveconfigbase.ui:2294
 #: qt6/config/qtcurveconfigbase.ui:2294
 #, kde-format
 msgid "Blend titlebar color into background color"
-msgstr ""
+msgstr "标题栏颜色与背景颜色融合"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, windowBorder_fill)
 #: qt4/config/qtcurveconfigbase.ui:2220 qt5/config/qtcurveconfigbase.ui:2301
@@ -3512,14 +3593,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, before drawing the titlebar gradient, it will be filled with "
 "the background colour/gradient."
-msgstr ""
+msgstr "<p>如果启用，在绘制标题栏渐变之前，会先用背景颜色/渐变填充。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, windowBorder_fill)
 #: qt4/config/qtcurveconfigbase.ui:2223 qt5/config/qtcurveconfigbase.ui:2304
 #: qt6/config/qtcurveconfigbase.ui:2304
 #, kde-format
 msgid "Fill titlebar background before applying gradient."
-msgstr ""
+msgstr "应用渐变之前填充标题栏背景"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, windowBorder_menuColor)
 #: qt4/config/qtcurveconfigbase.ui:2230 qt5/config/qtcurveconfigbase.ui:2311
@@ -3528,21 +3609,21 @@ msgstr ""
 msgid ""
 "<p>If enabled, the configured menubar color will be used for windows that "
 "have menubars."
-msgstr ""
+msgstr "<p>如果启用，带有菜单栏的窗口将使用配置的菜单栏颜色。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, windowBorder_menuColor)
 #: qt4/config/qtcurveconfigbase.ui:2233 qt5/config/qtcurveconfigbase.ui:2314
 #: qt6/config/qtcurveconfigbase.ui:2314
 #, kde-format
 msgid "Use menubar color"
-msgstr ""
+msgstr "使用菜单栏颜色"
 
 #. i18n: ectx: property (text), widget (QLabel, label_55)
 #: qt4/config/qtcurveconfigbase.ui:2240 qt5/config/qtcurveconfigbase.ui:2321
 #: qt6/config/qtcurveconfigbase.ui:2321
 #, kde-format
 msgid "Add a light border:"
-msgstr ""
+msgstr "添加浅色边框："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, windowBorder_addLightBorder)
 #: qt4/config/qtcurveconfigbase.ui:2247 qt5/config/qtcurveconfigbase.ui:2328
@@ -3551,42 +3632,42 @@ msgstr ""
 msgid ""
 "<p>If enabled, a 1 pixel light border is added to the top and left of the "
 "window."
-msgstr ""
+msgstr "<p>如果启用，窗口的顶部和左侧会添加 1 像素的浅色边框。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_55b)
 #: qt4/config/qtcurveconfigbase.ui:2257 qt5/config/qtcurveconfigbase.ui:2338
 #: qt6/config/qtcurveconfigbase.ui:2338
 #, kde-format
 msgid "Draw separator on active windows:"
-msgstr ""
+msgstr "在活动窗口上绘制分隔符："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, windowBorder_separator)
 #: qt4/config/qtcurveconfigbase.ui:2264 qt5/config/qtcurveconfigbase.ui:2345
 #: qt6/config/qtcurveconfigbase.ui:2345
 #, kde-format
 msgid "<p>If enabled, a separator is drawn between the titlebar and window."
-msgstr ""
+msgstr "<p>如果启用，将在标题栏和窗口之间绘制分隔线。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_92)
 #: qt4/config/qtcurveconfigbase.ui:2274 qt5/config/qtcurveconfigbase.ui:2355
 #: qt6/config/qtcurveconfigbase.ui:2355
 #, kde-format
 msgid "Drag windows from:"
-msgstr ""
+msgstr "窗口拖动位置："
 
 #. i18n: ectx: property (text), widget (QLabel, label_56)
 #: qt4/config/qtcurveconfigbase.ui:2288 qt5/config/qtcurveconfigbase.ui:2369
 #: qt6/config/qtcurveconfigbase.ui:2369
 #, kde-format
 msgid "Buttons:"
-msgstr ""
+msgstr "按钮："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, titlebarButtonAppearance)
 #: qt4/config/qtcurveconfigbase.ui:2295 qt5/config/qtcurveconfigbase.ui:2376
 #: qt6/config/qtcurveconfigbase.ui:2376
 #, kde-format
 msgid "<p>Defines the gradient used to fill the titlebar buttons."
-msgstr ""
+msgstr "<p>定义用于填充标题栏按钮的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_noFrame)
 #: qt4/config/qtcurveconfigbase.ui:2302 qt5/config/qtcurveconfigbase.ui:2383
@@ -3594,14 +3675,14 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>If enabled, only the symbol is drawn - and not the button background."
-msgstr ""
+msgstr "<p>如果启用，则仅绘制符号，而不绘制按钮背景。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_noFrame)
 #: qt4/config/qtcurveconfigbase.ui:2305 qt5/config/qtcurveconfigbase.ui:2386
 #: qt6/config/qtcurveconfigbase.ui:2386
 #, kde-format
 msgid "Only show symbols"
-msgstr ""
+msgstr "仅显示符号"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_round)
 #: qt4/config/qtcurveconfigbase.ui:2312 qt5/config/qtcurveconfigbase.ui:2393
@@ -3610,7 +3691,7 @@ msgstr ""
 msgid ""
 "<p>If enabled, the buttons will have a circular background - regardless of "
 "the general round setting."
-msgstr ""
+msgstr "<p>如果启用，按钮将具有圆形背景——无论常规圆角设置如何。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_hoverFrame)
 #: qt4/config/qtcurveconfigbase.ui:2322 qt5/config/qtcurveconfigbase.ui:2403
@@ -3619,14 +3700,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, the button background (or frame) will only be shown when "
 "under the mouse."
-msgstr ""
+msgstr "<p>如果启用，按钮背景 (或框架) 仅在鼠标悬停时显示。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_hoverFrame)
 #: qt4/config/qtcurveconfigbase.ui:2325 qt5/config/qtcurveconfigbase.ui:2406
 #: qt6/config/qtcurveconfigbase.ui:2406
 #, kde-format
 msgid "Show frame on mouse-over"
-msgstr ""
+msgstr "鼠标悬停时显示框架"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_hoverSymbol)
 #: qt4/config/qtcurveconfigbase.ui:2332 qt5/config/qtcurveconfigbase.ui:2413
@@ -3635,14 +3716,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, the icon will only be shown at full strength when under the "
 "mouse - otherwise it will be blended with the background."
-msgstr ""
+msgstr "<p>如果启用，该图标仅在鼠标悬停时完整显示，否则将与背景混合。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_hoverSymbol)
 #: qt4/config/qtcurveconfigbase.ui:2335 qt5/config/qtcurveconfigbase.ui:2416
 #: qt6/config/qtcurveconfigbase.ui:2416
 #, kde-format
 msgid "Highlight symbol on mouse-over"
-msgstr ""
+msgstr "鼠标悬停时高亮框架"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_button)
 #: qt4/config/qtcurveconfigbase.ui:2342 qt5/config/qtcurveconfigbase.ui:2423
@@ -3651,14 +3732,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, the titlebar buttons will be drawn using the standard button "
 "color - otherwise the titlebar color will be used."
-msgstr ""
+msgstr "<p>如果启用，标题栏按钮将使用标准按钮颜色绘制；否则将使用标题栏颜色。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_button)
 #: qt4/config/qtcurveconfigbase.ui:2345 qt5/config/qtcurveconfigbase.ui:2426
 #: qt6/config/qtcurveconfigbase.ui:2426
 #, kde-format
 msgid "Standard button color"
-msgstr ""
+msgstr "标准按钮颜色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_custom)
 #: qt4/config/qtcurveconfigbase.ui:2352 qt5/config/qtcurveconfigbase.ui:2433
@@ -3667,14 +3748,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, the titlebar buttons will be drawn using the custom colors "
 "defined in the next page."
-msgstr ""
+msgstr "<p>如果启用，标题栏按钮将使用下一页中定义的自定义颜色绘制。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_custom)
 #: qt4/config/qtcurveconfigbase.ui:2355 qt5/config/qtcurveconfigbase.ui:2436
 #: qt6/config/qtcurveconfigbase.ui:2436
 #, kde-format
 msgid "Use custom background colors"
-msgstr ""
+msgstr "使用自定义背景颜色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_colorOnMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:2362 qt5/config/qtcurveconfigbase.ui:2443
@@ -3683,55 +3764,55 @@ msgstr ""
 msgid ""
 "<p>If enabled, the colors will only be used when the button is under the "
 "mouse."
-msgstr ""
+msgstr "<p>如果启用，这些颜色仅在鼠标悬停在按钮上时使用。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_colorOnMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:2365 qt5/config/qtcurveconfigbase.ui:2446
 #: qt6/config/qtcurveconfigbase.ui:2446
 #, kde-format
 msgid "Use color only for mouse-over"
-msgstr ""
+msgstr "仅在鼠标悬停时使用颜色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_useHover)
 #: qt4/config/qtcurveconfigbase.ui:2372
 #, kde-format
 msgid "<p>If enabled, symbols will use the KDE4 hover color when moused-over."
-msgstr ""
+msgstr "<p>如果启用，当鼠标悬停在符号上时，符号将使用 KDE4 的悬停颜色。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_useHover)
 #: qt4/config/qtcurveconfigbase.ui:2375 qt5/config/qtcurveconfigbase.ui:2456
 #: qt6/config/qtcurveconfigbase.ui:2456
 #, kde-format
 msgid "Use hover color for mouse-over of symbols"
-msgstr ""
+msgstr "鼠标悬停时符号使用悬停颜色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_sunkenBackground)
 #: qt4/config/qtcurveconfigbase.ui:2382 qt5/config/qtcurveconfigbase.ui:2463
 #: qt6/config/qtcurveconfigbase.ui:2463
 #, kde-format
 msgid "<p>If enabled, a sunken background is drawn behind the buttons."
-msgstr ""
+msgstr "<p>I如果启用，按钮后面会绘制一个凹陷背景。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_sunkenBackground)
 #: qt4/config/qtcurveconfigbase.ui:2385 qt5/config/qtcurveconfigbase.ui:2466
 #: qt6/config/qtcurveconfigbase.ui:2466
 #, kde-format
 msgid "Sunken background"
-msgstr ""
+msgstr "凹陷背景"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_arrowMinMax)
 #: qt4/config/qtcurveconfigbase.ui:2392 qt5/config/qtcurveconfigbase.ui:2473
 #: qt6/config/qtcurveconfigbase.ui:2473
 #, kde-format
 msgid "<p>If enabled, arrows are drawn as the icons for min and max buttons."
-msgstr ""
+msgstr "<p>如果启用，最小和最大按钮的图标将显示为箭头。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_arrowMinMax)
 #: qt4/config/qtcurveconfigbase.ui:2395 qt5/config/qtcurveconfigbase.ui:2476
 #: qt6/config/qtcurveconfigbase.ui:2476
 #, kde-format
 msgid "Use arrows for min/max buttons"
-msgstr ""
+msgstr "最小化和最大化按钮使用箭头"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_hideOnInactiveWindow)
 #: qt4/config/qtcurveconfigbase.ui:2402 qt5/config/qtcurveconfigbase.ui:2483
@@ -3740,21 +3821,21 @@ msgstr ""
 msgid ""
 "<p>If enabled, buttons on inactive windows are only drawn when the mouse "
 "hovers over them."
-msgstr ""
+msgstr "<p>如果启用，非活动窗口中的按钮仅在鼠标悬停时绘制。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_hideOnInactiveWindow)
 #: qt4/config/qtcurveconfigbase.ui:2405 qt5/config/qtcurveconfigbase.ui:2486
 #: qt6/config/qtcurveconfigbase.ui:2486
 #, kde-format
 msgid "Hide on inactive windows"
-msgstr ""
+msgstr "在非活动窗口上隐藏"
 
 #. i18n: ectx: property (text), widget (QLabel, label_57)
 #: qt4/config/qtcurveconfigbase.ui:2412 qt5/config/qtcurveconfigbase.ui:2493
 #: qt6/config/qtcurveconfigbase.ui:2493
 #, kde-format
 msgid "Custom colors:"
-msgstr ""
+msgstr "自定义颜色："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_colorSymbolsOnly)
 #: qt4/config/qtcurveconfigbase.ui:2419 qt5/config/qtcurveconfigbase.ui:2500
@@ -3763,14 +3844,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, custom colors will be applied to the symbols, otherwise they "
 "will be applied to the button background."
-msgstr ""
+msgstr "<p>如果启用，自定义颜色将应用于符号；否则，将应用于按钮背景。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_colorSymbolsOnly)
 #: qt4/config/qtcurveconfigbase.ui:2422 qt5/config/qtcurveconfigbase.ui:2503
 #: qt6/config/qtcurveconfigbase.ui:2503
 #, kde-format
 msgid "Use only for symbols"
-msgstr ""
+msgstr "仅用于符号"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_colorInactive)
 #: qt4/config/qtcurveconfigbase.ui:2429 qt5/config/qtcurveconfigbase.ui:2510
@@ -3780,181 +3861,183 @@ msgid ""
 "<p>If enabled, custom colors will be applied to active and inactive windows, "
 "otherwise they will only be applied to active windows."
 msgstr ""
+"<p>如果启用，自定义颜色将应用于活动窗口和非活动窗口；否则，自定义颜色将仅应用"
+"于活动窗口。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_colorInactive)
 #: qt4/config/qtcurveconfigbase.ui:2432 qt5/config/qtcurveconfigbase.ui:2513
 #: qt6/config/qtcurveconfigbase.ui:2513
 #, kde-format
 msgid "Also apply to inactive windows"
-msgstr ""
+msgstr "同样应用于非活动窗口"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_hoverSymbolFull)
 #: qt4/config/qtcurveconfigbase.ui:2439 qt5/config/qtcurveconfigbase.ui:2520
 #: qt6/config/qtcurveconfigbase.ui:2520
 #, kde-format
 msgid "<p>If enabled, the symbol will not be drawn unless under the mouse."
-msgstr ""
+msgstr "<p>如果启用，则除非鼠标悬停在其上方，否则不会绘制该符号。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_hoverSymbolFull)
 #: qt4/config/qtcurveconfigbase.ui:2442 qt5/config/qtcurveconfigbase.ui:2523
 #: qt6/config/qtcurveconfigbase.ui:2523
 #, kde-format
 msgid "Hide symbol until mouse-over"
-msgstr ""
+msgstr "鼠标不悬停时隐藏符号"
 
 #. i18n: ectx: property (text), widget (QCheckBox, titlebarButtons_customIcon)
 #: qt4/config/qtcurveconfigbase.ui:2449 qt5/config/qtcurveconfigbase.ui:2530
 #: qt6/config/qtcurveconfigbase.ui:2530
 #, kde-format
 msgid "Use custom icon colors"
-msgstr ""
+msgstr "使用自定义图标颜色"
 
 #. i18n: ectx: property (text), widget (QLabel, label_95)
 #: qt4/config/qtcurveconfigbase.ui:2469 qt5/config/qtcurveconfigbase.ui:2550
 #: qt6/config/qtcurveconfigbase.ui:2550
 #, kde-format
 msgid "Active Icon"
-msgstr ""
+msgstr "活动图标"
 
 #. i18n: ectx: property (text), widget (QLabel, label_96)
 #: qt4/config/qtcurveconfigbase.ui:2476 qt5/config/qtcurveconfigbase.ui:2557
 #: qt6/config/qtcurveconfigbase.ui:2557
 #, kde-format
 msgid "Inactive Icon"
-msgstr ""
+msgstr "非活动图标"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorClose)
 #: qt4/config/qtcurveconfigbase.ui:2489 qt5/config/qtcurveconfigbase.ui:2570
 #: qt6/config/qtcurveconfigbase.ui:2570
 #, kde-format
 msgid "<p>Sets the custom color for 'Close' buttons."
-msgstr ""
+msgstr "<p>设置“关闭”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorMin)
 #: qt4/config/qtcurveconfigbase.ui:2502 qt5/config/qtcurveconfigbase.ui:2583
 #: qt6/config/qtcurveconfigbase.ui:2583
 #, kde-format
 msgid "<p>Sets the custom color for 'Minimise' buttons."
-msgstr ""
+msgstr "<p>设置“最小化”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorMax)
 #: qt4/config/qtcurveconfigbase.ui:2515 qt5/config/qtcurveconfigbase.ui:2596
 #: qt6/config/qtcurveconfigbase.ui:2596
 #, kde-format
 msgid "<p>Sets the custom color for 'Maximize' and 'Restore' buttons."
-msgstr ""
+msgstr "<p>设置“最大化”和“还原”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorHelp)
 #: qt4/config/qtcurveconfigbase.ui:2528 qt5/config/qtcurveconfigbase.ui:2609
 #: qt6/config/qtcurveconfigbase.ui:2609
 #, kde-format
 msgid "<p>Sets the custom color for 'Help' buttons."
-msgstr ""
+msgstr "<p>设置“帮助”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorMenu)
 #: qt4/config/qtcurveconfigbase.ui:2541 qt5/config/qtcurveconfigbase.ui:2622
 #: qt6/config/qtcurveconfigbase.ui:2622
 #, kde-format
 msgid "<p>Sets the custom color for 'Menu' buttons."
-msgstr ""
+msgstr "<p>设置“菜单”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorShade)
 #: qt4/config/qtcurveconfigbase.ui:2554 qt5/config/qtcurveconfigbase.ui:2635
 #: qt6/config/qtcurveconfigbase.ui:2635
 #, kde-format
 msgid "<p>Sets the custom color for 'Shade', and 'Un-Shade', buttons."
-msgstr ""
+msgstr "<p>设置“折叠”和“展开”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorAllDesktops)
 #: qt4/config/qtcurveconfigbase.ui:2567 qt5/config/qtcurveconfigbase.ui:2648
 #: qt6/config/qtcurveconfigbase.ui:2648
 #, kde-format
 msgid "<p>Sets the custom color for 'On All Desktop' buttons."
-msgstr ""
+msgstr "<p>设置“全部桌面”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorKeepAbove)
 #: qt4/config/qtcurveconfigbase.ui:2580 qt5/config/qtcurveconfigbase.ui:2661
 #: qt6/config/qtcurveconfigbase.ui:2661
 #, kde-format
 msgid "<p>Sets the custom color for 'Keep Above' buttons."
-msgstr ""
+msgstr "<p>设置“置顶”按钮的自定义颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, titlebarButtons_colorKeepBelow)
 #: qt4/config/qtcurveconfigbase.ui:2593 qt5/config/qtcurveconfigbase.ui:2674
 #: qt6/config/qtcurveconfigbase.ui:2674
 #, kde-format
 msgid "<p>Sets the custom color for 'Keep Below' buttons."
-msgstr ""
+msgstr "<p>设置“置底”按钮的自定义颜色。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_34)
 #: qt4/config/qtcurveconfigbase.ui:2600 qt5/config/qtcurveconfigbase.ui:2681
 #: qt6/config/qtcurveconfigbase.ui:2681
 #, kde-format
 msgid "Close:"
-msgstr ""
+msgstr "关闭："
 
 #. i18n: ectx: property (text), widget (QLabel, label_35)
 #: qt4/config/qtcurveconfigbase.ui:2610 qt5/config/qtcurveconfigbase.ui:2691
 #: qt6/config/qtcurveconfigbase.ui:2691
 #, kde-format
 msgid "Minimise:"
-msgstr ""
+msgstr "最小化："
 
 #. i18n: ectx: property (text), widget (QLabel, label_36)
 #: qt4/config/qtcurveconfigbase.ui:2620 qt5/config/qtcurveconfigbase.ui:2701
 #: qt6/config/qtcurveconfigbase.ui:2701
 #, kde-format
 msgid "Maximise:"
-msgstr ""
+msgstr "最大化："
 
 #. i18n: ectx: property (text), widget (QLabel, label_37)
 #: qt4/config/qtcurveconfigbase.ui:2630 qt5/config/qtcurveconfigbase.ui:2711
 #: qt6/config/qtcurveconfigbase.ui:2711
 #, kde-format
 msgid "Help:"
-msgstr ""
+msgstr "帮助："
 
 #. i18n: ectx: property (text), widget (QLabel, label_38)
 #: qt4/config/qtcurveconfigbase.ui:2640 qt5/config/qtcurveconfigbase.ui:2721
 #: qt6/config/qtcurveconfigbase.ui:2721
 #, kde-format
 msgid "Menu:"
-msgstr ""
+msgstr "菜单："
 
 #. i18n: ectx: property (text), widget (QLabel, label_39)
 #: qt4/config/qtcurveconfigbase.ui:2650 qt5/config/qtcurveconfigbase.ui:2731
 #: qt6/config/qtcurveconfigbase.ui:2731
 #, kde-format
 msgid "Shade:"
-msgstr ""
+msgstr "折叠："
 
 #. i18n: ectx: property (text), widget (QLabel, label_40)
 #: qt4/config/qtcurveconfigbase.ui:2660 qt5/config/qtcurveconfigbase.ui:2741
 #: qt6/config/qtcurveconfigbase.ui:2741
 #, kde-format
 msgid "All Desktops:"
-msgstr ""
+msgstr "全部桌面："
 
 #. i18n: ectx: property (text), widget (QLabel, label_41)
 #: qt4/config/qtcurveconfigbase.ui:2670 qt5/config/qtcurveconfigbase.ui:2751
 #: qt6/config/qtcurveconfigbase.ui:2751
 #, kde-format
 msgid "Keep Above:"
-msgstr ""
+msgstr "置顶："
 
 #. i18n: ectx: property (text), widget (QLabel, label_42)
 #: qt4/config/qtcurveconfigbase.ui:2680 qt5/config/qtcurveconfigbase.ui:2761
 #: qt6/config/qtcurveconfigbase.ui:2761
 #, kde-format
 msgid "Keep Below:"
-msgstr ""
+msgstr "置底："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menubarAppearance)
 #: qt4/config/qtcurveconfigbase.ui:2912 qt5/config/qtcurveconfigbase.ui:2993
 #: qt6/config/qtcurveconfigbase.ui:2993
 #, kde-format
 msgid "<p>Defines the gradient used for the background of menubars."
-msgstr ""
+msgstr "<p>定义用于菜单栏背景的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, menubarBlend)
 #. i18n: ectx: property (toolTip), widget (QPushButton, menubarBlend)
@@ -3964,7 +4047,7 @@ msgstr ""
 msgid ""
 "<p>Sets the relevant config items, so that window titlebars and menubars are "
 "blended."
-msgstr ""
+msgstr "<p>设置使窗口标题栏和菜单栏融合的相关配置项，。"
 
 #. i18n: ectx: property (text), widget (KPushButton, menubarBlend)
 #. i18n: ectx: property (text), widget (QPushButton, menubarBlend)
@@ -3972,14 +4055,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3003
 #, kde-format
 msgid "Blend with titlebar"
-msgstr ""
+msgstr "与标题栏融合"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, shadeMenubars)
 #: qt4/config/qtcurveconfigbase.ui:2939 qt5/config/qtcurveconfigbase.ui:3020
 #: qt6/config/qtcurveconfigbase.ui:3020
 #, kde-format
 msgid "<p>Defines the color applied to the background of menubars."
-msgstr ""
+msgstr "<p>定义应用于菜单栏背景的颜色。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, shadeMenubarOnlyWhenActive)
 #: qt4/config/qtcurveconfigbase.ui:2962 qt5/config/qtcurveconfigbase.ui:3043
@@ -3988,21 +4071,21 @@ msgstr ""
 msgid ""
 "<p>Defines whether the background coloration should be applied to all "
 "menubars, or just those in active windows."
-msgstr ""
+msgstr "<p>定义是将背景色应用于所有菜单栏，还是仅应用于活动窗口中的菜单栏。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, shadeMenubarOnlyWhenActive)
 #: qt4/config/qtcurveconfigbase.ui:2965 qt5/config/qtcurveconfigbase.ui:3046
 #: qt6/config/qtcurveconfigbase.ui:3046
 #, kde-format
 msgid "Active window only"
-msgstr ""
+msgstr "仅活动窗口"
 
 #. i18n: ectx: property (text), widget (QLabel, label_58)
 #: qt4/config/qtcurveconfigbase.ui:2972 qt5/config/qtcurveconfigbase.ui:3053
 #: qt6/config/qtcurveconfigbase.ui:3053
 #, kde-format
 msgid "Menubar text:"
-msgstr ""
+msgstr "菜单栏文本："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, customMenuTextColor)
 #: qt4/config/qtcurveconfigbase.ui:2985 qt5/config/qtcurveconfigbase.ui:3066
@@ -4011,42 +4094,42 @@ msgstr ""
 msgid ""
 "<p>If enabled, then the following two color boxes are used to set the text "
 "color to be used for normal and selected menubar items."
-msgstr ""
+msgstr "<p>如果启用，则使用以下两个颜色框来设置普通和选中菜单栏项的文本颜色。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, customMenuTextColor)
 #: qt4/config/qtcurveconfigbase.ui:2988 qt5/config/qtcurveconfigbase.ui:3069
 #: qt6/config/qtcurveconfigbase.ui:3069
 #, kde-format
 msgid "Custom colors (normal/selected)"
-msgstr ""
+msgstr "自定义颜色 (正常/选中)"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customMenuNormTextColor)
 #: qt4/config/qtcurveconfigbase.ui:3001 qt5/config/qtcurveconfigbase.ui:3082
 #: qt6/config/qtcurveconfigbase.ui:3082
 #, kde-format
 msgid "<p>Sets the text color of normal menubar items."
-msgstr ""
+msgstr "<p>设置正常菜单栏项的文本颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customMenuSelTextColor)
 #: qt4/config/qtcurveconfigbase.ui:3017 qt5/config/qtcurveconfigbase.ui:3098
 #: qt6/config/qtcurveconfigbase.ui:3098
 #, kde-format
 msgid "<p>Sets the text color of selected menubar items."
-msgstr ""
+msgstr "<p>设置所选菜单栏项的文本颜色。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_59)
 #: qt4/config/qtcurveconfigbase.ui:3027 qt5/config/qtcurveconfigbase.ui:3108
 #: qt6/config/qtcurveconfigbase.ui:3108
 #, kde-format
 msgid "Menubar items:"
-msgstr ""
+msgstr "菜单栏项目："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuitemAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3034 qt5/config/qtcurveconfigbase.ui:3115
 #: qt6/config/qtcurveconfigbase.ui:3115
 #, kde-format
 msgid "<p>Defines the gradient to be applied to selected menubar items."
-msgstr ""
+msgstr "<p>定义要应用于所选菜单栏项的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, menubarMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:3041 qt5/config/qtcurveconfigbase.ui:3122
@@ -4055,14 +4138,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, menubar items will have their background gradient applied "
 "when the mouse hovers over them."
-msgstr ""
+msgstr "<p>如果启用，当鼠标悬停在菜单栏项上时，将应用其背景渐变。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, menubarMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:3044 qt5/config/qtcurveconfigbase.ui:3125
 #: qt6/config/qtcurveconfigbase.ui:3125
 #, kde-format
 msgid "Enable mouse-over"
-msgstr ""
+msgstr "启用鼠标悬停背景"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, colorMenubarMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:3051 qt5/config/qtcurveconfigbase.ui:3132
@@ -4073,13 +4156,15 @@ msgid ""
 "over' is enabled) then it will also be colored, otherwise it will use a "
 "shade of the background color."
 msgstr ""
+"<p>如果启用，当鼠标悬停在菜单栏项上，且“启用鼠标悬停背景”已启用时，该菜单项也"
+"会被着色；否则，将使用背景颜色的一种色调。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, colorMenubarMouseOver)
 #: qt4/config/qtcurveconfigbase.ui:3054 qt5/config/qtcurveconfigbase.ui:3135
 #: qt6/config/qtcurveconfigbase.ui:3135
 #, kde-format
 msgid "Color on mouse-over"
-msgstr ""
+msgstr "鼠标悬停时着色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, roundMbTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3061 qt5/config/qtcurveconfigbase.ui:3142
@@ -4088,14 +4173,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, only the top (and not bottom) of selected menubar items will "
 "be rounded."
-msgstr ""
+msgstr "<p>如果启用，仅选中菜单栏项的顶部 (而非底部) 会圆角化。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, roundMbTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3064 qt5/config/qtcurveconfigbase.ui:3145
 #: qt6/config/qtcurveconfigbase.ui:3145
 #, kde-format
 msgid "Round selected items on top only"
-msgstr ""
+msgstr "仅圆角化菜单顶部的选中项目"
 
 #. i18n: ectx: property (text), widget (QLabel, label_68)
 #. i18n: ectx: property (text), widget (QLabel, label_91)
@@ -4104,7 +4189,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3152 qt6/config/qtcurveconfigbase.ui:3608
 #, kde-format
 msgid "Hiding:"
-msgstr ""
+msgstr "隐藏："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, menubarHiding_keyboard)
 #: qt4/config/qtcurveconfigbase.ui:3078 qt5/config/qtcurveconfigbase.ui:3159
@@ -4113,14 +4198,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, menubars may be hidden (and re-shown), by using the 'Ctrl-Alt-"
 "M' key combination."
-msgstr ""
+msgstr "<p>如果启用，菜单栏可以通过按“Ctrl+Alt+M”组合键隐藏/重新显示。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, menubarHiding_keyboard)
 #: qt4/config/qtcurveconfigbase.ui:3081 qt5/config/qtcurveconfigbase.ui:3162
 #: qt6/config/qtcurveconfigbase.ui:3162
 #, kde-format
 msgid "Use Ctrl-Alt-M (experimental)"
-msgstr ""
+msgstr "使用 Ctrl+Alt+M (实验性)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, menubarHiding_kwin)
 #: qt4/config/qtcurveconfigbase.ui:3088 qt5/config/qtcurveconfigbase.ui:3169
@@ -4129,7 +4214,7 @@ msgstr ""
 msgid ""
 "<p>If enabled, menubars may be hidden (and re-shown), by using a special "
 "button in the QtCurve kwin decoration."
-msgstr ""
+msgstr "<p>如果启用，菜单栏可通过 QtCurve KWin 装饰中的特殊按钮隐藏/重新显示。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, menubarHiding_kwin)
 #. i18n: ectx: property (text), widget (QCheckBox, statusbarHiding_kwin)
@@ -4138,7 +4223,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3172 qt6/config/qtcurveconfigbase.ui:3628
 #, kde-format
 msgid "Window titlebar button (experimental)"
-msgstr ""
+msgstr "窗口标题栏按钮 (实验性)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, xbar)
 #: qt4/config/qtcurveconfigbase.ui:3098
@@ -4147,19 +4232,20 @@ msgid ""
 "<p>If enabled, the theme will support embedding the menubar of KDE4 "
 "applications in Bespin's XBar."
 msgstr ""
+"<p>如果启用，主题将支持将 KDE4 应用程序的菜单栏嵌入 Bespin 的 XBar 中。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_72)
 #: qt4/config/qtcurveconfigbase.ui:3108
 #, kde-format
 msgid "XBar support:"
-msgstr ""
+msgstr "XBar 支持："
 
 #. i18n: ectx: property (text), widget (QLabel, label_60)
 #: qt4/config/qtcurveconfigbase.ui:3119 qt5/config/qtcurveconfigbase.ui:3183
 #: qt6/config/qtcurveconfigbase.ui:3183
 #, kde-format
 msgid "Menu items:"
-msgstr ""
+msgstr "菜单项："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, borderMenuitems)
 #: qt4/config/qtcurveconfigbase.ui:3126 qt5/config/qtcurveconfigbase.ui:3190
@@ -4170,13 +4256,15 @@ msgid ""
 "gradient. This will cause them to have a rounded look if the general round "
 "setting is not set to none."
 msgstr ""
+"<p>如果启用，所选菜单项将在渐变周围绘制边框。如果常规圆角设置没有设为“无”，这"
+"将使它们呈现圆角外观。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderMenuitems)
 #: qt4/config/qtcurveconfigbase.ui:3129 qt5/config/qtcurveconfigbase.ui:3193
 #: qt6/config/qtcurveconfigbase.ui:3193
 #, kde-format
 msgid "Border"
-msgstr ""
+msgstr "边框"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, useHighlightForMenu)
 #: qt4/config/qtcurveconfigbase.ui:3136 qt5/config/qtcurveconfigbase.ui:3200
@@ -4186,27 +4274,28 @@ msgid ""
 "<p>If enabled, selected menuitems will be drawn using the 'highlight' color, "
 "otherwise a darkened shade of the background color will be used instead."
 msgstr ""
+"<p>如果启用，选定的菜单项将使用“高亮”颜色绘制，否则将使用背景颜色的调暗色调。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useHighlightForMenu)
 #: qt4/config/qtcurveconfigbase.ui:3139 qt5/config/qtcurveconfigbase.ui:3203
 #: qt6/config/qtcurveconfigbase.ui:3203
 #, kde-format
 msgid "Use 'highlight' color for active items"
-msgstr ""
+msgstr "活动项目使用“高亮”颜色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, thin_menuitems)
 #: qt4/config/qtcurveconfigbase.ui:3146 qt5/config/qtcurveconfigbase.ui:3210
 #: qt6/config/qtcurveconfigbase.ui:3210
 #, kde-format
 msgid "<p>Enable this to reduce the height of menuitems."
-msgstr ""
+msgstr "<p>启用此选项可减小菜单项的高度。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, thin_menuitems)
 #: qt4/config/qtcurveconfigbase.ui:3149 qt5/config/qtcurveconfigbase.ui:3213
 #: qt6/config/qtcurveconfigbase.ui:3213
 #, kde-format
 msgid "Thinner"
-msgstr ""
+msgstr "减小高度"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, menuIcons)
 #: qt4/config/qtcurveconfigbase.ui:3156 qt5/config/qtcurveconfigbase.ui:3220
@@ -4217,13 +4306,15 @@ msgid ""
 "they will be hidden (but the space they would have occupied will still be "
 "there)."
 msgstr ""
+"<p>如果启用，则会绘制与菜单项关联的图标；否则，这些图标将被隐藏 (但它们原本会"
+"占用的空间仍会保留)。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, menuIcons)
 #: qt4/config/qtcurveconfigbase.ui:3159 qt5/config/qtcurveconfigbase.ui:3223
 #: qt6/config/qtcurveconfigbase.ui:3223
 #, kde-format
 msgid "Show icons"
-msgstr ""
+msgstr "显示图标"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, onlyTicksInMenu)
 #: qt4/config/qtcurveconfigbase.ui:3166 qt5/config/qtcurveconfigbase.ui:3230
@@ -4233,20 +4324,21 @@ msgid ""
 "<p>If enabled, checked menu items get only a check mark instead of a "
 "checkbox or radiobutton."
 msgstr ""
+"<p>如果启用，已选中的菜单项将只显示一个勾选标记，而不是复选框或单选按钮。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, onlyTicksInMenu)
 #: qt4/config/qtcurveconfigbase.ui:3169 qt5/config/qtcurveconfigbase.ui:3233
 #: qt6/config/qtcurveconfigbase.ui:3233
 #, kde-format
 msgid "Check marks only"
-msgstr ""
+msgstr "仅勾选标记"
 
 #. i18n: ectx: property (text), widget (QLabel, label_26)
 #: qt4/config/qtcurveconfigbase.ui:3176 qt5/config/qtcurveconfigbase.ui:3240
 #: qt6/config/qtcurveconfigbase.ui:3240
 #, kde-format
 msgid "Shade background by:"
-msgstr ""
+msgstr "调暗背景程度："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, lighterPopupMenuBgnd)
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, expanderHighlight)
@@ -4259,21 +4351,21 @@ msgstr ""
 msgid ""
 "<p>Defines the amount by which the popup menu background will be lightened "
 "(or darkened)."
-msgstr ""
+msgstr "<p>定义弹出菜单背景将调亮 (或调暗) 的程度。"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuBgndAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3202 qt5/config/qtcurveconfigbase.ui:3266
 #: qt6/config/qtcurveconfigbase.ui:3266
 #, kde-format
 msgid "<p>Defines the gradient applied to the background of the popup menus."
-msgstr ""
+msgstr "<p>定义应用于弹出菜单背景的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuBgndGrad)
 #: qt4/config/qtcurveconfigbase.ui:3218 qt5/config/qtcurveconfigbase.ui:3282
 #: qt6/config/qtcurveconfigbase.ui:3282
 #, kde-format
 msgid "<p>Defines background gradient orientation."
-msgstr ""
+msgstr "<p>定义背景渐变方向。"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuBgndImage)
 #: qt4/config/qtcurveconfigbase.ui:3235 qt5/config/qtcurveconfigbase.ui:3299
@@ -4285,12 +4377,16 @@ msgid ""
 "rings with borders.</li><li>Plain rings - 'Air' like rings, but without any "
 "border.</li><li>Square rings - 3 simple rounded squares.</li></ul></p>"
 msgstr ""
+"<p>这将为弹出菜单添加背景图像。\n"
+"            <ul><li>无 - 无图像。</li><li>带边框环 - 类似“Air 空灵”主题的带边"
+"框环。</li><li>普通环 - 类似“Air 空灵”主题的环，但没有任何边框。</li><li>方形"
+"环 - 3 个简单的圆角方形。</li></ul></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_45)
 #: qt4/config/qtcurveconfigbase.ui:3251
 #, kde-format
 msgid "Sub-menu delay:"
-msgstr ""
+msgstr "子菜单延迟："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, menuDelay)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuDelay)
@@ -4298,7 +4394,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3322
 #, kde-format
 msgid "<p>Defines the delay before a sub-menu appears."
-msgstr ""
+msgstr "<p>定义子菜单显示前的延迟时间。"
 
 #. i18n: ectx: property (suffix), widget (KIntNumInput, menuDelay)
 #. i18n: ectx: property (suffix), widget (KIntNumInput, menuCloseDelay)
@@ -4309,14 +4405,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3325 qt6/config/qtcurveconfigbase.ui:3422
 #, kde-format
 msgid "ms"
-msgstr ""
+msgstr "毫秒"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, menuCloseDelay)
 #: qt4/config/qtcurveconfigbase.ui:3271
 #, kde-format
 msgid ""
 "<p>Defines the delay before a sub-menu closes. Applicable on Qt 5.5 or later"
-msgstr ""
+msgstr "<p>定义子菜单关闭前的延迟。适用于 Qt 5.5 或更高版本。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_103)
 #. i18n: ectx: property (text), widget (QLabel, label_72)
@@ -4324,14 +4420,14 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:3429
 #, kde-format
 msgid "Sub-menu close delay:"
-msgstr ""
+msgstr "子菜单关闭延迟："
 
 #. i18n: ectx: property (text), widget (QLabel, label_44)
 #: qt4/config/qtcurveconfigbase.ui:3288 qt5/config/qtcurveconfigbase.ui:3335
 #: qt6/config/qtcurveconfigbase.ui:3335
 #, kde-format
 msgid "Stripe:"
-msgstr ""
+msgstr "条纹："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuStripe)
 #: qt4/config/qtcurveconfigbase.ui:3295 qt5/config/qtcurveconfigbase.ui:3342
@@ -4341,20 +4437,21 @@ msgid ""
 "<p>Defines the coloration of the menu-stripe that will be drawn on the left "
 "of popup menus - but only if this option is not set to 'none'."
 msgstr ""
+"<p>定义将在弹出菜单左侧绘制的菜单条纹的颜色——但仅当此选项不是设置为“无”时。"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, menuStripeAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3321 qt5/config/qtcurveconfigbase.ui:3368
 #: qt6/config/qtcurveconfigbase.ui:3368
 #, kde-format
 msgid "<p>Defines the gradient to be used for the menu stripe."
-msgstr ""
+msgstr "<p>定义用于菜单条纹的渐变。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_61)
 #: qt4/config/qtcurveconfigbase.ui:3328 qt5/config/qtcurveconfigbase.ui:3375
 #: qt6/config/qtcurveconfigbase.ui:3375
 #, kde-format
 msgid "Border popupmenus:"
-msgstr ""
+msgstr "弹出菜单边框："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, popupBorder)
 #: qt4/config/qtcurveconfigbase.ui:3335 qt5/config/qtcurveconfigbase.ui:3382
@@ -4365,13 +4462,15 @@ msgid ""
 "will be drawn. This option should be enabled unless you have also enabled "
 "shadows in your window manager."
 msgstr ""
+"<p>如果启用，整个弹出菜单将带有边框，否则不会绘制边框。除非在窗口管理器中启用"
+"了阴影，否则应启用此选项。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_97)
 #: qt4/config/qtcurveconfigbase.ui:3345 qt5/config/qtcurveconfigbase.ui:3392
 #: qt6/config/qtcurveconfigbase.ui:3392
 #, kde-format
 msgid "Use menubar colour settings:"
-msgstr ""
+msgstr "使用菜单栏颜色设置："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, buttonStyleMenuSections)
 #: qt4/config/qtcurveconfigbase.ui:3359 qt5/config/qtcurveconfigbase.ui:3406
@@ -4382,48 +4481,51 @@ msgid ""
 "buttons.</p><p>When disabled, they are left-aligned under a separator line "
 "and use a bold, underlined typeface.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>启用时，菜单分区标题将具有类似按钮的外观。</p><p>禁用"
+"时，它们位于分隔线下方并左对齐，使用加粗且带下划线的字体显示。</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, buttonStyleMenuSections)
 #: qt4/config/qtcurveconfigbase.ui:3362 qt5/config/qtcurveconfigbase.ui:3409
 #: qt6/config/qtcurveconfigbase.ui:3409
 #, kde-format
 msgid "Use button-like menu section headers"
-msgstr ""
+msgstr "使用按钮式菜单区块标题"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, toolbarAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3386 qt5/config/qtcurveconfigbase.ui:3450
 #: qt6/config/qtcurveconfigbase.ui:3450
 #, kde-format
 msgid "<p>Defines the gradient used to draw the background of toolbars."
-msgstr ""
+msgstr "<p>定义用于绘制工具栏背景的渐变。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: qt4/config/qtcurveconfigbase.ui:3393 qt5/config/qtcurveconfigbase.ui:3457
 #: qt6/config/qtcurveconfigbase.ui:3457
 #, kde-format
 msgid "Handles:"
-msgstr ""
+msgstr "拖柄："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, handles)
 #: qt4/config/qtcurveconfigbase.ui:3403 qt5/config/qtcurveconfigbase.ui:3467
 #: qt6/config/qtcurveconfigbase.ui:3467
 #, kde-format
 msgid "<p>Defines the look of the toolbar handles."
-msgstr ""
+msgstr "<p>定义工具栏拖柄的外观。"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
 #: qt4/config/qtcurveconfigbase.ui:3410 qt5/config/qtcurveconfigbase.ui:3474
 #: qt6/config/qtcurveconfigbase.ui:3474
 #, kde-format
 msgid "Separators:"
-msgstr ""
+msgstr "分隔符："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, toolbarSeparators)
 #: qt4/config/qtcurveconfigbase.ui:3420 qt5/config/qtcurveconfigbase.ui:3484
 #: qt6/config/qtcurveconfigbase.ui:3484
 #, kde-format
 msgid "<p>Defines the style used to draw toolbar separators."
-msgstr ""
+msgstr "<p>定义用于绘制工具栏分隔符的样式。"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, toolbarBorders)
 #: qt4/config/qtcurveconfigbase.ui:3437 qt5/config/qtcurveconfigbase.ui:3501
@@ -4432,70 +4534,70 @@ msgstr ""
 msgid ""
 "<p>Defines the border type drawn around the toolbar. (This setting also "
 "affects menubars)."
-msgstr ""
+msgstr "<p>定义围绕工具栏绘制的边框类型。(此设置也会影响菜单栏。)"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_4b)
 #: qt4/config/qtcurveconfigbase.ui:3444 qt5/config/qtcurveconfigbase.ui:3508
 #: qt6/config/qtcurveconfigbase.ui:3508
 #, kde-format
 msgid "Button style:"
-msgstr ""
+msgstr "按钮样式："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tbarBtns)
 #: qt4/config/qtcurveconfigbase.ui:3454 qt5/config/qtcurveconfigbase.ui:3518
 #: qt6/config/qtcurveconfigbase.ui:3518
 #, kde-format
 msgid "<p>Defines the style used for toolbar buttons."
-msgstr ""
+msgstr "<p>定义用于工具栏按钮的样式。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_84)
 #: qt4/config/qtcurveconfigbase.ui:3461 qt5/config/qtcurveconfigbase.ui:3525
 #: qt6/config/qtcurveconfigbase.ui:3525
 #, kde-format
 msgid "Colored mouse-over:"
-msgstr ""
+msgstr "鼠标悬停时着色："
 
 #. i18n: ectx: property (text), widget (QRadioButton, coloredTbarMo_false)
 #: qt4/config/qtcurveconfigbase.ui:3479 qt5/config/qtcurveconfigbase.ui:3543
 #: qt6/config/qtcurveconfigbase.ui:3543
 #, kde-format
 msgid "Only for glow mouse-over style"
-msgstr ""
+msgstr "仅用于鼠标悬停发光样式"
 
 #. i18n: ectx: property (text), widget (QRadioButton, coloredTbarMo)
 #: qt4/config/qtcurveconfigbase.ui:3486 qt5/config/qtcurveconfigbase.ui:3550
 #: qt6/config/qtcurveconfigbase.ui:3550
 #, kde-format
 msgid "For all mouse-over styles"
-msgstr ""
+msgstr "用于所有鼠标悬停样式"
 
 #. i18n: ectx: property (text), widget (QLabel, label_78)
 #: qt4/config/qtcurveconfigbase.ui:3495 qt5/config/qtcurveconfigbase.ui:3559
 #: qt6/config/qtcurveconfigbase.ui:3559
 #, kde-format
 msgid "Button appearance:"
-msgstr ""
+msgstr "按钮外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tbarBtnAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3502 qt5/config/qtcurveconfigbase.ui:3566
 #: qt6/config/qtcurveconfigbase.ui:3566
 #, kde-format
 msgid "<p>Defines the gradient used to draw buttons within toolbars.</p>"
-msgstr ""
+msgstr "<p>定义用于在工具栏中绘制按钮的渐变。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, tbarBtnEffect)
 #: qt4/config/qtcurveconfigbase.ui:3516 qt5/config/qtcurveconfigbase.ui:3580
 #: qt6/config/qtcurveconfigbase.ui:3580
 #, kde-format
 msgid "<p>Control what effect should be applied to buttons in toolbars.</p>"
-msgstr ""
+msgstr "<p>控制工具栏中按钮要应用的效果。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_90)
 #: qt4/config/qtcurveconfigbase.ui:3527 qt5/config/qtcurveconfigbase.ui:3591
 #: qt6/config/qtcurveconfigbase.ui:3591
 #, kde-format
 msgid "Frames around items:"
-msgstr ""
+msgstr "围绕项目的框架："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, drawStatusBarFrames)
 #: qt4/config/qtcurveconfigbase.ui:3534 qt5/config/qtcurveconfigbase.ui:3598
@@ -4503,14 +4605,14 @@ msgstr ""
 #, kde-format
 msgid ""
 "<p>Controls whether QtCurve should draw frames around items in statusbars."
-msgstr ""
+msgstr "<p>控制 QtCurve 是否应在状态栏中的项目周围绘制边框。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, drawStatusBarFrames)
 #: qt4/config/qtcurveconfigbase.ui:3537 qt5/config/qtcurveconfigbase.ui:3601
 #: qt6/config/qtcurveconfigbase.ui:3601
 #, kde-format
 msgid "Visible"
-msgstr ""
+msgstr "显示"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, statusbarHiding_keyboard)
 #: qt4/config/qtcurveconfigbase.ui:3551 qt5/config/qtcurveconfigbase.ui:3615
@@ -4519,14 +4621,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, statusbars may be hidden (and re-shown), by using the 'Ctrl-"
 "Alt-S' key combination."
-msgstr ""
+msgstr "<p>如果启用，可以使用“Ctrl+Alt+S”组合键隐藏/重新显示状态栏。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, statusbarHiding_keyboard)
 #: qt4/config/qtcurveconfigbase.ui:3554 qt5/config/qtcurveconfigbase.ui:3618
 #: qt6/config/qtcurveconfigbase.ui:3618
 #, kde-format
 msgid "Use Ctrl-Alt-S (experimental)"
-msgstr ""
+msgstr "使用 Ctrl+Alt+S (实验性)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, statusbarHiding_kwin)
 #: qt4/config/qtcurveconfigbase.ui:3561 qt5/config/qtcurveconfigbase.ui:3625
@@ -4535,14 +4637,14 @@ msgstr ""
 msgid ""
 "<p>If enabled, statusbars may be hidden (and re-shown), by using a special "
 "button in the QtCurve kwin decoration."
-msgstr ""
+msgstr "<p>如果启用，状态栏可通过 QtCurve KWin 装饰中的特殊按钮隐藏/重新显示。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_73)
 #: qt4/config/qtcurveconfigbase.ui:3575 qt5/config/qtcurveconfigbase.ui:3639
 #: qt6/config/qtcurveconfigbase.ui:3639
 #, kde-format
 msgid "Titlebar appearance:"
-msgstr ""
+msgstr "标题栏外观："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, dwtAppearance)
 #: qt4/config/qtcurveconfigbase.ui:3582 qt5/config/qtcurveconfigbase.ui:3646
@@ -4551,7 +4653,7 @@ msgstr ""
 msgid ""
 "<p>Defines the gradient used to draw the background of the 'title' part of a "
 "dock windows."
-msgstr ""
+msgstr "<p>定义用于绘制停靠窗口“标题”部分背景的渐变。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtRoundTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3589 qt5/config/qtcurveconfigbase.ui:3653
@@ -4561,20 +4663,21 @@ msgid ""
 "<p>If enabled, only the top (for horizontal dock windows), or left (for "
 "vertical dock windows) will be rounded."
 msgstr ""
+"<p>如果启用，则仅顶部 (对于水平停靠窗口) 或左侧 (对于垂直停靠窗口) 会圆角化。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtRoundTopOnly)
 #: qt4/config/qtcurveconfigbase.ui:3592 qt5/config/qtcurveconfigbase.ui:3656
 #: qt6/config/qtcurveconfigbase.ui:3656
 #, kde-format
 msgid "Round top/left only"
-msgstr ""
+msgstr "仅圆角化顶部/左侧"
 
 #. i18n: ectx: property (text), widget (QLabel, label_76)
 #: qt4/config/qtcurveconfigbase.ui:3599 qt5/config/qtcurveconfigbase.ui:3663
 #: qt6/config/qtcurveconfigbase.ui:3663
 #, kde-format
 msgid "Use window settings for:"
-msgstr ""
+msgstr "使用窗口设置："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtBtnAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3606 qt5/config/qtcurveconfigbase.ui:3670
@@ -4586,13 +4689,15 @@ msgid ""
 "have their symbols drawn until the mouse hovers over (when the button "
 "background will be drawn)."
 msgstr ""
+"<p>如果启用，停靠窗口上的按钮将具有与标准窗口上的按钮相似的外观和行为；否则，"
+"它们将只绘制符号，直到鼠标悬停时才绘制按钮背景。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtBtnAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3609 qt5/config/qtcurveconfigbase.ui:3673
 #: qt6/config/qtcurveconfigbase.ui:3673
 #, kde-format
 msgid "Button appearance"
-msgstr ""
+msgstr "按钮外观"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3616 qt5/config/qtcurveconfigbase.ui:3680
@@ -4603,13 +4708,15 @@ msgid ""
 "color settings of standard windows, otherwise they will use the standard "
 "background color."
 msgstr ""
+"<p>如果启用，停靠窗口标题栏的背景将使用标准窗口的颜色设置，否则将使用标准背景"
+"颜色。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3619 qt5/config/qtcurveconfigbase.ui:3683
 #: qt6/config/qtcurveconfigbase.ui:3683
 #, kde-format
 msgid "Background colors"
-msgstr ""
+msgstr "背景颜色"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtFontAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3626 qt5/config/qtcurveconfigbase.ui:3690
@@ -4619,13 +4726,15 @@ msgid ""
 "<p>If enabled, the font of dock window titlebars will have use the font "
 "settings of standard windows, otherwise they will use the standard font."
 msgstr ""
+"<p>如果启用，停靠窗口标题栏的字体将使用标准窗口的字体设置，否则将使用标准字"
+"体。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtFontAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3629 qt5/config/qtcurveconfigbase.ui:3693
 #: qt6/config/qtcurveconfigbase.ui:3693
 #, kde-format
 msgid "Font"
-msgstr ""
+msgstr "字体"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtTextAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3636 qt5/config/qtcurveconfigbase.ui:3700
@@ -4635,13 +4744,15 @@ msgid ""
 "<p>If enabled, the text of dock window titlebars will have use the text "
 "alignment settings of standard windows, otherwise they will be left aligned."
 msgstr ""
+"<p>如果启用，停靠窗口标题栏中的文本将使用标准窗口的文本对齐设置，否则将左对"
+"齐。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtTextAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3639 qt5/config/qtcurveconfigbase.ui:3703
 #: qt6/config/qtcurveconfigbase.ui:3703
 #, kde-format
 msgid "Text alignment"
-msgstr ""
+msgstr "文本对齐"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtEffectAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3646 qt5/config/qtcurveconfigbase.ui:3710
@@ -4652,13 +4763,15 @@ msgid ""
 "effect settings of standard windows, otherwise they will be drawn with no "
 "effect."
 msgstr ""
+"<p>如果启用，停靠窗口标题栏的文本将使用标准窗口的文本效果设置；否则，它们将以"
+"无效果的方式绘制。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtEffectAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3649 qt5/config/qtcurveconfigbase.ui:3713
 #: qt6/config/qtcurveconfigbase.ui:3713
 #, kde-format
 msgid "Text effect"
-msgstr ""
+msgstr "文本效果"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dwtIconColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3656 qt5/config/qtcurveconfigbase.ui:3720
@@ -4668,20 +4781,22 @@ msgid ""
 "<p>If enabled, the icons of dock window titlebars will have use the colors "
 "of standard window icons, otherwise they will use the text colour setting."
 msgstr ""
+"<p>如果启用，停靠窗口标题栏中的图标将使用标准窗口图标的颜色；否则，将使用文本"
+"颜色设置。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dwtIconColAsPerTitleBar)
 #: qt4/config/qtcurveconfigbase.ui:3659 qt5/config/qtcurveconfigbase.ui:3723
 #: qt6/config/qtcurveconfigbase.ui:3723
 #, kde-format
 msgid "Icon colors"
-msgstr ""
+msgstr "图标颜色"
 
 #. i18n: ectx: property (text), widget (QLabel, label_80)
 #: qt4/config/qtcurveconfigbase.ui:3673 qt5/config/qtcurveconfigbase.ui:3737
 #: qt6/config/qtcurveconfigbase.ui:3737
 #, kde-format
 msgid "Dialog buttons:"
-msgstr ""
+msgstr "对话框按钮："
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gtkButtonOrder)
 #: qt4/config/qtcurveconfigbase.ui:3680 qt5/config/qtcurveconfigbase.ui:3744
@@ -4691,13 +4806,15 @@ msgid ""
 "<p>If enabled, dialogs will use the 'Cancel / OK' button order as used in "
 "the GNOME and OSX desktops, otherwise the 'OK / Cancel' order will be used."
 msgstr ""
+"<p>如果启用，对话框将使用 GNOME 和 macOS 桌面中使用的“取消 / 确定”按钮顺序，"
+"否则将使用“确定 / 取消”顺序。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gtkButtonOrder)
 #: qt4/config/qtcurveconfigbase.ui:3683 qt5/config/qtcurveconfigbase.ui:3747
 #: qt6/config/qtcurveconfigbase.ui:3747
 #, kde-format
 msgid "Use Gtk button order"
-msgstr ""
+msgstr "使用 GTK 按钮顺序"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, reorderGtkButtons)
 #: qt4/config/qtcurveconfigbase.ui:3690 qt5/config/qtcurveconfigbase.ui:3754
@@ -4708,13 +4825,16 @@ msgid ""
 "attempt to manually set the order of buttons in Gtk dialogs.</p><p><b>NOTE:</"
 "b> This is experimental, and may produce unexpected results!</p>"
 msgstr ""
+"<p>如果启用了此选项，且未启用“使用 GTK 按钮顺序”，QtCurve 将尝试手动设置 GTK "
+"对话框中按钮的顺序。</p><p><b>注意：</b>此功能为实验性功能，可能会产生意外结"
+"果！</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, reorderGtkButtons)
 #: qt4/config/qtcurveconfigbase.ui:3693 qt5/config/qtcurveconfigbase.ui:3757
 #: qt6/config/qtcurveconfigbase.ui:3757
 #, kde-format
 msgid "Manually re-order Gtk buttons"
-msgstr ""
+msgstr "手动重新排序 GTK 按钮"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stdBtnSizes)
 #: qt4/config/qtcurveconfigbase.ui:3701
@@ -4726,19 +4846,23 @@ msgid ""
 "appearance than standard buttons. QtCurve attempts to mimic this for KDE4 "
 "applications - this may be disabled by enabling this option.</p>"
 msgstr ""
+"<p>自动默认按钮是可以成为“默认”按钮的按钮——也就是说，它们会对用户按下“回车”键"
+"作出响应。</p>\n"
+"<p>在 GTK 2 应用程序中，大多数“自动默认”按钮的外观比标准按钮更高。QtCurve 会"
+"尝试在 KDE4 应用程序中模仿这一效果——可以通过启用此选项来禁用该效果。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, stdBtnSizes)
 #: qt4/config/qtcurveconfigbase.ui:3704
 #, kde-format
 msgid "Use standard size for 'auto-default' buttons (KDE4)"
-msgstr ""
+msgstr "为“自动默认”按钮使用标准大小 (KDE4)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_79)
 #: qt4/config/qtcurveconfigbase.ui:3711 qt5/config/qtcurveconfigbase.ui:3775
 #: qt6/config/qtcurveconfigbase.ui:3775
 #, kde-format
 msgid "Gtk icons"
-msgstr ""
+msgstr "GTK 图标"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, mapKdeIcons)
 #: qt4/config/qtcurveconfigbase.ui:3718 qt5/config/qtcurveconfigbase.ui:3782
@@ -4748,41 +4872,43 @@ msgid ""
 "<p>Enable this option so that QtCurve can attempt to map from the KDE icon "
 "names to their Gtk equivalent for Gtk applications."
 msgstr ""
+"<p>启用此选项，以便 QtCurve 尝试将 KDE 图标名称映射为 GTK 应用程序的等效 GTK "
+"图标名称。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, mapKdeIcons)
 #: qt4/config/qtcurveconfigbase.ui:3721 qt5/config/qtcurveconfigbase.ui:3785
 #: qt6/config/qtcurveconfigbase.ui:3785
 #, kde-format
 msgid "Use KDE equivalent"
-msgstr ""
+msgstr "使用 KDE 等效图标"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: qt4/config/qtcurveconfigbase.ui:3728 qt5/config/qtcurveconfigbase.ui:3792
 #: qt6/config/qtcurveconfigbase.ui:3792
 #, kde-format
 msgid "Password character:"
-msgstr ""
+msgstr "密码字符："
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, passwordChar)
 #: qt4/config/qtcurveconfigbase.ui:3741 qt5/config/qtcurveconfigbase.ui:3805
 #: qt6/config/qtcurveconfigbase.ui:3805
 #, kde-format
 msgid "<p>Sets the character used to hide password entries."
-msgstr ""
+msgstr "<p>设置用于隐藏密码的字符。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_77)
 #: qt4/config/qtcurveconfigbase.ui:3748 qt5/config/qtcurveconfigbase.ui:3812
 #: qt6/config/qtcurveconfigbase.ui:3812
 #, kde-format
 msgid "Gtk expander highlight:"
-msgstr ""
+msgstr "GTK 占位符高亮："
 
 #. i18n: ectx: property (text), widget (QLabel, shadowSizeLabel)
 #: qt4/config/qtcurveconfigbase.ui:3765 qt5/config/qtcurveconfigbase.ui:3829
 #: qt6/config/qtcurveconfigbase.ui:3829
 #, kde-format
 msgid "Drop shadow size:"
-msgstr ""
+msgstr "投影大小："
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, dropShadowSize)
 #: qt4/config/qtcurveconfigbase.ui:3772 qt5/config/qtcurveconfigbase.ui:3836
@@ -4792,13 +4918,15 @@ msgid ""
 "<p>Sets the base value used for determining drop shadow sizes.</p><p>X11 "
 "only.</p>"
 msgstr ""
+"<p>设置用于确定投影大小的基准值。\n"
+"</p><p>仅适用于 X11。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_81)
 #: qt4/config/qtcurveconfigbase.ui:3788 qt5/config/qtcurveconfigbase.ui:3852
 #: qt6/config/qtcurveconfigbase.ui:3852
 #, kde-format
 msgid "No background gradient:"
-msgstr ""
+msgstr "不使用背景渐变的程序："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noBgndGradientApps)
 #: qt4/config/qtcurveconfigbase.ui:3795 qt5/config/qtcurveconfigbase.ui:3859
@@ -4809,13 +4937,15 @@ msgid ""
 "background gradient setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>不使用背景渐变设置的应用程序名称列表，以逗号分隔。</p><p>使用 <i>gtk</i> "
+"可禁用所有 GTK 2 应用程序的背景渐变设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_82)
 #: qt4/config/qtcurveconfigbase.ui:3802 qt5/config/qtcurveconfigbase.ui:3866
 #: qt6/config/qtcurveconfigbase.ui:3866
 #, kde-format
 msgid "No background image:"
-msgstr ""
+msgstr "不使用背景图像的程序："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noBgndImageApps)
 #: qt4/config/qtcurveconfigbase.ui:3809 qt5/config/qtcurveconfigbase.ui:3873
@@ -4826,13 +4956,15 @@ msgid ""
 "background image setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>不使用背景图像设置的应用程序名称列表，以逗号分隔。</p><p>使用 <i>gtk</i> "
+"可禁用所有 GTK 2 应用程序的背景图像设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_81b)
 #: qt4/config/qtcurveconfigbase.ui:3816 qt5/config/qtcurveconfigbase.ui:3880
 #: qt6/config/qtcurveconfigbase.ui:3880
 #, kde-format
 msgid "No background opacity:"
-msgstr ""
+msgstr "不使用背景不透明度的程序："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noBgndOpacityApps)
 #: qt4/config/qtcurveconfigbase.ui:3823 qt5/config/qtcurveconfigbase.ui:3887
@@ -4843,13 +4975,15 @@ msgid ""
 "background opacity setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>不使用背景不透明度设置的应用程序名称列表，以逗号分隔。</p><p>使用 <i>gtk</"
+"i> 可禁用所有 GTK 2 应用程序的背景不透明度设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_81mnu)
 #: qt4/config/qtcurveconfigbase.ui:3830 qt5/config/qtcurveconfigbase.ui:3894
 #: qt6/config/qtcurveconfigbase.ui:3894
 #, kde-format
 msgid "No menu opacity (and no alpha channel for Gtk2):"
-msgstr ""
+msgstr "不使用菜单不透明度 (且禁用 GTK 2 透明度通道) 的程序："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noMenuBgndOpacityApps)
 #: qt4/config/qtcurveconfigbase.ui:3837 qt5/config/qtcurveconfigbase.ui:3901
@@ -4861,13 +4995,16 @@ msgid ""
 "alpha-channel to smoothly round tooltips and popup menus.</i></p><p>Use "
 "<i>gtk</i> to disable for all Gtk2 applications.</p>"
 msgstr ""
+"<p>不使用菜单不透明度设置的应用程序名称列表，以逗号分隔。</p><p><i>对于 GTK "
+"2 而言，此选项还会禁用使用透明度通道来平滑悬停提示框和弹出菜单的圆角。</i></"
+"p><p>使用 <i>gtk</i> 可禁用所有 GTK 2 应用程序的菜单不透明度设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_82y)
 #: qt4/config/qtcurveconfigbase.ui:3844 qt5/config/qtcurveconfigbase.ui:3908
 #: qt6/config/qtcurveconfigbase.ui:3908
 #, kde-format
 msgid "No menu stripe:"
-msgstr ""
+msgstr "不使用菜单条纹的程序："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, noMenuStripeApps)
 #: qt4/config/qtcurveconfigbase.ui:3851 qt5/config/qtcurveconfigbase.ui:3915
@@ -4878,13 +5015,15 @@ msgid ""
 "menu stripe setting. </p><p>Use <i>gtk</i> to disable for all Gtk2 "
 "applications.</p>"
 msgstr ""
+"<p>不使用菜单条纹设置的应用程序名称列表，以逗号分隔。</p><p>使用 <i>gtk</i> "
+"可禁用所有 GTK 2 应用程序的菜单条纹设置。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_83)
 #: qt4/config/qtcurveconfigbase.ui:3858 qt5/config/qtcurveconfigbase.ui:3922
 #: qt6/config/qtcurveconfigbase.ui:3922
 #, kde-format
 msgid "Use Qt file dialog:"
-msgstr ""
+msgstr "使用 Qt 文件对话框："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, useQtFileDialogApps)
 #: qt4/config/qtcurveconfigbase.ui:3865
@@ -4892,14 +5031,14 @@ msgstr ""
 msgid ""
 "<p>Comma separated list of names of Qt4 applications which should not use "
 "the KDE4 file dialog."
-msgstr ""
+msgstr "<p>不使用 KDE 4 文件对话框的的 Qt 4 应用程序名称列表，以逗号分隔。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_83a)
 #: qt4/config/qtcurveconfigbase.ui:3872 qt5/config/qtcurveconfigbase.ui:3936
 #: qt6/config/qtcurveconfigbase.ui:3936
 #, kde-format
 msgid "Save menubar visibility:"
-msgstr ""
+msgstr "保存菜单栏显示/隐藏状态："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, menubarApps)
 #: qt4/config/qtcurveconfigbase.ui:3879
@@ -4910,13 +5049,16 @@ msgid ""
 "set for all KDE applications. The menubar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>QtCurve 需要手动保存菜单栏的显示/隐藏状态的 KDE 4 应用程序名称列表，以逗号"
+"分隔。</p><p>使用 <i>kde</i> 可将所有 KDE 应用程序的菜单栏的显示/隐藏状态设为"
+"手动保存。GTK 2 应用程序的菜单栏的显示/隐藏状态总是手动保存。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_89)
 #: qt4/config/qtcurveconfigbase.ui:3886 qt5/config/qtcurveconfigbase.ui:3950
 #: qt6/config/qtcurveconfigbase.ui:3950
 #, kde-format
 msgid "Save statusbar visibility:"
-msgstr ""
+msgstr "保存状态栏显示/隐藏状态："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, statusbarApps)
 #: qt4/config/qtcurveconfigbase.ui:3893
@@ -4927,13 +5069,16 @@ msgid ""
 "to set for all KDE applications. The statusbar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>QtCurve 需要手动保存状态栏的显示/隐藏状态的 KDE 4 应用程序名称列表，以逗号"
+"分隔。</p><p>使用 <i>kde</i> 可将所有 KDE 应用程序的状态栏的显示/隐藏状态设为"
+"手动保存。GTK 2 应用程序的状态栏的显示/隐藏状态总是手动保存。</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_89a)
 #: qt4/config/qtcurveconfigbase.ui:3900 qt5/config/qtcurveconfigbase.ui:3964
 #: qt6/config/qtcurveconfigbase.ui:3964
 #, kde-format
 msgid "Force non-native menubar:"
-msgstr ""
+msgstr "强制非原生菜单栏："
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, nonnativeMenubarApps)
 #: qt4/config/qtcurveconfigbase.ui:3907
@@ -4945,6 +5090,9 @@ msgid ""
 "and Qt5 applications. Applications need to be restarted for changes to take "
 "effect.</p></body></html>"
 msgstr ""
+"<html><head/><body><p>QtCurve 需要指示 Qt 不要使用原生菜单栏的KDE/Qt 应用程序"
+"名称列表，以逗号分隔。</p><p>此功能仅在 Mac OS X/macOS 上生效，适用于 KF5 和 "
+"Qt5 应用程序。更改后需要重启应用程序才能生效。</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_101)
 #: qt4/config/qtcurveconfigbase.ui:3936 qt5/config/qtcurveconfigbase.ui:4000
@@ -4963,6 +5111,14 @@ msgid ""
 "</p>\n"
 "<p><code>QtCurve: Application name: \"firefox\"</code></p></i>"
 msgstr ""
+"<i><p>在上述列表中，你需要输入可执行文件名称。例如，对于 Google Earth，实际名"
+"称是“googleearth-bin”。你可以使用“gtk2”来禁用所有 Gtk2 应用程序，或使"
+"用“kde”来禁用所有 KDE/Qt 应用程序。</p>\n"
+"<p>要确定 QtCurve 会检测到的名称，你可以使用以下语法从 konsole 窗口启动应用程"
+"序 (以 Firefox为例)：</p>\n"
+"<p><code>QTCURVE_DEBUG=1 firefox</code></p>\n"
+"<p>这将使 QtCurve 显示检测到的进程名称，如下所示：</p>\n"
+"<p><code>QtCurve: Application name: \"firefox\"</code></p></i>"
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, exportKde3Button)
 #. i18n: ectx: property (toolTip), widget (QPushButton, exportKde3Button)
@@ -4974,6 +5130,8 @@ msgid ""
 "used by KDE3 applications. This creates the relevant entries within the KDE3 "
 "kdeglobals file."
 msgstr ""
+"<p>导出当前的配色方案和字体设置，以便 KDE3 应用程序使用。这会在 KDE3 的 "
+"kdeglobals 文件中创建相关条目。"
 
 #. i18n: ectx: property (text), widget (KPushButton, exportKde3Button)
 #. i18n: ectx: property (text), widget (QPushButton, exportKde3Button)
@@ -4981,7 +5139,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:4020
 #, kde-format
 msgid "Export colors and fonts for KDE3 applications..."
-msgstr ""
+msgstr "导出颜色和字体供 KDE3 应用程序使用..."
 
 #. i18n: ectx: property (toolTip), widget (KPushButton, exportQt3Button)
 #. i18n: ectx: property (toolTip), widget (QPushButton, exportQt3Button)
@@ -4993,6 +5151,8 @@ msgid ""
 "used by pure-Qt3 applications. This creates the relevant entries within the "
 "Qt3 ~/.qt/qtrc file."
 msgstr ""
+"<p>导出当前的配色方案和字体设置，以便纯 Qt3 应用程序使用。这会在 Qt3 的 ~/."
+"qt/qtrc 文件中创建相关条目。"
 
 #. i18n: ectx: property (text), widget (KPushButton, exportQt3Button)
 #. i18n: ectx: property (text), widget (QPushButton, exportQt3Button)
@@ -5000,42 +5160,42 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:4030
 #, kde-format
 msgid "Export colors and fonts for pure-Qt3 applications..."
-msgstr ""
+msgstr "导出颜色和字体供纯 Qt3 应用程序使用..."
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, gradCombo)
 #: qt4/config/qtcurveconfigbase.ui:3990 qt5/config/qtcurveconfigbase.ui:4054
 #: qt6/config/qtcurveconfigbase.ui:4054
 #, kde-format
 msgid "<p>Select the custom gradient to be configured."
-msgstr ""
+msgstr "<p>选择要配置的自定义渐变。"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_b)
 #: qt4/config/qtcurveconfigbase.ui:4011 qt5/config/qtcurveconfigbase.ui:4075
 #: qt6/config/qtcurveconfigbase.ui:4075
 #, kde-format
 msgid "Settings"
-msgstr ""
+msgstr "设置"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, gradStops)
 #: qt4/config/qtcurveconfigbase.ui:4030 qt5/config/qtcurveconfigbase.ui:4094
 #: qt6/config/qtcurveconfigbase.ui:4094
 #, no-c-format, kde-format
 msgid "Position (%)"
-msgstr ""
+msgstr "位置 (%)"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, gradStops)
 #: qt4/config/qtcurveconfigbase.ui:4035 qt5/config/qtcurveconfigbase.ui:4099
 #: qt6/config/qtcurveconfigbase.ui:4099
 #, no-c-format, kde-format
 msgid "Value (%)"
-msgstr ""
+msgstr "明度 (%)"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, gradStops)
 #: qt4/config/qtcurveconfigbase.ui:4040 qt5/config/qtcurveconfigbase.ui:4104
 #: qt6/config/qtcurveconfigbase.ui:4104
 #, no-c-format, kde-format
 msgid "Alpha (%)"
-msgstr ""
+msgstr "透明度 (%)"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, gradBorder)
 #: qt4/config/qtcurveconfigbase.ui:4058 qt5/config/qtcurveconfigbase.ui:4122
@@ -5060,27 +5220,39 @@ msgid ""
 "p>\n"
 "\n"
 msgstr ""
+"<p>定义使用此渐变绘制按钮等控件时使用的内部边框。</p>\n"
+"<ul>\n"
+"<li><i>无边框</i> - 不绘制内部边框，渐变将延伸至外边缘。</li>\n"
+"<li><i>浅色边框</i> - 在所有边缘周围绘制一圈“浅色”线。</li>\n"
+"<li><i>3D 边框 (仅浅色)</i> - 在顶部和左侧边缘周围绘制一圈“浅色”线。</li>\n"
+"<li><i>3D 边框 (深色和浅色)</i> - 在顶部和左侧边缘周围绘制一条“浅色”线，并在"
+"底部和右侧边缘周围绘制一条较深色的线。</li>\n"
+"<li><i>光泽</i> - 当此渐变绘制在按钮或滚动条上时，会在顶部 (或左侧) 边缘添加"
+"光泽。</li>\n"
+"</ul>\n"
+"<p><i>注意：在绘制下方预览时不会使用此设置。</i></p>\n"
+"\n"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: qt4/config/qtcurveconfigbase.ui:4071 qt5/config/qtcurveconfigbase.ui:4135
 #: qt6/config/qtcurveconfigbase.ui:4135
 #, kde-format
 msgid "Gradient Stop"
-msgstr ""
+msgstr "渐变色标"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: qt4/config/qtcurveconfigbase.ui:4095 qt5/config/qtcurveconfigbase.ui:4159
 #: qt6/config/qtcurveconfigbase.ui:4159
 #, kde-format
 msgid "Value:"
-msgstr ""
+msgstr "明度："
 
 #. i18n: ectx: property (text), widget (QLabel, label_6alpha)
 #: qt4/config/qtcurveconfigbase.ui:4102 qt5/config/qtcurveconfigbase.ui:4166
 #: qt6/config/qtcurveconfigbase.ui:4166
 #, kde-format
 msgid "Alpha:"
-msgstr ""
+msgstr "透明度："
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, stopPosition)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, stopPosition)
@@ -5090,7 +5262,7 @@ msgstr ""
 msgid ""
 "<p>Set the position of the gradient value. 0% means the top of horizontal "
 "gradients, and the left for vertical gradients."
-msgstr ""
+msgstr "<p>设置渐变值的位置。0% 表示水平渐变的顶部，以及垂直渐变的左侧。"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, stopValue)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, stopValue)
@@ -5102,6 +5274,8 @@ msgid ""
 "lighten a color by 10%, 90% would darken it by 10%, and 100% would be the "
 "original color."
 msgstr ""
+"<p>设置渐变在指定位置处的明度。110% 会使颜色变亮 10%，90% 会使颜色变暗 10%，"
+"100% 则保持原始颜色。"
 
 #. i18n: ectx: property (toolTip), widget (KIntNumInput, stopAlpha)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, stopAlpha)
@@ -5109,7 +5283,7 @@ msgstr ""
 #: qt6/config/qtcurveconfigbase.ui:4217
 #, kde-format
 msgid "<p>Sets the alpha value of the gradient at the defined position."
-msgstr ""
+msgstr "<p>设置渐变在指定位置的透明度值。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: qt4/config/qtcurveconfigbase.ui:4210 qt5/config/qtcurveconfigbase.ui:4274
@@ -5122,34 +5296,39 @@ msgid ""
 "<p><i><u>Value</u> has a range of 0% to 200%. A value of 120% implies "
 "lightening by 20%, and a value of 80% implies darkening by 20%</i></p>"
 msgstr ""
+"<p><b>注意：</b></p>\n"
+"<p><i><u>位置</u> 的取值范围为 0% 到 100%——0% 表示左上角，100% 表示右下角。</"
+"i></p>\n"
+"<p><i><u>明度</u> 的取值范围为 0% 到 200%。120% 表示调亮 20%，80% 表示调暗 "
+"20%。</i></p>"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, previewColor)
 #: qt4/config/qtcurveconfigbase.ui:4248 qt5/config/qtcurveconfigbase.ui:4312
 #: qt6/config/qtcurveconfigbase.ui:4312
 #, kde-format
 msgid "<p>Set the color to be used in the preview."
-msgstr ""
+msgstr "<p>设置预览使用的颜色。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: qt4/config/qtcurveconfigbase.ui:4263 qt5/config/qtcurveconfigbase.ui:4327
 #: qt6/config/qtcurveconfigbase.ui:4327
 #, kde-format
 msgid "Shading routine:"
-msgstr ""
+msgstr "调暗处理的色彩空间："
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, shading)
 #: qt4/config/qtcurveconfigbase.ui:4276 qt5/config/qtcurveconfigbase.ui:4340
 #: qt6/config/qtcurveconfigbase.ui:4340
 #, kde-format
 msgid "<p>Sets the color space that is used when shading a color."
-msgstr ""
+msgstr "<p>设置调暗颜色时使用的色彩空间。"
 
 #. i18n: ectx: property (title), widget (QGroupBox, customShading)
 #: qt4/config/qtcurveconfigbase.ui:4283 qt5/config/qtcurveconfigbase.ui:4347
 #: qt6/config/qtcurveconfigbase.ui:4347
 #, kde-format
 msgid "Use Custom Shades"
-msgstr ""
+msgstr "使用自定义调亮/调暗明度"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: qt4/config/qtcurveconfigbase.ui:4310 qt5/config/qtcurveconfigbase.ui:4374
@@ -5174,20 +5353,32 @@ msgid ""
 "<li>Is used as the border of most widgets.</li>\n"
 "</ol></p></i>"
 msgstr ""
+"<i><p>QtCurve 使用各种硬编码的调亮/调暗明度来绘制按钮边框、按下按钮的背景等元"
+"素。以下是每种调亮/调暗明度的用途概述——仅供参考，因为这些调亮/调暗明度会用于"
+"多种用途。</p>\n"
+"<p><ol>\n"
+"<li>用于 3D 元素的亮部——例如标签页控件的边框。</li>\n"
+"<li>用于条纹进度条的浅色调颜色。</li>\n"
+"<li>用于 3D 元素的暗部——例如标签页控件的边框。</li>\n"
+"<li>用于复选框和单选按钮的阴影边框、工具栏边框 (当设置为深色时)、凹陷/凸起滑"
+"块手柄的暗部等。</li>\n"
+"<li>用于按下状态控件的背景，以及工具栏边框 (当非深色时)。</li>\n"
+"<li>用作大多数控件的边框。</li>\n"
+"</ol></p></i>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, customAlphas)
 #: qt4/config/qtcurveconfigbase.ui:4392 qt5/config/qtcurveconfigbase.ui:4456
 #: qt6/config/qtcurveconfigbase.ui:4456
 #, kde-format
 msgid "Use Custom Alpha Values"
-msgstr ""
+msgstr "使用自定义透明度值"
 
 #. i18n: ectx: property (text), widget (QLabel, label_light_alpha)
 #: qt4/config/qtcurveconfigbase.ui:4401 qt5/config/qtcurveconfigbase.ui:4465
 #: qt6/config/qtcurveconfigbase.ui:4465
 #, kde-format
 msgid "Light:"
-msgstr ""
+msgstr "浅色："
 
 #. i18n: ectx: property (text), widget (QLabel, label_4b)
 #: qt4/config/qtcurveconfigbase.ui:4427 qt5/config/qtcurveconfigbase.ui:4491
@@ -5200,69 +5391,72 @@ msgid ""
 "alpha value set. This behaviour may be overridden, and alpha values always "
 "used, by checking the option above.</i></p>"
 msgstr ""
+"<p><i>QtCurve 使用深色/浅色边框来营造下陷和阴影效果。默认情况下，QtCurve 会尝"
+"试调亮 (或调暗) 父级背景以实现此效果——如果找不到父级，则使用白色/黑色并设置透"
+"明度值。勾选上方选项可覆盖此行为，始终使用透明度值。</i></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_dark_alpha)
 #: qt4/config/qtcurveconfigbase.ui:4440 qt5/config/qtcurveconfigbase.ui:4504
 #: qt6/config/qtcurveconfigbase.ui:4504
 #, kde-format
 msgid "Dark:"
-msgstr ""
+msgstr "深色："
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: qt4/config/stylepreview.ui:27 qt5/config/stylepreview.ui:27
 #: qt6/config/stylepreview.ui:27
 #, kde-format
 msgid "Tab 1"
-msgstr ""
+msgstr "标签页 1"
 
 #. i18n: ectx: property (title), widget (QMenu, menuMenu_1)
 #: qt4/config/stylepreview.ui:37 qt5/config/stylepreview.ui:37
 #: qt6/config/stylepreview.ui:37
 #, kde-format
 msgid "&Menu 1"
-msgstr ""
+msgstr "菜单(&M) 1"
 
 #. i18n: ectx: property (title), widget (QMenu, menuMenu_2)
 #: qt4/config/stylepreview.ui:46 qt5/config/stylepreview.ui:46
 #: qt6/config/stylepreview.ui:46
 #, kde-format
 msgid "Menu &2"
-msgstr ""
+msgstr "菜单 &2"
 
 #. i18n: ectx: property (title), widget (QMenu, menu2SubMenu)
 #: qt4/config/stylepreview.ui:50 qt5/config/stylepreview.ui:50
 #: qt6/config/stylepreview.ui:50
 #, kde-format
 msgid "&Submenu"
-msgstr ""
+msgstr "子菜单(&S)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox1)
 #: qt4/config/stylepreview.ui:73 qt5/config/stylepreview.ui:73
 #: qt6/config/stylepreview.ui:73
 #, kde-format
 msgid "Group Box"
-msgstr ""
+msgstr "分组框"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton1)
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton2)
 #: qt4/config/stylepreview.ui:79 qt4/config/stylepreview.ui:89
 #, kde-format
 msgid "Radio button"
-msgstr ""
+msgstr "单选按钮"
 
 #. i18n: ectx: property (text), widget (QCheckBox, CheckBox1)
 #: qt4/config/stylepreview.ui:106 qt5/config/stylepreview.ui:106
 #: qt6/config/stylepreview.ui:106
 #, kde-format
 msgid "Checkbox"
-msgstr ""
+msgstr "复选框"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ComboBox1)
 #: qt4/config/stylepreview.ui:178 qt5/config/stylepreview.ui:178
 #: qt6/config/stylepreview.ui:178
 #, kde-format
 msgid "Combobox"
-msgstr ""
+msgstr "组合框"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ComboBox1)
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox)
@@ -5274,7 +5468,7 @@ msgstr ""
 #: qt6/config/stylepreview.ui:470
 #, kde-format
 msgid "Item 2"
-msgstr ""
+msgstr "项目 2"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ComboBox1)
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox)
@@ -5286,7 +5480,7 @@ msgstr ""
 #: qt6/config/stylepreview.ui:445
 #, kde-format
 msgid "Item 3"
-msgstr ""
+msgstr "项目 3"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, ComboBox1)
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox)
@@ -5298,48 +5492,48 @@ msgstr ""
 #: qt6/config/stylepreview.ui:420
 #, kde-format
 msgid "Item 4"
-msgstr ""
+msgstr "项目 4"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboBox)
 #: qt4/config/stylepreview.ui:205 qt5/config/stylepreview.ui:205
 #: qt6/config/stylepreview.ui:205
 #, kde-format
 msgid "Editable combobox"
-msgstr ""
+msgstr "可编辑组合框"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab2)
 #: qt4/config/stylepreview.ui:256 qt5/config/stylepreview.ui:256
 #: qt6/config/stylepreview.ui:256
 #, kde-format
 msgid "Tab 2"
-msgstr ""
+msgstr "标签页 2"
 
 #. i18n: ectx: property (windowTitle), widget (QDockWidget, dockWidget)
 #: qt4/config/stylepreview.ui:275
 #, kde-format
 msgid "Dock Widget"
-msgstr ""
+msgstr "停靠栏小部件"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:310 qt5/config/stylepreview.ui:310
 #: qt6/config/stylepreview.ui:310
 #, kde-format
 msgid "Column 1"
-msgstr ""
+msgstr "第 1 列"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:315 qt5/config/stylepreview.ui:315
 #: qt6/config/stylepreview.ui:315
 #, kde-format
 msgid "Column 2"
-msgstr ""
+msgstr "第 2 列"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:320 qt5/config/stylepreview.ui:320
 #: qt6/config/stylepreview.ui:320
 #, kde-format
 msgid "Item 8"
-msgstr ""
+msgstr "项目 8"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:324 qt4/config/stylepreview.ui:349
@@ -5356,7 +5550,7 @@ msgstr ""
 #: qt6/config/stylepreview.ui:474 qt6/config/stylepreview.ui:499
 #, kde-format
 msgid "Sub 4"
-msgstr ""
+msgstr "子项 4"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:329 qt4/config/stylepreview.ui:354
@@ -5373,7 +5567,7 @@ msgstr ""
 #: qt6/config/stylepreview.ui:479 qt6/config/stylepreview.ui:504
 #, kde-format
 msgid "Sub 3"
-msgstr ""
+msgstr "子项 3"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:334 qt4/config/stylepreview.ui:359
@@ -5390,7 +5584,7 @@ msgstr ""
 #: qt6/config/stylepreview.ui:484 qt6/config/stylepreview.ui:509
 #, kde-format
 msgid "Sub 2"
-msgstr ""
+msgstr "子项 2"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:339 qt4/config/stylepreview.ui:364
@@ -5407,35 +5601,35 @@ msgstr ""
 #: qt6/config/stylepreview.ui:489 qt6/config/stylepreview.ui:514
 #, kde-format
 msgid "Sub 1"
-msgstr ""
+msgstr "子项 1"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:345 qt5/config/stylepreview.ui:345
 #: qt6/config/stylepreview.ui:345
 #, kde-format
 msgid "Item 7"
-msgstr ""
+msgstr "项目 7"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:370 qt5/config/stylepreview.ui:370
 #: qt6/config/stylepreview.ui:370
 #, kde-format
 msgid "Item 6"
-msgstr ""
+msgstr "项目 6"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:395 qt5/config/stylepreview.ui:395
 #: qt6/config/stylepreview.ui:395
 #, kde-format
 msgid "Item 5"
-msgstr ""
+msgstr "项目 5"
 
 #. i18n: ectx: property (text), item, widget (QTreeWidget, treeWidget)
 #: qt4/config/stylepreview.ui:495 qt5/config/stylepreview.ui:495
 #: qt6/config/stylepreview.ui:495
 #, kde-format
 msgid "Item 1"
-msgstr ""
+msgstr "项目 1"
 
 #. i18n: ectx: property (plainText), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:534 qt5/config/stylepreview.ui:534
@@ -5447,68 +5641,72 @@ msgid ""
 "One in front with a cross held high\n"
 "Come to wash my sins away..."
 msgstr ""
+"舍南舍北皆春水，但见群鸥日日来。\n"
+"花径不曾缘客扫，蓬门今始为君开。\n"
+"盘飧市远无兼味，樽酒家贫只旧醅。\n"
+"肯与邻翁相对饮，隔篱呼取尽余杯。"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:546 qt5/config/stylepreview.ui:546
 #: qt6/config/stylepreview.ui:546
 #, kde-format
 msgid "&Regular item 1"
-msgstr ""
+msgstr "常规项目(&R) 1"
 
 #. i18n: ectx: property (shortcut), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:549 qt5/config/stylepreview.ui:549
 #: qt6/config/stylepreview.ui:549
 #, kde-format
 msgid "Ctrl+1"
-msgstr ""
+msgstr "Ctrl+1"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:560 qt5/config/stylepreview.ui:560
 #: qt6/config/stylepreview.ui:560
 #, kde-format
 msgid "Regular &item 2"
-msgstr ""
+msgstr "常规项目(&I) 2"
 
 #. i18n: ectx: property (shortcut), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:563 qt5/config/stylepreview.ui:563
 #: qt6/config/stylepreview.ui:563
 #, kde-format
 msgid "Ctrl+2"
-msgstr ""
+msgstr "Ctrl+2"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:577 qt5/config/stylepreview.ui:577
 #: qt6/config/stylepreview.ui:577
 #, kde-format
 msgid "&Checkable item"
-msgstr ""
+msgstr "可勾选项目(&C)"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:588 qt5/config/stylepreview.ui:588
 #: qt6/config/stylepreview.ui:588
 #, kde-format
 msgid "&Exclusive item 1"
-msgstr ""
+msgstr "独有项目(&E) 1"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:602 qt5/config/stylepreview.ui:602
 #: qt6/config/stylepreview.ui:602
 #, kde-format
 msgid "Exclusive &item 2"
-msgstr ""
+msgstr "独有项目(&I) 2"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:613 qt5/config/stylepreview.ui:613
 #: qt6/config/stylepreview.ui:613
 #, kde-format
 msgid "Exclusive item &3"
-msgstr ""
+msgstr "独有项目 &3"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt4/config/stylepreview.ui:621
 #, kde-format
 msgid "regular submenu item"
-msgstr ""
+msgstr "常规子菜单项"
 
 #: qt4/kwin/qtcurveclient.cpp:314 qt5/kwin/qtcurveclient.cpp:314
 #: qt6/kwin/qtcurveclient.cpp:314
@@ -5520,25 +5718,25 @@ msgstr "活动窗口"
 #: qt6/kwin/qtcurveclient.cpp:314
 #, kde-format
 msgid "Inactive Window"
-msgstr ""
+msgstr "非活动窗口"
 
 #: qt4/kwin/qtcurvetogglebutton.cpp:58 qt5/kwin/qtcurvetogglebutton.cpp:58
 #: qt6/kwin/qtcurvetogglebutton.cpp:58
 #, kde-format
 msgid "Toggle Menubar"
-msgstr ""
+msgstr "显示/隐藏菜单栏"
 
 #: qt4/kwin/qtcurvetogglebutton.cpp:58 qt5/kwin/qtcurvetogglebutton.cpp:58
 #: qt6/kwin/qtcurvetogglebutton.cpp:58
 #, kde-format
 msgid "Toggle Statusbar"
-msgstr ""
+msgstr "显示/隐藏状态栏"
 
 #: qt4/kwin/qtcurvetogglebutton.cpp:158 qt5/kwin/qtcurvetogglebutton.cpp:158
 #: qt6/kwin/qtcurvetogglebutton.cpp:158
 #, kde-format
 msgid "M"
-msgstr "一"
+msgstr "M"
 
 #: qt4/kwin/qtcurvetogglebutton.cpp:158 qt5/kwin/qtcurvetogglebutton.cpp:158
 #: qt6/kwin/qtcurvetogglebutton.cpp:158
@@ -5551,7 +5749,7 @@ msgstr "S"
 #: qt6/kwinconfig/qtcurvekwinconfig.cpp:42
 #, kde-format
 msgid "Focus"
-msgstr "对焦"
+msgstr "焦点"
 
 #: qt4/kwinconfig/qtcurvekwinconfig.cpp:46
 #: qt5/kwinconfig/qtcurvekwinconfig.cpp:43
@@ -5565,7 +5763,7 @@ msgstr "悬停"
 #: qt6/kwinconfig/qtcurvekwinconfig.cpp:44
 #, kde-format
 msgid "Selection Background"
-msgstr "选区背景"
+msgstr "选中项背景"
 
 #: qt4/kwinconfig/qtcurvekwinconfig.cpp:49
 #: qt5/kwinconfig/qtcurvekwinconfig.cpp:46
@@ -5586,7 +5784,7 @@ msgstr "无边框"
 #: qt6/kwinconfig/qtcurvekwinconfig.cpp:53
 #, kde-format
 msgid "No Side Border"
-msgstr ""
+msgstr "无侧边框"
 
 #: qt4/kwinconfig/qtcurvekwinconfig.cpp:57
 #: qt5/kwinconfig/qtcurvekwinconfig.cpp:54
@@ -5600,21 +5798,21 @@ msgstr "小"
 #: qt6/kwinconfig/qtcurvekwinconfig.cpp:55
 #, kde-format
 msgid "Normal"
-msgstr "普通窗口"
+msgstr "正常"
 
 #: qt4/kwinconfig/qtcurvekwinconfig.cpp:60
 #: qt5/kwinconfig/qtcurvekwinconfig.cpp:57
 #: qt6/kwinconfig/qtcurvekwinconfig.cpp:57
 #, kde-format
 msgid "Very Large"
-msgstr "非常大"
+msgstr "大"
 
 #: qt4/kwinconfig/qtcurvekwinconfig.cpp:61
 #: qt5/kwinconfig/qtcurvekwinconfig.cpp:58
 #: qt6/kwinconfig/qtcurvekwinconfig.cpp:58
 #, kde-format
 msgid "Huge"
-msgstr "巨型"
+msgstr "特大"
 
 #: qt4/kwinconfig/qtcurvekwinconfig.cpp:62
 #: qt5/kwinconfig/qtcurvekwinconfig.cpp:59
@@ -5645,6 +5843,8 @@ msgid ""
 "<h3>Already Open</h3><p>Another QtCurve configuration dialog is already "
 "open. Please close the other before proceeding."
 msgstr ""
+"<h3>已打开另一个对话框</h3><p>另一个 QtCurve 配置对话框已打开。请先关闭另一个"
+"对话框，然后再继续。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4x)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:38
@@ -5652,7 +5852,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:38
 #, kde-format
 msgid "Border size:"
-msgstr ""
+msgstr "边框大小："
 
 #. i18n: ectx: property (whatsThis), widget (KComboBox, borderSize)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:45
@@ -5660,7 +5860,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:45
 #, kde-format
 msgid "Controls the size of the window borders (bottom, left, and right)."
-msgstr ""
+msgstr "控制窗口边框 (底部、左侧和右侧) 的大小。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:55
@@ -5668,7 +5868,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:55
 #, kde-format
 msgid "Borders:"
-msgstr ""
+msgstr "边框："
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, roundBottom)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:62
@@ -5680,6 +5880,8 @@ msgid ""
 "window decoration will be rounded. Otherwise, only the top corners will be "
 "rounded."
 msgstr ""
+"如果启用此选项，并且 QtCurve 样式设置为圆角，则窗口装饰的所有角都会变为圆角。"
+"否则，只有顶部角会变为圆角。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, roundBottom)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:65
@@ -5687,7 +5889,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:65
 #, kde-format
 msgid "Round all corners"
-msgstr ""
+msgstr "圆角化四角"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, borderlessMax)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:72
@@ -5697,7 +5899,7 @@ msgstr ""
 msgid ""
 "If enabled, all borders (including the titlebar) will be removed from "
 "maximised windows."
-msgstr ""
+msgstr "如果启用，所有最大化窗口的边框 (包括标题栏) 都将被移除。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderlessMax)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:75
@@ -5705,7 +5907,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:75
 #, kde-format
 msgid "Remove from maximised windows"
-msgstr ""
+msgstr "最大化窗口无边框"
 
 #. i18n: ectx: property (text), widget (QLabel, outerBorder_label)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:82
@@ -5713,7 +5915,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:82
 #, kde-format
 msgid "Outer border:"
-msgstr ""
+msgstr "外边框："
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, outerBorder)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:89
@@ -5723,7 +5925,7 @@ msgstr ""
 msgid ""
 "Adds 1 pixel border around the outside of windows. This is useful if you are "
 "not using desktop effects."
-msgstr ""
+msgstr "添加 1 像素边框到窗口外侧。如果您没有使用桌面特效，这会很有用。"
 
 #. i18n: ectx: property (text), widget (QLabel, innerBorder_label)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:96
@@ -5731,7 +5933,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:96
 #, kde-format
 msgid "Inner border:"
-msgstr ""
+msgstr "内边框："
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, innerBorder)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:103
@@ -5742,6 +5944,7 @@ msgid ""
 "Adds a 1 pixel dark border between the window contents and the decoration. "
 "This is useful if you are using transparent decorations."
 msgstr ""
+"添加 1 像素的深色边框到窗口内容与装饰之间。如果你使用透明装饰，这会很有用。"
 
 #. i18n: ectx: property (text), widget (QLabel, groupingLabel)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:110
@@ -5749,7 +5952,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:110
 #, kde-format
 msgid "Window grouping:"
-msgstr ""
+msgstr "窗口分组："
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, grouping)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:117
@@ -5759,7 +5962,7 @@ msgstr ""
 msgid ""
 "If enabled, QtCurve will allow windows to be grouped - causing the titlebar "
 "to act as a kind-of tab-widget."
-msgstr ""
+msgstr "如果启用，QtCurve 将允许窗口分组——使标题栏充当类似标签页栏部件的功能。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:127
@@ -5767,7 +5970,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:127
 #, kde-format
 msgid "Titlebar text padding:"
-msgstr ""
+msgstr "标题栏文本内边距："
 
 #. i18n: ectx: property (whatsThis), widget (KIntSpinBox, titleBarPad)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, titleBarPad)
@@ -5780,6 +5983,8 @@ msgid ""
 "titlebar text height. Changing this will affect the height of the titlebar "
 "and its buttons. "
 msgstr ""
+"控制标题栏文本高度上下额外添加的内边距量。更改此设置会影响标题栏及其按钮的高"
+"度。"
 
 #. i18n: ectx: property (suffix), widget (KIntSpinBox, titleBarPad)
 #. i18n: ectx: property (suffix), widget (KIntSpinBox, edgePad)
@@ -5793,7 +5998,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:154
 #, kde-format
 msgid "px"
-msgstr ""
+msgstr "像素"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:144
@@ -5801,7 +6006,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:144
 #, kde-format
 msgid "Titlebar border padding:"
-msgstr ""
+msgstr "标题栏边框内边距："
 
 #. i18n: ectx: property (whatsThis), widget (KIntSpinBox, edgePad)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, edgePad)
@@ -5813,6 +6018,8 @@ msgid ""
 "Controls the amount of extra padding added to the titlebar border. Changing "
 "this will only affect the height of the titlebar, and not the buttons. "
 msgstr ""
+"控制标题栏边框额外内边距的大小。更改此设置只会影响标题栏的高度，而不会影响按"
+"钮。"
 
 #. i18n: ectx: property (text), widget (QLabel, noteLabel)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:182
@@ -5826,6 +6033,9 @@ msgid ""
 "gradient, or text alignment, please set the appropriate options in the "
 "widget style.</i></p>"
 msgstr ""
+"<p><b>注意：</b> <i>此窗口装饰使用 QtCurve 部件样式，并共享其配置。此处仅显示"
+"该窗口装饰独有的设置。如需更改标题栏渐变或文本对齐方式等设置，请在部件样式中"
+"设置相应选项。</i></p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:217
@@ -5833,7 +6043,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:217
 #, kde-format
 msgid "Active windows:"
-msgstr ""
+msgstr "活动窗口："
 
 #. i18n: ectx: property (whatsThis), widget (KIntNumInput, activeOpacity)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, activeOpacity)
@@ -5844,7 +6054,7 @@ msgstr ""
 msgid ""
 "Controls the opacity of the active window decoration. 0% would cause the "
 "decoration to be totally translucent."
-msgstr ""
+msgstr "控制活动窗口装饰的透明度。0% 会使装饰完全半透明。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_7)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:246
@@ -5852,7 +6062,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:246
 #, kde-format
 msgid "Inactive windows:"
-msgstr ""
+msgstr "非活动窗口："
 
 #. i18n: ectx: property (whatsThis), widget (KIntNumInput, inactiveOpacity)
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, inactiveOpacity)
@@ -5863,7 +6073,7 @@ msgstr ""
 msgid ""
 "Controls the opacity of the inactive window decoration. 0% would cause the "
 "decoration to be totally translucent."
-msgstr ""
+msgstr "控制非活动窗口装饰的透明度。0% 会使装饰完全半透明。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:275
@@ -5871,7 +6081,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:275
 #, kde-format
 msgid "Side and bottom borders:"
-msgstr ""
+msgstr "侧边和底部边框："
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, opaqueBorder)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:282
@@ -5881,7 +6091,7 @@ msgstr ""
 msgid ""
 "If enabled, only the titlebar part of the decoration will use the opacity "
 "setting."
-msgstr ""
+msgstr "如果启用，只有装饰的标题栏部分会使用不透明度设置。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, opaqueBorder)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:285
@@ -5889,7 +6099,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:285
 #, kde-format
 msgid "Ignore opacity settings"
-msgstr ""
+msgstr "忽略不透明度设置"
 
 #. i18n: ectx: property (text), widget (QLabel, noteLabel_2)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:316
@@ -5901,6 +6111,8 @@ msgid ""
 "titlebar (and border) opacity will be controlled by the style's window and "
 "dialog background opacity settings.</i></p>"
 msgstr ""
+"<p><b>注意：</b> <i>如果将上述值设置为 100%，则窗口标题栏 (以及边框) 的不透明"
+"度将由该样式的窗口和对话框背景不透明度设置控制。</i></p>"
 
 #. i18n: ectx: attribute (title), widget (QWidget, shadowTab)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:343
@@ -5908,7 +6120,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:343
 #, kde-format
 msgid "Shadows"
-msgstr ""
+msgstr "阴影"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, useShadows)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:349
@@ -5920,6 +6132,8 @@ msgid ""
 "window manager shadows. This will allow you to specify different shadow "
 "colours, etc, for active and inactive windows."
 msgstr ""
+"如果启用，QtCurve 将绘制自己的阴影，而不会使用窗口管理器通用的阴影。这样你就"
+"可以为活动窗口和非活动窗口分别指定不同的阴影颜色等。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, useShadows)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:352
@@ -5927,7 +6141,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:352
 #, kde-format
 msgid "Use custom shadows"
-msgstr ""
+msgstr "使用自定义阴影"
 
 #. i18n: ectx: property (title), widget (QGroupBox, activeShadows)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:362
@@ -5935,7 +6149,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:362
 #, kde-format
 msgid "Active Windows"
-msgstr ""
+msgstr "活动窗口"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #. i18n: ectx: property (text), widget (QLabel, label_10)
@@ -5947,7 +6161,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:436
 #, kde-format
 msgid "Size: "
-msgstr ""
+msgstr "大小："
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #. i18n: ectx: property (text), widget (QLabel, label_11)
@@ -5959,7 +6173,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:449
 #, kde-format
 msgid "Horizontal offset:"
-msgstr ""
+msgstr "水平偏移："
 
 #. i18n: ectx: property (text), widget (QLabel, label_6b)
 #. i18n: ectx: property (text), widget (QLabel, label_11b)
@@ -5971,7 +6185,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:462
 #, kde-format
 msgid "Vertical offset:"
-msgstr ""
+msgstr "垂直偏移："
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
 #. i18n: ectx: property (text), widget (QLabel, label_12)
@@ -5983,7 +6197,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:475
 #, kde-format
 msgid "Color:"
-msgstr ""
+msgstr "颜色："
 
 #. i18n: ectx: property (title), widget (QGroupBox, inactiveShadows)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:430
@@ -5991,7 +6205,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:430
 #, kde-format
 msgid "Inactive Windows"
-msgstr ""
+msgstr "非活动窗口"
 
 #. i18n: ectx: property (text), widget (QLabel, ias_g_l)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:492
@@ -5999,7 +6213,7 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:492
 #, kde-format
 msgid "Gradients:"
-msgstr ""
+msgstr "渐变："
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, inactiveUsesActiveGradients)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:499
@@ -6009,7 +6223,7 @@ msgstr ""
 msgid ""
 "If enabled, the shadows of inactive windows will be drawn using the same "
 "gradient routine as that used for active windows."
-msgstr ""
+msgstr "如果启用，非活动窗口的阴影将使用与活动窗口相同的渐变例程绘制。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, inactiveUsesActiveGradients)
 #: qt4/kwinconfig/qtcurvekwinconfigwidget.ui:502
@@ -6017,42 +6231,42 @@ msgstr ""
 #: qt6/kwinconfig/qtcurvekwinconfigwidget.ui:502
 #, kde-format
 msgid "As per active windows"
-msgstr ""
+msgstr "与活动窗口相同"
 
 #: qt5/config/qtcurveconfig.cpp:2055 qt5/config/qtcurveconfig.cpp:2108
 #: qt6/config/qtcurveconfig.cpp:2055 qt6/config/qtcurveconfig.cpp:2108
 #, kde-format
 msgctxt "@action:button"
 msgid "Export"
-msgstr ""
+msgstr "导出"
 
 #: qt5/config/qtcurveconfig.cpp:2173 qt6/config/qtcurveconfig.cpp:2172
 #, kde-format
 msgctxt "@action:button"
 msgid "Set"
-msgstr ""
+msgstr "设置"
 
 #: qt5/config/qtcurveconfig.cpp:2683 qt6/config/qtcurveconfig.cpp:2670
 #, kde-format
 msgid "Open"
-msgstr ""
+msgstr "打开"
 
 #: qt5/config/qtcurveconfig.cpp:2684 qt5/config/qtcurveconfig.cpp:2854
 #: qt6/config/qtcurveconfig.cpp:2671 qt6/config/qtcurveconfig.cpp:2829
 #, kde-format
 msgid "QtCurve Settings Files (*"
-msgstr ""
+msgstr "QtCurve 设置文件 (*"
 
 #: qt5/config/qtcurveconfig.cpp:2853 qt6/config/qtcurveconfig.cpp:2828
 #, kde-format
 msgid "Save As"
-msgstr ""
+msgstr "另存为"
 
 #. i18n: ectx: property (text), widget (QCheckBox, gbLabel_centred)
 #: qt5/config/qtcurveconfigbase.ui:724 qt6/config/qtcurveconfigbase.ui:724
 #, kde-format
 msgid "Centred (KDE only)"
-msgstr ""
+msgstr "居中 (仅 KDE)"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, gtkComboMenus)
 #: qt5/config/qtcurveconfigbase.ui:796 qt6/config/qtcurveconfigbase.ui:796
@@ -6061,25 +6275,27 @@ msgid ""
 "<p>In Gtk, the list that is attached to a combo-box appears in the same "
 "style as a popup-menu. KDE has the ability to mimic this look.</p>"
 msgstr ""
+"<p>在 GTK 中，附加到组合框的列表会以与弹出菜单相同的样式显示。KDE 具备模仿这"
+"种外观的能力。</p>"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, titlebarButtons_useHover)
 #: qt5/config/qtcurveconfigbase.ui:2453 qt6/config/qtcurveconfigbase.ui:2453
 #, kde-format
 msgid "<p>If enabled, symbols will use the KDE hover color when moused-over."
-msgstr ""
+msgstr "<p>如果启用，当鼠标悬停在符号上时，符号将使用 KDE 的悬停颜色。"
 
 #. i18n: ectx: property (text), widget (QLabel, label_45)
 #: qt5/config/qtcurveconfigbase.ui:3315 qt6/config/qtcurveconfigbase.ui:3315
 #, kde-format
 msgid "Sub-menu open delay:"
-msgstr ""
+msgstr "子菜单打开延迟："
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuCloseDelay)
 #: qt5/config/qtcurveconfigbase.ui:3419
 #, kde-format
 msgid ""
 "Defines the delay before a sub-menu closes. Applicable on Qt5.5 or later"
-msgstr ""
+msgstr "定义子菜单关闭前的延迟。适用于 Qt 5.5 或更高版本。"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, stdBtnSizes)
 #: qt5/config/qtcurveconfigbase.ui:3765 qt6/config/qtcurveconfigbase.ui:3765
@@ -6091,12 +6307,16 @@ msgid ""
 "appearance than standard buttons. QtCurve attempts to mimic this for KDE "
 "applications - this may be disabled by enabling this option.</p>"
 msgstr ""
+"<p>自动默认按钮是可以成为“默认”按钮的按钮——也就是说，它们会对用户按下“回车”键"
+"作出响应。</p>\n"
+"<p>在 GTK 2 应用程序中，大多数“自动默认”按钮的外观比标准按钮更高。QtCurve 会"
+"尝试在 KDE 应用程序中模仿这一效果——可以通过启用此选项来禁用该效果。</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, stdBtnSizes)
 #: qt5/config/qtcurveconfigbase.ui:3768 qt6/config/qtcurveconfigbase.ui:3768
 #, kde-format
 msgid "Use standard size for 'auto-default' buttons (KDE)"
-msgstr ""
+msgstr "为“自动默认”按钮使用标准大小 (KDE)"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, useQtFileDialogApps)
 #: qt5/config/qtcurveconfigbase.ui:3929 qt6/config/qtcurveconfigbase.ui:3929
@@ -6104,7 +6324,7 @@ msgstr ""
 msgid ""
 "<p>Comma separated list of names of Qt4 applications which should not use "
 "the KDE file dialog."
-msgstr ""
+msgstr "<p>不使用 KDE 文件对话框的的 Qt 4 应用程序名称列表，以逗号分隔。"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, menubarApps)
 #: qt5/config/qtcurveconfigbase.ui:3943 qt6/config/qtcurveconfigbase.ui:3943
@@ -6115,6 +6335,9 @@ msgid ""
 "set for all KDE applications. The menubar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>QtCurve 需要手动保存菜单栏的显示/隐藏状态的 KDE 应用程序名称列表，以逗号分"
+"隔。</p><p>使用 <i>kde</i> 可将所有 KDE 应用程序的菜单栏的显示/隐藏状态设为手"
+"动保存。GTK 2 应用程序的菜单栏的显示/隐藏状态总是手动保存。</p>"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, statusbarApps)
 #: qt5/config/qtcurveconfigbase.ui:3957 qt6/config/qtcurveconfigbase.ui:3957
@@ -6125,6 +6348,9 @@ msgid ""
 "to set for all KDE applications. The statusbar state of Gtk2 applications is "
 "always manually saved.</p>"
 msgstr ""
+"<p>QtCurve 需要手动保存状态栏的显示/隐藏状态的 KDE 应用程序名称列表，以逗号分"
+"隔。</p><p>使用 <i>kde</i> 可将所有 KDE 应用程序的状态栏的显示/隐藏状态设为手"
+"动保存。GTK 2 应用程序的状态栏的显示/隐藏状态总是手动保存。</p>"
 
 #. i18n: ectx: property (toolTip), widget (KLineEdit, nonnativeMenubarApps)
 #: qt5/config/qtcurveconfigbase.ui:3971 qt6/config/qtcurveconfigbase.ui:3971
@@ -6138,34 +6364,39 @@ msgid ""
 "menu. Applications need to be restarted for changes to take effect.</p></"
 "body></html>"
 msgstr ""
+"<html><head/><body><p>QtCurve 需要指示 Qt 不要使用原生菜单栏的KDE/Qt 应用程序"
+"名称列表，以逗号分隔。</p><p>在 Mac 上，对于某些菜单项在作为 Mac 风格顶层菜单"
+"栏菜单的一部分时行为不符合预期，但在例如作为弹出菜单/右键菜单的一部分时行为正"
+"确的应用程序，请尝试此设置。更改后需要重启应用程序才能生效。</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton1)
 #: qt5/config/stylepreview.ui:79 qt6/config/stylepreview.ui:79
 #, kde-format
 msgid "&Radio button"
-msgstr ""
+msgstr "单选按钮(&R)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, RadioButton2)
 #: qt5/config/stylepreview.ui:89 qt6/config/stylepreview.ui:89
 #, kde-format
 msgid "Radio &button"
-msgstr ""
+msgstr "单选按钮"
 
 #. i18n: ectx: property (windowTitle), widget (QDockWidget, dockWidget)
 #: qt5/config/stylepreview.ui:275 qt6/config/stylepreview.ui:275
 #, kde-format
 msgid "&Dock Widget"
-msgstr ""
+msgstr "停靠部件(&D)"
 
 #. i18n: ectx: property (text), widget (QPlainTextEdit, plainTextEdit)
 #: qt5/config/stylepreview.ui:621 qt6/config/stylepreview.ui:621
 #, kde-format
 msgid "&regular submenu item"
-msgstr ""
+msgstr "常规子菜单项(&R)"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, menuCloseDelay)
 #: qt6/config/qtcurveconfigbase.ui:3419
 #, kde-format
 msgid ""
 "Defines the delay before a sub-menu closes. Applicable on Qt6.5 or later"
-msgstr ""
+msgstr "定义子菜单关闭前的延迟。适用于 Qt 6.5 或更高版本。"
